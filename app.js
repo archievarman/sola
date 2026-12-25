@@ -1,10 +1,9 @@
 // Every tool in the sidebar. To add one: create tools/<name>.js and list it here.
 import { unlock } from './lib/gate.js';
-import addition from './tools/addition.js';
 import absite from './tools/absite.js';
 import score from './tools/score.js';
 
-const tools = [addition, absite, score];
+const tools = [absite, score];
 
 const nav = document.getElementById('nav');
 const main = document.getElementById('main');

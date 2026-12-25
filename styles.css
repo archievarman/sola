@@ -91,15 +91,6 @@ h1 { font-size: 28px; line-height: 1.25; font-weight: 600; }
 .ok { color: var(--green); font-weight: 500; }
 .bad { color: var(--red); font-weight: 500; }
 
-/* Addition */
-.sum { display: grid; grid-template-columns: auto 1fr; width: min(260px, 100%); margin: 0 auto 28px; font-size: 76px; line-height: 1.15; font-weight: 500; text-align: right; letter-spacing: -0.02em; }
-.sum span:first-child, .sum input { grid-column: 1 / -1; }
-.sum .plus { font-weight: 400; color: var(--soft); }
-.sum input { width: 100%; margin-top: 8px; padding: 8px 0 0; border: 0; border-top: 3px solid var(--ink); border-radius: 0; outline: 0; background: none; color: var(--green); font: inherit; letter-spacing: inherit; text-align: right; }
-.sum input:focus { border-color: var(--green); }
-.sum input.missed { color: var(--red); text-decoration: line-through; text-decoration-thickness: 4px; }
-.foot { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 20px; border-top: 1px solid var(--line); }
-
 /* ABSITE */
 h2 { font-size: 20px; line-height: 1.45; font-weight: 500; text-wrap: pretty; }
 h2:focus { outline: 0; }
@@ -208,5 +199,4 @@ summary::after { content: ""; flex: none; width: 8px; height: 8px; margin-right:
   .head { margin-bottom: 16px; }
   .tabs { margin-bottom: 16px; }
   .panel { padding: 18px; }
-  .sum { font-size: 60px; margin-bottom: 18px; }
 }
