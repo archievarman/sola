@@ -41,6 +41,33 @@ One clue, four conditions to choose from. `tools/conditions/clues.txt` covers ev
 
 The number is how early it comes up: 3 first, 1 last. History is saved by condition name, so clues can be reworded freely.
 
+## Next Step
+
+Management decisions in `tools/next-step/scenarios.txt`. Each set shares four options, and one changed detail changes the answer:
+
+```
+# Topic
+## 3 O Set title
+- Option 1
+- Option 2 (four in all)
+1 Scenario whose answer is option 1 | The detail that decides it
+2 Scenario whose answer is option 2 | The detail that decides it
+```
+
+The digit before a scenario is the number of its correct option, not its place in the list. The letter is the type: F first move, T which test, O operate or wait, E how much to do, D which treatment.
+
+## Numbers
+
+Cutoffs, doses, margins and times in `tools/numbers/numbers.txt`, one per line, with a star on the right one:
+
+```
+3 C | Question | 4.5 cm; 5.0 cm; *5.5 cm; 6.5 cm | One line to remember it by
+```
+
+Letters: C cutoff, T timing, D dose, E margin or nodes, N normal value or math, A age or angle. Vary the place of the star.
+
+Conditions, Next Step and Numbers share one engine, `lib/rapid.js`. It decides what comes next and draws the analytics.
+
 ## Passcode
 
 `lib/gate.js` asks for a passcode once per tab. This repository is public, so it only keeps casual visitors out. Do not put anything private here.

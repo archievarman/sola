@@ -1,14 +1,9 @@
 // Loads the question bank and works out progress. Nothing here draws.
+import { hash, read, save } from '../../lib/rapid.js';
+
 const FILES = 28; // 01.txt to 28.txt, one topic each. The format is in the README.
 
 export const kinds = { D: 'Diagnosis', W: 'Choosing the test', M: 'Management', S: 'Anatomy and science', C: 'Complications' };
-
-// A question keeps its history as long as its wording does not change.
-function hash(text) {
-  let h = 2166136261;
-  for (let i = 0; i < text.length; i += 1) h = Math.imul(h ^ text.charCodeAt(i), 16777619);
-  return (h >>> 0).toString(36);
-}
 
 export function parse(text) {
   const topic = { name: '', conditions: [], questions: [] };
@@ -49,12 +44,6 @@ export function load() {
 }
 
 // Saved in this browser only. log: [[question id, 1 right or 0 wrong, time in minutes]]
-export function read(key, fallback) {
-  try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; }
-}
-export function save(key, value) {
-  try { localStorage.setItem(key, JSON.stringify(value)); } catch {}
-}
 
 export const log = read('score.log', []);
 export function record(q, right) {

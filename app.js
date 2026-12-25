@@ -3,8 +3,10 @@ import { unlock } from './lib/gate.js';
 import absite from './tools/absite.js';
 import score from './tools/score.js';
 import conditions from './tools/conditions.js';
+import nextStep from './tools/next-step.js';
+import numbers from './tools/numbers.js';
 
-const tools = [absite, score, conditions];
+const tools = [absite, score, conditions, nextStep, numbers];
 
 const nav = document.getElementById('nav');
 const main = document.getElementById('main');
@@ -28,8 +30,11 @@ function open() {
   const tool = tools.find((t) => t.id === location.hash.slice(1).split('/')[0]) ?? tools[0];
   stop?.();
   for (const link of nav.children) {
-    if (link.hash === `#${tool.id}`) link.setAttribute('aria-current', 'page');
-    else link.removeAttribute('aria-current');
+    if (link.hash === `#${tool.id}`) {
+      link.setAttribute('aria-current', 'page');
+      // On a phone the menu scrolls sideways, so keep the open page in the middle of it.
+      nav.scrollLeft = link.offsetLeft - nav.offsetLeft - (nav.clientWidth - link.offsetWidth) / 2;
+    } else link.removeAttribute('aria-current');
   }
   document.title = `${tool.name} – Sola`;
   main.replaceChildren();

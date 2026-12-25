@@ -177,6 +177,16 @@ summary::after { content: ""; flex: none; width: 8px; height: 8px; margin-right:
 .quick .choices { margin-top: 20px; }
 .points { margin: 20px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
 .points li { padding-left: 14px; border-left: 2px solid var(--green); }
+.label { margin-bottom: 4px; color: var(--soft); }
+.quick .pairs { grid-template-columns: 1fr 1fr; }
+.pairs button { min-height: 68px; font-weight: 500; }
+.pairs button b { font-weight: 400; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.miss { padding-left: 12px; border-left: 2px solid var(--red); }
+.facts { margin: 0; }
+.facts div { display: flex; justify-content: space-between; gap: 20px; padding: 10px 0; border-top: 1px solid var(--line); }
+.facts div:first-child { border-top: 0; }
+.facts dd { flex: 0 0 38%; margin: 0; font-weight: 600; text-align: right; }
 .goal { margin-bottom: 28px; }
 .goal strong { font-size: 40px; line-height: 1.2; font-weight: 500; letter-spacing: -0.01em; }
 .goal .track { position: relative; height: 12px; margin: 12px 0 8px; border-radius: 6px; background: var(--line); }
@@ -203,10 +213,10 @@ summary::after { content: ""; flex: none; width: 8px; height: 8px; margin-right:
   body, body.collapsed { grid-template: auto 1fr / minmax(0, 1fr); }
   .top { display: none; }
   .side { grid-row: 1; z-index: 1; display: flex; align-items: center; gap: 8px; height: auto; padding: max(6px, env(safe-area-inset-top)) 12px 6px; border-right: 0; border-bottom: 1px solid var(--line); }
-  .brand, .collapsed .brand { height: 44px; margin: 0; padding: 0 8px 0 4px; font-size: 22px; }
   nav { display: flex; overflow-x: auto; }
-  nav { gap: 2px; scrollbar-width: none; }
-  nav a { flex: none; }
+  .brand, .collapsed .brand { display: none; }
+  .side nav { gap: 2px; scrollbar-width: none; }
+  .side nav a { flex: none; padding: 0 11px; font-size: 15px; }
   nav svg { display: none; }
   .collapsed .side nav span { display: inline; }
   main { padding: 20px max(16px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }

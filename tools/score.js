@@ -1,7 +1,8 @@
 // SCORE: 500 surgery questions, a short read on each condition, and analytics.
 // #score is practice, #score/analytics the charts, #score/read/<n> one topic to read.
 import { arrow, bars, shuffle } from '../lib/ui.js';
-import { kinds, latest, load, log, rank, read, record, save, tally } from './score/bank.js';
+import { read, save } from '../lib/rapid.js';
+import { kinds, latest, load, log, rank, record, tally } from './score/bank.js';
 
 const SIZE = 10;
 const FEW = 3; // topics with fewer answers than this are not charted
