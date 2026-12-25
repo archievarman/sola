@@ -1,0 +1,2689 @@
+# Abdomen and hernia
+## 3 Perforated peptic ulcer | Abdominal Pain
+? Sudden severe epigastric pain in an NSAID user, a board-like abdomen and free air under the diaphragm.
+- Acute pancreatitis
+- Acute mesenteric ischemia
+- Acute cholecystitis
+= Free air with peritonitis goes to the operating room without CT.
+= Omental patch and washout, then treat H. pylori.
+## 2 Rectus sheath hematoma | Abdominal Pain
+? After a coughing fit, an anticoagulated patient has a painful abdominal mass that stays palpable when the abdominal wall is tensed.
+- Spigelian hernia
+- Ruptured abdominal aortic aneurysm
+- Desmoid tumor
+= Bleeding comes from the inferior epigastric artery. Fothergill sign: still palpable when tensed.
+= Reverse anticoagulation; embolize if it keeps bleeding.
+## 3 Indirect inguinal hernia | Inguinal and Femoral Hernias
+? The most common groin hernia in both sexes, it leaves lateral to the inferior epigastric vessels through a patent processus vaginalis.
+- Direct inguinal hernia
+- Femoral hernia
+- Obturator hernia
+= Lateral to the epigastrics is indirect, medial is direct.
+= In infants, high ligation of the sac without mesh.
+## 3 Direct inguinal hernia | Inguinal and Femoral Hernias
+? A groin bulge that pushes through a weak transversalis fascia inside Hesselbach triangle, medial to the inferior epigastric vessels.
+- Indirect inguinal hernia
+- Femoral hernia
+- Spigelian hernia
+= Triangle borders: inferior epigastrics, lateral rectus, inguinal ligament.
+= Watchful waiting is safe in men with minimal symptoms.
+## 3 Femoral hernia | Inguinal and Femoral Hernias
+? An older thin woman has a lump below the inguinal ligament, medial to the femoral vein, with a very high strangulation risk.
+- Indirect inguinal hernia
+- Direct inguinal hernia
+- Obturator hernia
+= Always repair, even without symptoms.
+= McVay (Cooper ligament) is the tissue repair that closes the femoral space.
+## 2 Obturator hernia | Miscellaneous Hernias
+? A frail elderly woman has a bowel obstruction and pain down the medial thigh on internal rotation of the hip.
+- Femoral hernia
+- Spigelian hernia
+- Richter hernia
+= Howship-Romberg sign, from obturator nerve compression.
+= Usually found late on CT, so mortality is high.
+## 2 Spigelian hernia | Miscellaneous Hernias
+? A hernia hidden between muscle layers at the lateral edge of the rectus, near the arcuate line.
+- Umbilical hernia
+- Direct inguinal hernia
+- Rectus sheath hematoma
+= Hard to feel because the external oblique covers it. CT or ultrasound finds it.
+= Repair them all: the neck is narrow.
+## 2 Richter hernia | Miscellaneous Hernias
+? Only the antimesenteric wall of the bowel is trapped, so it can strangulate without any obstruction.
+- Littre hernia
+- Sliding hernia
+- Pantaloon hernia
+= Gangrene can occur while the patient still passes stool.
+= Compare Littre (Meckel diverticulum) and Amyand (appendix).
+## 2 Sliding hernia | Miscellaneous Hernias
+? A retroperitoneal organ such as sigmoid colon or bladder forms part of the wall of the hernia sac.
+- Richter hernia
+- Littre hernia
+- Pantaloon hernia
+= Do not excise the whole sac; you can cut into the organ.
+## 3 Umbilical hernia | Umbilical and Epigastric Hernias
+? A midline fascial defect tied to obesity, pregnancy and cirrhotic ascites in adults. In toddlers it usually closes on its own by age 4 to 5.
+- Epigastric hernia
+- Spigelian hernia
+- Omphalocele
+= In cirrhosis, control the ascites first, then repair electively.
+= Mesh lowers recurrence for defects over 1 cm.
+## 2 Epigastric hernia | Umbilical and Epigastric Hernias
+? A small, very tender linea alba defect above the navel, usually holding only preperitoneal fat and often multiple.
+- Umbilical hernia
+- Spigelian hernia
+- Incisional hernia
+= Pain is out of proportion to size because fat is trapped.
+= Look for more than one defect.
+## 3 Incisional hernia | Ventral Hernia
+? A bulge through an old laparotomy scar, with prior wound infection as its strongest risk factor.
+- Epigastric hernia
+- Diastasis recti
+- Spigelian hernia
+= Retromuscular (sublay) mesh has the lowest recurrence.
+= Prevent it: 5 mm bites, 5 mm apart, suture to wound length at least 4 to 1.
+## 1 Pseudomyxoma peritonei | -
+? Mucinous ascites that scallops the liver and spleen, most often from a perforated appendiceal neoplasm.
+- Peritoneal mesothelioma
+- Malignant ascites from gastric cancer
+- Spontaneous bacterial peritonitis
+= Treat with cytoreduction and HIPEC.
+= Completeness of cytoreduction is the best predictor of survival.
+## 1 Desmoid tumor | -
+? A fibroblastic tumor with beta-catenin or APC mutation that invades and recurs locally but never metastasizes.
+- Soft tissue sarcoma
+- Gastrointestinal stromal tumor
+- Lipoma
+= Active surveillance is now first-line.
+= A leading cause of death after colectomy in FAP.
+# Biliary
+## 3 Biliary colic | Symptomatic Gallstones and Cholecystitis
+? Right upper quadrant pain after fatty meals that fades within a few hours, with stones on ultrasound and normal labs and temperature.
+- Acute cholecystitis
+- Choledocholithiasis
+- Biliary dyskinesia
+= Brief cystic duct obstruction without inflammation.
+= Elective laparoscopic cholecystectomy. Leave symptom-free stones alone.
+## 3 Acute cholecystitis | Symptomatic Gallstones and Cholecystitis
+? Constant right upper quadrant pain over 6 hours, fever, inspiratory arrest on palpation, and a gallbladder that does not fill on HIDA.
+- Biliary colic
+- Acute cholangitis
+- Choledocholithiasis
+= Ultrasound first; HIDA is the most sensitive test.
+= Cholecystectomy during the same admission.
+## 2 Acalculous cholecystitis | Symptomatic Gallstones and Cholecystitis
+? A ventilated ICU patient on parenteral nutrition has fever and a thick, distended gallbladder with no stones.
+- Acute cholecystitis
+- Acute cholangitis
+- Biliary dyskinesia
+= Caused by stasis and ischemia, so gangrene and perforation are common.
+= Too sick for surgery: percutaneous cholecystostomy.
+## 3 Choledocholithiasis | Benign Biliary Obstruction
+? Jaundice, high alkaline phosphatase and a dilated duct with a stone in it, but no fever or leukocytosis.
+- Acute cholangitis
+- Acute cholecystitis
+- Distal cholangiocarcinoma
+= High risk (stone seen, or bilirubin over 4 with a dilated duct): ERCP.
+= Intermediate risk: MRCP, EUS or intraoperative cholangiogram.
+## 3 Acute cholangitis | Benign Biliary Obstruction
+? Fever, jaundice and right upper quadrant pain, progressing to hypotension and confusion.
+- Acute cholecystitis
+- Choledocholithiasis
+- Pyogenic liver abscess
+= Charcot triad, then Reynolds pentad. E. coli is the most common organism.
+= Antibiotics plus prompt ERCP drainage. The gallbladder comes out later.
+## 2 Gallstone ileus | Benign Biliary Obstruction
+? An older woman has small bowel obstruction, air in the bile ducts and a stone stuck in the terminal ileum.
+- Adhesive small bowel obstruction
+- Emphysematous cholecystitis
+- Mirizzi syndrome
+= Rigler triad, from a cholecystoduodenal fistula.
+= Enterolithotomy alone in frail patients; leave the fistula.
+## 1 Mirizzi syndrome | Benign Biliary Obstruction
+? A stone impacted in the cystic duct or neck of the gallbladder squeezes the common hepatic duct and causes jaundice.
+- Choledocholithiasis
+- Gallstone ileus
+- Klatskin tumor
+= Extrinsic compression, not a stone in the common duct.
+= High risk of duct injury: subtotal cholecystectomy is often safest.
+## 2 Choledochal cyst | Choledochal Cyst
+? A congenital biliary dilation from a long common pancreaticobiliary channel, with lifelong cholangiocarcinoma risk.
+- Primary sclerosing cholangitis
+- Pancreatic pseudocyst
+- Biliary atresia
+= Excise the whole cyst with Roux-en-Y hepaticojejunostomy. Never just drain it.
+= Type I (fusiform) is most common.
+## 2 Biliary dyskinesia | Functional Biliary Disorders
+? Classic biliary pain with a normal ultrasound, labs and endoscopy, but a gallbladder ejection fraction under 35 percent.
+- Biliary colic
+- Acalculous cholecystitis
+- Sphincter of Oddi dysfunction
+= Diagnosed by CCK-HIDA. Cholecystectomy helps those with typical pain.
+## 3 Bile duct injury | Iatrogenic Bile Duct Injury
+? The common duct is mistaken for the cystic duct during laparoscopic cholecystectomy, then divided.
+- Cystic duct stump leak
+- Postoperative choledocholithiasis
+- Right hepatic artery injury
+= No experience with repair: drain and transfer.
+= A transected duct needs Roux-en-Y hepaticojejunostomy.
+## 2 Cystic duct stump leak | Iatrogenic Bile Duct Injury
+? Days after cholecystectomy: fever and a bile collection. ERCP shows intact ducts with contrast escaping where the gallbladder was detached.
+- Bile duct injury
+- Postoperative choledocholithiasis
+- Pyogenic liver abscess
+= The most common bile leak after cholecystectomy.
+= Drain the biloma, then ERCP with a stent.
+## 2 Klatskin tumor | Biliary Neoplasms
+? Painless jaundice with dilated intrahepatic ducts, a collapsed gallbladder and a normal-sized distal common duct.
+- Distal cholangiocarcinoma
+- Pancreatic adenocarcinoma
+- Ampullary cancer
+= The most common site of cholangiocarcinoma: the hilum.
+= Bile duct resection with hepatectomy. Get MRCP before stenting.
+## 1 Gallbladder cancer | -
+? An incidental finding after cholecystectomy, linked to porcelain gallbladder, polyps over 1 cm and stones over 3 cm.
+- Klatskin tumor
+- Chronic cholecystitis
+- Gallbladder adenomyomatosis
+= T1a: cholecystectomy is enough.
+= T1b or deeper: resect segments IVb and V with portal nodes.
+## 2 Primary sclerosing cholangitis | -
+? A man with ulcerative colitis has itching and beaded intrahepatic and extrahepatic bile ducts on MRCP.
+- Primary biliary cholangitis
+- Choledochal cyst
+- Autoimmune pancreatitis
+= Colectomy does not change its course. Transplant is definitive.
+= High cholangiocarcinoma and colon cancer risk: yearly colonoscopy.
+# Liver
+## 3 Esophageal variceal bleeding | Chronic Liver Disease
+? A cirrhotic vomits large volumes of blood. Octreotide, ceftriaxone and banding are the treatment.
+- Mallory-Weiss tear
+- Dieulafoy lesion
+- Portal hypertensive gastropathy
+= Ceftriaxone lowers mortality.
+= Transfuse to a hemoglobin of 7. Rebleeding goes to TIPS.
+## 3 Spontaneous bacterial peritonitis | Chronic Liver Disease
+? A cirrhotic with ascites has 250 or more neutrophils per microliter and a single organism on culture.
+- Secondary bacterial peritonitis
+- Tuberculous peritonitis
+- Malignant ascites
+= Third-generation cephalosporin plus albumin.
+= Several organisms or very low glucose means a perforation instead.
+## 2 Hepatic encephalopathy | Chronic Liver Disease
+? A patient becomes confused with a flapping tremor a week after a TIPS procedure.
+- Hepatorenal syndrome
+- Wernicke encephalopathy
+- Alcohol withdrawal
+= Lactulose, plus rifaximin.
+= Look for a trigger: bleeding, infection, constipation or low potassium.
+## 1 Hepatorenal syndrome | Chronic Liver Disease
+? Kidney failure in advanced cirrhosis with bland urine, very low urine sodium and no improvement after albumin.
+- Acute tubular necrosis
+- Prerenal azotemia
+- Hepatic encephalopathy
+= Splanchnic vasodilation with severe renal vasoconstriction.
+= Terlipressin or norepinephrine with albumin; transplant cures it.
+## 3 Pyogenic liver abscess | Hepatic Abscess
+? Fever and a rim-enhancing right lobe lesion, most often from biliary tract disease and growing enteric bacteria.
+- Amebic liver abscess
+- Hydatid cyst
+- Hepatocellular carcinoma
+= Percutaneous drainage plus antibiotics.
+= Then find the source: biliary tree, diverticulitis or appendicitis.
+## 2 Amebic liver abscess | Hepatic Abscess
+? A traveler returns with a single right lobe lesion full of anchovy-paste fluid and positive serology.
+- Pyogenic liver abscess
+- Hydatid cyst
+- Simple hepatic cyst
+= Metronidazole, then paromomycin. Drainage is rarely needed.
+## 2 Hydatid cyst | Hepatic Abscess
+? A liver cyst with a calcified wall and daughter cysts in someone exposed to sheep and dogs.
+- Amebic liver abscess
+- Simple hepatic cyst
+- Biliary cystadenoma
+= Echinococcus. Give albendazole first.
+= Spilling the contents can cause anaphylaxis and seeding.
+## 3 Hepatocellular carcinoma | Primary Hepatic Neoplasms
+? A cirrhotic has a liver mass with arterial enhancement and venous washout. No biopsy is needed.
+- Hepatic hemangioma
+- Focal nodular hyperplasia
+- Colorectal liver metastasis
+= Resect in Child A without portal hypertension.
+= Transplant within Milan: one up to 5 cm, or three up to 3 cm.
+## 2 Fibrolamellar carcinoma | Primary Hepatic Neoplasms
+? A primary liver cancer in a young adult with no cirrhosis and a normal AFP.
+- Hepatocellular carcinoma
+- Hepatoblastoma
+- Hepatic adenoma
+= Resect with portal nodes.
+= Its central scar can mimic focal nodular hyperplasia.
+## 3 Hepatic hemangioma | Primary Hepatic Neoplasms
+? The most common benign liver tumor: peripheral nodular enhancement that slowly fills toward the center.
+- Hepatic adenoma
+- Focal nodular hyperplasia
+- Hepatocellular carcinoma
+= Observe at any size if there are no symptoms. Avoid biopsy because it bleeds.
+## 2 Focal nodular hyperplasia | Primary Hepatic Neoplasms
+? A benign liver mass with a central stellate scar that takes up sulfur colloid because it contains Kupffer cells.
+- Hepatic adenoma
+- Hepatic hemangioma
+- Fibrolamellar carcinoma
+= No cancer or bleeding risk. Reassure, and oral contraceptives may continue.
+## 2 Hepatic adenoma | Primary Hepatic Neoplasms
+? A liver tumor tied to oral contraceptives and anabolic steroids that can rupture or turn malignant.
+- Focal nodular hyperplasia
+- Hepatic hemangioma
+- Fibrolamellar carcinoma
+= Stop estrogen and reimage at 6 months.
+= Resect if over 5 cm, in men at any size, or beta-catenin mutated.
+## 3 Colorectal liver metastasis | Metastatic Hepatic Neoplasms
+? A rising CEA after colectomy leads to a liver lesion that can still be cured by resection.
+- Hepatocellular carcinoma
+- Neuroendocrine liver metastasis
+- Hepatic hemangioma
+= Resectable if the remnant is adequate: 20 percent normal, 30 after chemotherapy, 40 in cirrhosis.
+= About 40 to 50 percent survive 5 years after resection.
+# Pancreas
+## 3 Gallstone pancreatitis | Acute Pancreatitis
+? Epigastric pain to the back with lipase over three times normal and ALT over 150.
+- Alcoholic pancreatitis
+- Hypertriglyceridemic pancreatitis
+- Acute cholecystitis
+= Mild cases: cholecystectomy in the same admission.
+= Urgent ERCP only for cholangitis or a persistent duct stone.
+## 2 Hypertriglyceridemic pancreatitis | Acute Pancreatitis
+? Pancreatitis in a patient with milky serum, eruptive xanthomas and a lipid level over 1,000.
+- Gallstone pancreatitis
+- Autoimmune pancreatitis
+- Alcoholic pancreatitis
+= Insulin infusion; plasma exchange in severe cases. Then a fibrate.
+## 3 Infected pancreatic necrosis | Acute Pancreatitis
+? Three weeks into severe pancreatitis, new sepsis with gas bubbles in the nonenhancing gland on CT.
+- Pancreatic pseudocyst
+- Splenic artery pseudoaneurysm
+- Acute peripancreatic fluid collection
+= Carbapenem, then the step-up approach: drain first, necrosectomy only if needed.
+= Delay debridement to about 4 weeks when possible.
+## 2 Pancreatic pseudocyst | Acute Pancreatitis
+? A round, amylase-rich fluid collection with no solid debris and no epithelial lining, over 4 weeks after pancreatitis.
+- Walled-off necrosis
+- Mucinous cystic neoplasm
+- Serous cystadenoma
+= Drain for symptoms, not size.
+= Endoscopic cystgastrostomy is the usual route.
+## 3 Pancreatic adenocarcinoma | Exocrine Pancreatic Neoplasms
+? Painless jaundice, weight loss, new diabetes and a palpable nontender gallbladder with a double duct sign.
+- Klatskin tumor
+- Autoimmune pancreatitis
+- Chronic pancreatitis
+= Pancreas-protocol CT first. No biopsy if resectable and going to surgery.
+= Over 180 degrees of SMA or celiac contact is locally advanced.
+## 2 Insulinoma | Endocrine Pancreatic Neoplasms
+? Fasting hypoglycemia relieved by glucose, with high insulin and high C-peptide and a negative sulfonylurea screen.
+- Factitious insulin use
+- Glucagonoma
+- Somatostatinoma
+= Most common functional tumor. 90 percent are benign and single.
+= Enucleate if small and away from the duct.
+## 3 Gastrinoma | Endocrine Pancreatic Neoplasms
+? Refractory and distal ulcers with diarrhea, and a hormone level that rises after secretin.
+- Glucagonoma
+- VIPoma
+- Peptic ulcer from H. pylori
+= Most sit in the triangle around the duodenum and pancreatic head.
+= Check for MEN 1 and fix hyperparathyroidism first.
+## 2 Glucagonoma | Endocrine Pancreatic Neoplasms
+? Diabetes, deep vein thrombosis and necrolytic migratory erythema.
+- Somatostatinoma
+- Insulinoma
+- VIPoma
+= Usually in the tail and malignant at diagnosis.
+= Zinc, amino acids and octreotide help the rash.
+## 2 VIPoma | Endocrine Pancreatic Neoplasms
+? Watery diarrhea of liters a day, hypokalemia and no stomach acid.
+- Gastrinoma
+- Carcinoid syndrome
+- Somatostatinoma
+= Also called pancreatic cholera (WDHA). Usually in the tail.
+= Replace potassium and give octreotide before resection.
+## 1 Somatostatinoma | Endocrine Pancreatic Neoplasms
+? Gallstones, mild diabetes and steatorrhea from a pancreatic or duodenal endocrine tumor.
+- Glucagonoma
+- Insulinoma
+- VIPoma
+= Usually in the pancreatic head or duodenum and malignant.
+= Remove the gallbladder at resection.
+## 2 Chronic pancreatitis | -
+? Years of epigastric pain, steatorrhea and diabetes with ductal calcifications and a chain-of-lakes duct.
+- Pancreatic adenocarcinoma
+- Autoimmune pancreatitis
+- Pancreas divisum
+= Duct over 6 to 7 mm: lateral pancreaticojejunostomy (Puestow).
+= Enlarged head: Frey, Beger or Whipple.
+## 1 Autoimmune pancreatitis | -
+? A sausage-shaped pancreas with raised IgG4 that mimics cancer and melts away with steroids.
+- Pancreatic adenocarcinoma
+- Primary sclerosing cholangitis
+- Chronic pancreatitis
+= Rule out cancer with EUS biopsy, then give prednisone.
+## 2 Intraductal papillary mucinous neoplasm | -
+? A mucin-producing pancreatic cyst that connects to the duct, with mucus coming from a fish-mouth papilla.
+- Mucinous cystic neoplasm
+- Serous cystadenoma
+- Pancreatic pseudocyst
+= Resect for jaundice, an enhancing nodule of 5 mm or more, or a main duct of 10 mm or more.
+## 1 Mucinous cystic neoplasm | -
+? A cyst in the pancreatic tail of a middle-aged woman, with ovarian-type stroma, high CEA and low amylase.
+- Intraductal papillary mucinous neoplasm
+- Serous cystadenoma
+- Pancreatic pseudocyst
+= Premalignant with no duct connection. Distal pancreatectomy.
+## 1 Serous cystadenoma | -
+? A honeycomb microcystic pancreatic lesion with a central scar and low CEA.
+- Mucinous cystic neoplasm
+- Intraductal papillary mucinous neoplasm
+- Solid pseudopapillary tumor
+= Benign: observe unless symptomatic.
+## 1 Pancreas divisum | -
+? The most common congenital pancreatic anomaly: the dorsal duct drains most of the gland through the minor papilla.
+- Annular pancreas
+- Choledochal cyst
+- Chronic pancreatitis
+= Usually silent. For recurrent pancreatitis: minor papilla sphincterotomy.
+# Spleen
+## 3 Immune thrombocytopenia | Hematologic Diseases of the Spleen
+? Isolated low platelets from IgG against glycoprotein IIb/IIIa, with a normal-sized spleen.
+- Thrombotic thrombocytopenic purpura
+- Heparin-induced thrombocytopenia
+- Hereditary spherocytosis
+= Steroids first, IVIG if urgent. Splenectomy is second-line.
+= At splenectomy, give platelets after the artery is clamped.
+## 2 Thrombotic thrombocytopenic purpura | Hematologic Diseases of the Spleen
+? Low ADAMTS13 with hemolysis, schistocytes, low platelets, confusion and kidney injury.
+- Immune thrombocytopenia
+- Disseminated intravascular coagulation
+- Heparin-induced thrombocytopenia
+= Plasma exchange now. Avoid platelets.
+## 2 Hereditary spherocytosis | Hematologic Diseases of the Spleen
+? An inherited spectrin or ankyrin defect with anemia, jaundice, pigment gallstones and a large spleen.
+- Sickle cell disease
+- Immune thrombocytopenia
+- Thalassemia
+= Splenectomy fixes the anemia. Wait until about age 6.
+= Take the gallbladder too if there are stones.
+## 3 Overwhelming postsplenectomy infection | Hematologic Diseases of the Spleen
+? A flu-like illness turns into septic shock within hours in an asplenic patient. Pneumococcus is the usual cause.
+- Toxic shock syndrome
+- Splenic abscess
+- Subphrenic abscess
+= Antibiotics at the first fever.
+= Vaccinate 2 weeks before elective splenectomy, or about 2 weeks after emergency.
+## 1 Accessory spleen | Hematologic Diseases of the Spleen
+? Thrombocytopenia returns after splenectomy, and the blood smear lacks Howell-Jolly bodies.
+- Portal vein thrombosis
+- Splenic abscess
+- Thrombotic thrombocytopenic purpura
+= Most often at the splenic hilum.
+= Find it with a heat-damaged red cell scan.
+## 2 Splenic abscess | Splenic Abscesses, Cysts, and Neoplasms
+? A patient with endocarditis has persistent fever, left upper quadrant pain and a left pleural effusion.
+- Overwhelming postsplenectomy infection
+- Splenic vein thrombosis
+- Splenic infarct from atrial fibrillation
+= One simple cavity: percutaneous drain. Multiple or complex: splenectomy.
+## 1 Splenic vein thrombosis | -
+? Bleeding from isolated gastric varices with a normal liver and a history of pancreatitis.
+- Cirrhosis
+- Budd-Chiari syndrome
+- Dieulafoy lesion
+= Left-sided portal hypertension. Splenectomy cures it.
+## 1 Splenic artery aneurysm | -
+? The most common visceral artery aneurysm, notorious for rupture during pregnancy.
+- Hepatic artery aneurysm
+- Superior mesenteric artery aneurysm
+- Renal artery aneurysm
+= Treat at any size in pregnancy or women who may become pregnant; otherwise about 3 cm.
+# Esophagus
+## 3 Achalasia | Esophageal Motility Disorders
+? Dysphagia to solids and liquids, a bird beak on barium, and a sphincter that will not relax with absent peristalsis.
+- Diffuse esophageal spasm
+- Esophageal cancer
+- Scleroderma esophagus
+= Manometry confirms. Endoscopy rules out cancer.
+= Heller myotomy with a partial wrap, pneumatic dilation or POEM.
+## 2 Diffuse esophageal spasm | Esophageal Motility Disorders
+? Episodic chest pain and dysphagia with a corkscrew esophagus and premature contractions.
+- Achalasia
+- Hypercontractile esophagus
+- Esophageal stricture
+= Sphincter relaxation is normal, unlike achalasia.
+= Start with calcium channel blockers.
+## 1 Scleroderma esophagus | Esophageal Motility Disorders
+? Weak distal peristalsis with a low-pressure lower sphincter and severe reflux in a woman with tight finger skin.
+- Achalasia
+- Diffuse esophageal spasm
+- Barrett esophagus
+= Smooth muscle is replaced by fibrosis. Avoid a full wrap.
+## 3 Zenker diverticulum | Esophageal Motility Disorders
+? Regurgitated undigested food and bad breath from a false pouch above the cricopharyngeus.
+- Epiphrenic diverticulum
+- Midesophageal traction diverticulum
+- Achalasia
+= Barium swallow first. The key step is cricopharyngeal myotomy.
+## 3 Barrett esophagus | Gastroesophageal Reflux and Barrett Esophagus
+? Salmon-colored distal mucosa with intestinal metaplasia and goblet cells after years of heartburn.
+- Eosinophilic esophagitis
+- Esophageal squamous dysplasia
+- Peptic stricture
+= No dysplasia: survey every 3 to 5 years.
+= Dysplasia: endoscopic resection and ablation, not esophagectomy.
+## 3 Gastroesophageal reflux disease | Gastroesophageal Reflux and Barrett Esophagus
+? Heartburn and regurgitation with a DeMeester score above 14.7.
+- Achalasia
+- Functional heartburn
+- Eosinophilic esophagitis
+= Before a wrap: endoscopy, pH study, manometry and barium swallow.
+= Severe obesity: gastric bypass is the best antireflux operation.
+## 3 Esophageal adenocarcinoma | Esophageal Neoplasms
+? Progressive dysphagia with a distal tumor in an obese man with long-standing reflux.
+- Esophageal squamous cell carcinoma
+- Esophageal leiomyoma
+- Achalasia
+= EUS for T stage, PET for metastases.
+= T2 or deeper, or node positive: neoadjuvant therapy first.
+## 2 Esophageal squamous cell carcinoma | Esophageal Neoplasms
+? A mid-esophageal tumor in a heavy smoker and drinker, or after caustic injury or achalasia.
+- Esophageal adenocarcinoma
+- Esophageal leiomyoma
+- Esophageal GIST
+= Cervical tumors: definitive chemoradiation.
+= Do bronchoscopy for tumors at or above the carina.
+## 1 Esophageal leiomyoma | Esophageal Neoplasms
+? The most common benign esophageal tumor: smooth, in the muscular layer, with intact mucosa over it.
+- Esophageal squamous cell carcinoma
+- Esophageal duplication cyst
+- Barrett esophagus
+= Do not biopsy through the mucosa. Enucleate if over 5 cm or symptomatic.
+## 3 Paraesophageal hernia | Hiatal Hernias
+? The fundus rolls up beside the esophagus while the gastroesophageal junction stays in place.
+- Sliding hiatal hernia
+- Morgagni hernia
+- Epiphrenic diverticulum
+= Repair if symptomatic: remove the sac, close the crura, add a wrap.
+= Watch if truly symptom-free.
+## 2 Sliding hiatal hernia | Hiatal Hernias
+? The most common type, in which the gastroesophageal junction itself moves up into the chest.
+- Paraesophageal hernia
+- Bochdalek hernia
+- Traumatic diaphragm rupture
+= Type I, 95 percent of cases. Operate for reflux, not for the hernia itself.
+## 2 Gastric volvulus | Hiatal Hernias
+? Severe epigastric pain, retching without vomit and a nasogastric tube that will not pass.
+- Boerhaave syndrome
+- Gastric outlet obstruction
+- Acute gastric dilation
+= Borchardt triad, usually with a paraesophageal hernia.
+= Decompress and operate before necrosis.
+## 2 Caustic ingestion | Esophageal Caustic Ingestion and Foreign Bodies
+? Drain cleaner causes liquefactive necrosis, and years later a squamous cancer risk.
+- Boerhaave syndrome
+- Radiation esophagitis
+- Button battery injury
+= Do not induce vomiting or neutralize.
+= CT and endoscopy within 24 hours. Operate for perforation or necrosis.
+## 2 Button battery injury | Esophageal Caustic Ingestion and Foreign Bodies
+? A toddler with drooling has a round esophageal object with a double ring on x-ray.
+- Swallowed coin
+- Food impaction
+- Caustic ingestion
+= Burns begin within 2 hours: emergency endoscopic removal.
+## 2 Food impaction | Esophageal Caustic Ingestion and Foreign Bodies
+? A young man with asthma and allergies has steak stuck in a ringed, furrowed esophagus.
+- Achalasia
+- Button battery injury
+- Zenker diverticulum
+= Remove or push through by endoscopy within 24 hours, sooner if he cannot handle saliva.
+= Biopsy for eosinophilic esophagitis.
+## 3 Boerhaave syndrome | -
+? Forceful vomiting, then chest pain, subcutaneous air and a left pleural effusion.
+- Mallory-Weiss tear
+- Spontaneous pneumothorax
+- Aortic dissection
+= Full-thickness tear of the left posterolateral distal esophagus.
+= Repair within 24 hours; extend the muscle opening to see the whole mucosal tear.
+# Stomach
+## 2 Gastroparesis | Functional Gastric Disorders
+? A long-standing diabetic vomits food eaten hours earlier. Endoscopy shows no blockage, and over 10 percent of a meal remains at 4 hours.
+- Gastric outlet obstruction
+- Cyclic vomiting syndrome
+- Superior mesenteric artery syndrome
+= Small low-fat meals, glucose control and metoclopramide.
+= Refractory: pyloromyotomy or gastric stimulator.
+## 2 Dumping syndrome | Functional Gastric Disorders
+? Cramps, flushing and tachycardia 20 minutes after sugary meals in a patient with prior gastrectomy.
+- Afferent loop syndrome
+- Carcinoid syndrome
+- Marginal ulcer
+= Small, dry, low-sugar meals fix most. Then octreotide.
+= Late form at 1 to 3 hours is reactive hypoglycemia.
+## 2 Afferent loop syndrome | Functional Gastric Disorders
+? After Billroth II, pain builds with meals and vanishes with sudden bilious vomiting that contains no food.
+- Bile reflux gastritis
+- Dumping syndrome
+- Gastroparesis
+= Obstruction of the duodenal limb. Convert to Roux-en-Y.
+## 3 Gastric adenocarcinoma | Gastric Adenocarcinoma
+? A left supraclavicular node, an umbilical nodule and weight loss, linked to H. pylori and smoked foods.
+- Gastric lymphoma
+- Gastrointestinal stromal tumor
+- Pancreatic adenocarcinoma
+= Staging laparoscopy with washings before treatment for T1b and above.
+= D2 dissection with at least 16 nodes.
+## 2 Hereditary diffuse gastric cancer | Gastric Adenocarcinoma
+? A CDH1 mutation with signet ring cells, plus high lobular breast cancer risk.
+- Lynch syndrome
+- Peutz-Jeghers syndrome
+- Li-Fraumeni syndrome
+= Offer prophylactic total gastrectomy in early adulthood.
+## 2 Gastric bezoar | Gastric Foreign Bodies
+? A teenager who pulls out her hair has an epigastric mass and early fullness.
+- Gastric lymphoma
+- Pancreatic pseudocyst
+- Gastric volvulus
+= Plant type: cola or cellulase, then endoscopy.
+= Large hair type: usually gastrotomy.
+## 3 Gastrointestinal stromal tumor | Gastrointestinal Stromal and Neuroendocrine Tumors and Lymphomas
+? A submucosal stomach mass from the interstitial cells of Cajal that stains for CD117.
+- Gastric leiomyoma
+- MALT lymphoma
+- Gastric neuroendocrine tumor
+= Negative margin with intact capsule. No lymph node dissection.
+= Imatinib for high-risk disease (size, mitoses, small bowel site).
+## 2 MALT lymphoma | Gastrointestinal Stromal and Neuroendocrine Tumors and Lymphomas
+? A gastric cancer that usually disappears after antibiotics for H. pylori.
+- Diffuse large B-cell lymphoma
+- Gastric adenocarcinoma
+- Gastrointestinal stromal tumor
+= t(11;18) predicts resistance to antibiotics; use radiation.
+= Large B-cell lymphoma needs chemotherapy instead.
+## 1 Type 1 gastric neuroendocrine tumor | Gastrointestinal Stromal and Neuroendocrine Tumors and Lymphomas
+? Several small gastric nodules in a patient with pernicious anemia, high gastrin and no stomach acid.
+- Gastrinoma
+- Gastrointestinal stromal tumor
+- MALT lymphoma
+= Benign course: endoscopic removal and follow-up.
+= The sporadic type 3, with normal gastrin, is aggressive.
+## 3 Anastomotic leak after gastric bypass | Morbid Obesity
+? The first sign, a day or two after bariatric surgery, is a sustained heart rate over 120.
+- Internal hernia
+- Marginal ulcer
+- Dumping syndrome
+= Unstable: return to surgery even if CT is normal.
+= Pulmonary embolism is the other early killer.
+## 3 Internal hernia | Morbid Obesity
+? Crampy pain a year after gastric bypass and big weight loss, with a mesenteric swirl on CT.
+- Marginal ulcer
+- Adhesive small bowel obstruction
+- Biliary colic
+= Go to laparoscopy, even if CT is normal. Bowel can die quickly.
+= Close the mesenteric defects at the first operation.
+## 2 Marginal ulcer | Morbid Obesity
+? A smoker has epigastric pain and melena at the gastrojejunostomy after gastric bypass.
+- Internal hernia
+- Anastomotic leak after gastric bypass
+- Dumping syndrome
+= Stop smoking and NSAIDs, give a PPI.
+= Not healing: look for a gastrogastric fistula.
+## 2 Wernicke encephalopathy | Morbid Obesity
+? Weeks of vomiting after bariatric surgery, then confusion, unsteady gait and abnormal eye movements.
+- Vitamin B12 deficiency
+- Hepatic encephalopathy
+- Osmotic demyelination
+= Thiamine (B1) deficiency. Give it IV before any glucose.
+## 1 GLP-1 drug side effect | Obesity Medications
+? Nausea, retained stomach contents and aspiration risk at induction in a patient on weekly weight-loss injections.
+- Phentermine side effect
+- Orlistat side effect
+- Malignant hyperthermia
+= Slowed gastric emptying. Use a 24-hour liquid diet or gastric ultrasound in high-risk patients.
+= Rapid weight loss also raises gallstone risk.
+## 3 Duodenal ulcer | Peptic Ulcer Disease
+? Pain that improves with food, nearly always from H. pylori or NSAIDs. If posterior, it erodes the gastroduodenal artery.
+- Gastric ulcer
+- Gastrinoma
+- Stress gastritis
+= Anterior perforates, posterior bleeds.
+= Bleeding at surgery: three-point ligation.
+## 3 Gastric ulcer | Peptic Ulcer Disease
+? Pain worse with eating. It must be biopsied, and healing confirmed, to exclude cancer.
+- Duodenal ulcer
+- Marginal ulcer
+- Dieulafoy lesion
+= Types II and III are high-acid, I and IV are not, V is NSAID.
+## 2 Gastric outlet obstruction | Peptic Ulcer Disease
+? Vomiting undigested food with a succussion splash and hypochloremic, hypokalemic alkalosis in an ulcer patient.
+- Gastroparesis
+- Afferent loop syndrome
+- High small bowel obstruction
+= Replace with normal saline, then potassium.
+= In adults, exclude cancer.
+## 2 Stress gastritis | Stress Gastritis
+? Diffuse shallow erosions of the fundus in a ventilated, coagulopathic ICU patient.
+- Duodenal ulcer
+- Dieulafoy lesion
+- Mallory-Weiss tear
+= Give prophylaxis if ventilated over 48 hours or coagulopathic.
+= Curling is burns, Cushing is brain injury.
+## 2 Mallory-Weiss tear | Upper Gastrointestinal Bleeding
+? Repeated retching, then bright red blood from a mucosal laceration near the gastroesophageal junction.
+- Boerhaave syndrome
+- Esophageal variceal bleeding
+- Dieulafoy lesion
+= Partial thickness. Most stop on their own; otherwise clip.
+## 2 Dieulafoy lesion | Upper Gastrointestinal Bleeding
+? Massive bleeding from an abnormally large submucosal artery through a pinpoint defect, with no ulcer around it.
+- Mallory-Weiss tear
+- Gastric antral vascular ectasia
+- Gastric ulcer
+= Usually on the lesser curve near the junction. Endoscopic clip or coagulation.
+## 2 Aortoenteric fistula | Upper Gastrointestinal Bleeding
+? A small herald bleed years after an open aortic graft, usually from the third or fourth part of the duodenum.
+- Duodenal ulcer
+- Hemobilia
+- Angiodysplasia
+= CT angiography now; the next bleed may be fatal.
+= Remove the graft with extra-anatomic or in situ reconstruction.
+## 2 Hemobilia | Upper Gastrointestinal Bleeding
+? GI bleeding, jaundice and right upper quadrant pain after liver trauma or biopsy.
+- Acute cholangitis
+- Hemosuccus pancreaticus
+- Aortoenteric fistula
+= Quincke triad. Angiographic embolization.
+# Small intestine
+## 3 Embolic mesenteric ischemia | Acute Mesenteric Ischemia
+? Sudden pain out of proportion in atrial fibrillation, sparing the proximal jejunum.
+- Thrombotic mesenteric ischemia
+- Mesenteric vein thrombosis
+- Nonocclusive mesenteric ischemia
+= Lodges just past the middle colic artery.
+= CT angiography, heparin, embolectomy, then resect dead bowel.
+## 2 Thrombotic mesenteric ischemia | Acute Mesenteric Ischemia
+? Months of pain after meals and weight loss, then acute infarction from the origin of the superior mesenteric artery outward.
+- Embolic mesenteric ischemia
+- Mesenteric vein thrombosis
+- Median arcuate ligament syndrome
+= Occludes at the origin, so the whole midgut is at risk.
+= Usually needs a bypass or a stent.
+## 2 Mesenteric vein thrombosis | Acute Mesenteric Ischemia
+? Subacute pain in a patient with a clotting disorder, with thick edematous bowel and a filling defect in the venous phase.
+- Embolic mesenteric ischemia
+- Nonocclusive mesenteric ischemia
+- Crohn disease
+= Heparin is the treatment; operate only for infarction.
+= Test for a clotting disorder and JAK2.
+## 2 Nonocclusive mesenteric ischemia | Acute Mesenteric Ischemia
+? An ICU patient on high-dose vasopressors has bowel ischemia with open but diffusely narrowed arteries.
+- Embolic mesenteric ischemia
+- Mesenteric vein thrombosis
+- Paralytic ileus
+= Restore flow, reduce vasopressors, and give intra-arterial papaverine.
+## 3 Crohn disease | Crohn Disease
+? Transmural inflammation with skip lesions, creeping fat, noncaseating granulomas and perianal fistulas.
+- Ulcerative colitis
+- Intestinal tuberculosis
+- Radiation enteritis
+= Resect to grossly normal margins only.
+= Multiple strictures: strictureplasty. Smoking drives recurrence.
+## 3 Enterocutaneous fistula | Enterocutaneous Fistula
+? A week after bowel surgery, enteric fluid drains through the wound. Sepsis is the leading cause of death.
+- Fascial dehiscence
+- Wound seroma
+- Surgical site infection
+= Order: sepsis, fluids, skin, nutrition, anatomy, then wait 3 to 6 months.
+= FRIEND features stop it from closing.
+## 2 Meckel diverticulum | Meckel Diverticulum
+? Painless bleeding in a toddler from ileum ulcerated by ectopic gastric mucosa in a vitelline duct remnant.
+- Intussusception
+- Juvenile polyp
+- Anal fissure
+= True diverticulum, antimesenteric, within 2 feet of the ileocecal valve.
+= Technetium scan. Resect the segment if bleeding.
+## 3 Paralytic ileus | Paralytic Ileus
+? Day 4 after laparotomy: distension, no flatus and air throughout small bowel, colon and rectum without a transition point.
+- Adhesive small bowel obstruction
+- Ogilvie syndrome
+- Anastomotic leak
+= Fix potassium and magnesium, cut opioids, walk.
+= Past day 5, look for a leak or abscess.
+## 2 Radiation enteritis | Radiation Enteritis
+? Years after pelvic cancer treatment: strictures, bleeding and fistulas from obliterative arteritis.
+- Crohn disease
+- Ischemic colitis
+- Adhesive small bowel obstruction
+= Use at least one unradiated end in any anastomosis; bypass if it is matted.
+## 3 Carcinoid syndrome | Small Intestinal Neoplasms
+? Flushing, diarrhea and right-sided heart valve disease, meaning tumor has usually spread to the liver.
+- VIPoma
+- Mastocytosis
+- Pheochromocytoma
+= Urine 5-HIAA and DOTATATE PET.
+= Give octreotide before anesthesia and for crisis.
+## 2 Small bowel neuroendocrine tumor | Small Intestinal Neoplasms
+? An ileal tumor, often multiple, that tethers the mesentery with a dense fibrotic reaction.
+- Small bowel adenocarcinoma
+- Small bowel lymphoma
+- Gastrointestinal stromal tumor
+= Resect with the mesentery, and feel the whole bowel for others.
+## 2 Small bowel adenocarcinoma | Small Intestinal Neoplasms
+? A cancer that favors the duodenum, linked to FAP, Lynch and Crohn disease.
+- Small bowel neuroendocrine tumor
+- Small bowel lymphoma
+- Melanoma metastasis
+= Segmental resection with nodes; Whipple for the second part of the duodenum.
+## 3 Adhesive small bowel obstruction | Small Intestinal Obstruction
+? Crampy pain, vomiting, dilated loops and a transition point in a patient with prior laparotomy.
+- Paralytic ileus
+- Gallstone ileus
+- Colonic volvulus
+= Contrast reaching the colon by 24 hours predicts success without surgery.
+= Operate for peritonitis, ischemia or closed loop.
+## 3 Closed-loop obstruction | Small Intestinal Obstruction
+? A C-shaped dilated segment with two adjacent transition points and mesenteric edema.
+- Paralytic ileus
+- Partial small bowel obstruction
+- Ogilvie syndrome
+= Operate at once. A normal lactate does not exclude strangulation.
+## 1 Short bowel syndrome | -
+? Malabsorption with less than 200 cm of small intestine, milder if the ileocecal valve and colon remain.
+- Celiac disease
+- Bacterial overgrowth
+- Radiation enteritis
+= Ileal loss: B12 deficiency, bile salt diarrhea, oxalate kidney stones.
+= Teduglutide can cut parenteral nutrition needs.
+# Colon
+## 3 Acute appendicitis | Appendicitis
+? Periumbilical pain that moves to the right lower quadrant, with anorexia before vomiting.
+- Mesenteric adenitis
+- Cecal diverticulitis
+- Ovarian torsion
+= Laparoscopic appendectomy within 24 hours.
+= An appendicolith makes antibiotics alone more likely to fail.
+## 2 Appendiceal neuroendocrine tumor | Appendicitis
+? The most common neoplasm found in an appendectomy specimen, usually a small yellow nodule at the tip.
+- Appendiceal mucinous neoplasm
+- Appendiceal adenocarcinoma
+- Carcinoid syndrome
+= Under 1 cm: appendectomy is enough.
+= Over 2 cm: right hemicolectomy.
+## 3 C. difficile colitis | C. difficile Colitis
+? Watery diarrhea, very high white count and pseudomembranes after antibiotics.
+- Ischemic colitis
+- Ulcerative colitis
+- CMV colitis
+= Fidaxomicin preferred, or oral vancomycin.
+= Shock: total colectomy, or loop ileostomy with lavage.
+## 3 Right-sided colon cancer | Colon Cancer
+? An older adult with fatigue, iron deficiency anemia and a bulky cecal mass, but no change in bowel habit.
+- Left-sided colon cancer
+- Angiodysplasia
+- Rectal cancer
+= Right colectomy with at least 12 nodes.
+= Any positive node (stage III): adjuvant FOLFOX or CAPOX.
+## 2 Left-sided colon cancer | Colon Cancer
+? Narrow stools, alternating bowel habits and an apple-core lesion that causes large bowel obstruction.
+- Right-sided colon cancer
+- Diverticular stricture
+- Sigmoid volvulus
+= Obstructed: resect, divert, or stent as a bridge.
+= Do a colonoscopy after any presumed diverticular stricture.
+## 3 Malignant colon polyp | Colonic Polyps
+? Invasive cancer in a removed polyp. A margin of 1 mm or more, good grade and no lymphovascular invasion mean no colectomy.
+- Hyperplastic polyp
+- Tubular adenoma
+- Carcinoma in situ of the colon
+= Colectomy for poor grade, vessel invasion, close margin or deep submucosal invasion.
+## 2 Villous adenoma | Colonic Polyps
+? The adenoma type with the highest cancer risk. A large rectal one can cause mucus diarrhea with low potassium.
+- Tubular adenoma
+- Hyperplastic polyp
+- Juvenile polyp
+= Repeat colonoscopy in 3 years for villous features, size of 10 mm or more, or high-grade dysplasia.
+## 3 Sigmoid volvulus | Colonic Volvulus and Obstruction
+? A constipated nursing home resident has a bent inner tube pointing to the right upper quadrant on x-ray.
+- Cecal volvulus
+- Ogilvie syndrome
+- Toxic megacolon
+= Detorse by endoscopy, then resect during the same admission.
+= Peritonitis: straight to surgery.
+## 3 Cecal volvulus | Colonic Volvulus and Obstruction
+? A dilated loop shaped like a kidney points to the left upper quadrant, from a poorly fixed right colon.
+- Sigmoid volvulus
+- Ogilvie syndrome
+- Closed-loop obstruction
+= Right colectomy. Do not try endoscopic detorsion.
+## 3 Ogilvie syndrome | Colonic Volvulus and Obstruction
+? Massive colon dilation after hip surgery, with no mechanical blockage on CT.
+- Sigmoid volvulus
+- Paralytic ileus
+- Toxic megacolon
+= Fix electrolytes, stop opioids.
+= Cecum over 12 cm or 3 days: neostigmine on a monitor, then colonoscopy.
+## 3 Acute diverticulitis | Diverticulitis
+? Left lower quadrant pain, fever and sigmoid thickening with fat stranding around outpouchings.
+- Ischemic colitis
+- Sigmoid colon cancer
+- Epiploic appendagitis
+= Abscess over 3 to 4 cm: percutaneous drain.
+= Colonoscopy 6 to 8 weeks later to exclude cancer.
+## 2 Colovesical fistula | Diverticulitis
+? Air in the urine and repeated urinary infections in a man with sigmoid disease.
+- Colovaginal fistula
+- Emphysematous cystitis
+- Bladder cancer
+= Diverticulitis is the most common cause. CT shows air in the bladder.
+= Sigmoid resection with bladder repair or drainage.
+## 2 Irritable bowel syndrome | Functional Intestinal Disorders
+? Recurrent pain related to defecation with altered stool form, and no bleeding, weight loss or night symptoms.
+- Crohn disease
+- Colonic inertia
+- Celiac disease
+= Rome criteria. Alarm features need colonoscopy.
+= No surgery: fiber, antispasmodics, diet change.
+## 2 Colonic inertia | Functional Intestinal Disorders
+? A young woman has one stool a week, normal colonoscopy and markers scattered through the colon on day 5.
+- Irritable bowel syndrome
+- Pelvic outlet dysfunction
+- Hirschsprung disease
+= Test the pelvic floor before surgery.
+= Refractory: total colectomy with ileorectal anastomosis.
+## 3 Ischemic colitis | Ischemic Colitis
+? Cramps and bloody stool after aortic surgery or low flow, worst at the splenic flexure.
+- C. difficile colitis
+- Ulcerative colitis
+- Acute mesenteric ischemia
+= Most heal with fluids, bowel rest and antibiotics.
+= After aortic repair: sigmoidoscopy. Full-thickness necrosis: resect.
+## 3 Diverticular bleeding | Lower Gastrointestinal Bleeding
+? Sudden painless large-volume red blood in an older adult. It is the most common cause of major lower GI hemorrhage.
+- Angiodysplasia
+- Hemorrhoids
+- Ischemic colitis
+= Most stop on their own.
+= Unstable: CT angiography, then embolization, after excluding an upper source.
+## 2 Angiodysplasia | Lower Gastrointestinal Bleeding
+? Recurrent cecal bleeding in a patient with aortic stenosis or kidney failure.
+- Diverticular bleeding
+- Dieulafoy lesion
+- Meckel diverticulum
+= Heyde syndrome is the link with aortic stenosis.
+= Argon plasma coagulation.
+## 3 Familial adenomatous polyposis | Polyposis Syndromes
+? An APC mutation with over 100 colon adenomas in the teens and near-certain cancer by 40.
+- Lynch syndrome
+- Peutz-Jeghers syndrome
+- Juvenile polyposis
+= Proctocolectomy by the late teens or early 20s.
+= After that: duodenal cancer and desmoids are the threats.
+## 3 Lynch syndrome | Polyposis Syndromes
+? Mismatch repair mutation with early right-sided colon cancer, few polyps, and endometrial cancer in the family.
+- Familial adenomatous polyposis
+- MUTYH-associated polyposis
+- Li-Fraumeni syndrome
+= Colonoscopy every 1 to 2 years from age 20 to 25.
+= Endometrial is the most common cancer outside the colon.
+## 1 Peutz-Jeghers syndrome | Polyposis Syndromes
+? Dark spots on the lips, hamartomatous polyps and intussusception from an STK11 mutation.
+- Juvenile polyposis
+- Cowden syndrome
+- Familial adenomatous polyposis
+= High lifetime risk of breast, colon and pancreatic cancer.
+## 3 Ulcerative colitis | Ulcerative Colitis
+? Bloody diarrhea with continuous mucosal inflammation from the rectum upward and crypt abscesses.
+- Crohn disease
+- Ischemic colitis
+- C. difficile colitis
+= Elective: proctocolectomy with ileal pouch.
+= Surveillance colonoscopy from 8 years after onset.
+## 3 Toxic megacolon | Ulcerative Colitis
+? Fever, tachycardia and a transverse colon over 6 cm during a severe colitis flare.
+- Ogilvie syndrome
+- Sigmoid volvulus
+- Paralytic ileus
+= No improvement in 24 to 72 hours, or perforation: total abdominal colectomy with end ileostomy.
+= Do not build a pouch in the emergency.
+## 2 Pouchitis | Ulcerative Colitis
+? Cramps, urgency and more stools months after ileal pouch-anal anastomosis.
+- Adhesive small bowel obstruction
+- Pouch-vaginal fistula
+- Anastomotic leak
+= Most common late pouch problem. Ciprofloxacin or metronidazole.
+# Anorectal
+## 3 Anal squamous cell carcinoma | Anal Cancer
+? An HPV 16 cancer cured by fluorouracil, mitomycin and radiation, without surgery first.
+- Low rectal adenocarcinoma
+- Anal melanoma
+- Perianal Paget disease
+= Nigro protocol. Allow up to 6 months for full response.
+= Persistent or recurrent: abdominoperineal resection.
+## 2 Anal condyloma | Anal Dysplasia and STDs
+? Cauliflower-like perianal warts from HPV 6 and 11.
+- Condyloma lata
+- Anal squamous cell carcinoma
+- Skin tags
+= Excise or fulgurate, and look inside the canal.
+= Flat, moist lesions of syphilis are condyloma lata.
+## 2 High-grade anal dysplasia | Anal Dysplasia and STDs
+? A precancerous lesion found by high-resolution anoscopy, most often in men with HIV.
+- Anal condyloma
+- Anal melanoma
+- Anal squamous cell carcinoma
+= Treating it lowers progression to cancer in people with HIV (ANCHOR trial).
+## 3 Anal fissure | Anal Fissure
+? Tearing pain with bowel movements and a posterior midline split with a sentinel tag.
+- Thrombosed external hemorrhoid
+- Perianal abscess
+- Proctalgia fugax
+= Fiber, sitz baths, topical nifedipine or nitroglycerin.
+= Then lateral internal sphincterotomy. Lateral ones suggest Crohn disease or infection.
+## 3 Perianal abscess | Anorectal Abscess and Fistulae
+? Constant throbbing anal pain, fever and a tender swelling from a blocked cryptoglandular gland.
+- Thrombosed external hemorrhoid
+- Anal fissure
+- Pilonidal disease
+= Drain now. Do not wait for fluctuance, and antibiotics alone fail.
+= A third to half become a fistula.
+## 3 Fistula in ano | Anorectal Abscess and Fistulae
+? Persistent drainage from a perianal opening weeks after an abscess was drained. Goodsall rule predicts its path.
+- Pilonidal disease
+- Hidradenitis suppurativa
+- Perianal abscess
+= Low and simple: fistulotomy.
+= Over a third of the sphincter, Crohn, or anterior in women: seton, LIFT or flap.
+## 3 Internal hemorrhoids | Hemorrhoids
+? Painless bright red bleeding with bowel movements from cushions above the dentate line.
+- Thrombosed external hemorrhoid
+- Anal fissure
+- Rectal cancer
+= Fiber first, then banding for grades I to III.
+= Grade IV or failed banding: hemorrhoidectomy.
+## 3 Thrombosed external hemorrhoid | Hemorrhoids
+? A sudden, tender, purple perianal lump below the dentate line.
+- Internal hemorrhoids
+- Perianal abscess
+- Rectal prolapse
+= Within 72 hours: excise it. Later: treat symptoms.
+= Never band below the dentate line.
+## 3 Rectal cancer | Rectal Cancer
+? Bleeding and tenesmus from a tumor within 15 cm of the anal verge, staged by pelvic MRI.
+- Sigmoid colon cancer
+- Anal squamous cell carcinoma
+- Internal hemorrhoids
+= T3 or node positive: neoadjuvant therapy, then total mesorectal excision.
+= Mismatch repair deficient: immunotherapy first.
+## 2 Rectal prolapse | Rectal Prolapse
+? Full-thickness protrusion with concentric rings in an elderly woman who strains.
+- Prolapsed internal hemorrhoids
+- Rectocele
+- Rectal polyp
+= Fit: abdominal rectopexy (low recurrence).
+= Frail: perineal repair (Altemeier or Delorme).
+# Breast
+## 3 Atypical ductal hyperplasia | Atypical Hyperplasia, Flat Epithelial Atypia, and Lobular Carcinoma in Situ
+? A core biopsy finding that raises cancer risk about fourfold and must be excised because some hide DCIS.
+- Lobular carcinoma in situ
+- Usual ductal hyperplasia
+- Radial scar
+= Upgraded to cancer in 10 to 20 percent on excision.
+= Then offer chemoprevention such as tamoxifen.
+## 3 Lobular carcinoma in situ | Atypical Hyperplasia, Flat Epithelial Atypia, and Lobular Carcinoma in Situ
+? An E-cadherin negative marker lesion that raises cancer risk in both breasts by about 1 percent a year.
+- Atypical ductal hyperplasia
+- Ductal carcinoma in situ
+- Invasive lobular carcinoma
+= Classic type does not need clear margins. Pleomorphic type does.
+= Tamoxifen, raloxifene or an aromatase inhibitor halves the risk.
+## 2 Periductal mastitis | Benign Inflammatory Disease of the Breast
+? Recurrent abscesses and fistulas beside the areola in a young smoker who is not breastfeeding.
+- Lactational mastitis
+- Mammary duct ectasia
+- Granulomatous mastitis
+= Zuska disease: squamous metaplasia blocks the duct.
+= Stop smoking; excise the involved duct once calm.
+## 3 Lactational mastitis | Breast Disease During Pregnancy and Lactation
+? A warm, tender red wedge of breast with fever 3 weeks after delivery, usually from Staphylococcus aureus.
+- Inflammatory breast cancer
+- Periductal mastitis
+- Galactocele
+= Antibiotics and keep breastfeeding.
+= Abscess: ultrasound-guided aspiration, repeated as needed.
+## 1 Galactocele | Breast Disease During Pregnancy and Lactation
+? A smooth, painless milk-filled cyst in a woman who is breastfeeding or has just stopped.
+- Fibroadenoma
+- Breast abscess
+- Simple breast cyst
+= Aspiration makes the diagnosis and treats it.
+## 2 Pregnancy-associated breast cancer | Breast Disease During Pregnancy and Lactation
+? A mass during gestation or within a year of delivery. Chemotherapy is safe after the first trimester; radiation is not.
+- Lactating adenoma
+- Galactocele
+- Inflammatory breast cancer
+= Biopsy any mass that lasts over 2 weeks.
+= Avoid radiation, tamoxifen, trastuzumab and blue dye.
+## 3 Simple breast cyst | Breast Mass
+? A smooth, fluctuating mass that is anechoic with a thin wall and posterior enhancement on ultrasound.
+- Fibroadenoma
+- Complex breast mass
+- Fat necrosis
+= Leave it alone unless painful.
+= After aspiration, biopsy if bloody or if a mass remains.
+## 3 Ductal carcinoma in situ | Ductal Carcinoma in Situ
+? Clustered or linear branching calcifications, with malignant cells still inside the basement membrane.
+- Invasive ductal carcinoma
+- Lobular carcinoma in situ
+- Fat necrosis
+= Lumpectomy with radiation and a 2 mm margin.
+= Sentinel node biopsy only with mastectomy.
+## 2 Fat necrosis | Fat Necrosis, Fibrocystic Changes, and Radial Scar
+? A firm, irregular lump with oil cysts and rim calcifications after breast trauma or surgery.
+- Invasive ductal carcinoma
+- Fibroadenoma
+- Radial scar
+= Mimics cancer, so biopsy if imaging is not typical. No cancer risk.
+## 2 Fibrocystic change | Fat Necrosis, Fibrocystic Changes, and Radial Scar
+? Lumpy, tender breasts on both sides that peak before menses.
+- Fibroadenoma
+- Mastitis
+- Ductal carcinoma in situ
+= Reassure: supportive bra and NSAIDs. No added risk without atypia.
+## 2 Radial scar | Fat Necrosis, Fibrocystic Changes, and Radial Scar
+? A spiculated lesion with a central fibroelastotic core and radiolucent center that mimics cancer.
+- Fat necrosis
+- Tubular carcinoma
+- Atypical ductal hyperplasia
+= Core biopsy; excise if there is atypia, discordance or a large lesion.
+## 3 Fibroadenoma | Fibroadenoma and Phyllodes Tumors
+? The most common breast mass in young women: firm, rubbery and very mobile.
+- Phyllodes tumor
+- Simple breast cyst
+- Fibrocystic change
+= Under 30: ultrasound first, then core biopsy if needed.
+= Observe. Excise if growing, painful or over about 3 cm.
+## 3 Phyllodes tumor | Fibroadenoma and Phyllodes Tumors
+? A fast-growing breast mass with leaf-like architecture and a cellular stroma.
+- Fibroadenoma
+- Breast lymphoma
+- Invasive ductal carcinoma
+= Wide excision; no axillary surgery, because it spreads by blood to the lung.
+## 2 Gynecomastia | Gynecomastia and Male Breast Cancer
+? A tender rubbery disc centered under the nipple in a man taking spironolactone.
+- Male breast cancer
+- Lipoma
+- Breast abscess
+= Stop the cause: spironolactone, marijuana, steroids, cirrhosis.
+= An off-center hard mass needs mammogram and biopsy.
+## 2 Male breast cancer | Gynecomastia and Male Breast Cancer
+? A hard, off-center subareolar mass in a 65-year-old man, tied most strongly to BRCA2.
+- Gynecomastia
+- Fat necrosis
+- Epidermoid cyst
+= Usually ER positive. Mastectomy, sentinel node and tamoxifen.
+= Genetic testing for all.
+## 3 BRCA1 mutation | Hereditary Breast Cancer
+? Triple-negative breast cancer in the 30s with the higher ovarian risk, about 40 percent lifetime.
+- BRCA2 mutation
+- CDH1 mutation
+- PALB2 mutation
+= Yearly MRI from 25. Offer bilateral mastectomy.
+= Remove tubes and ovaries at 35 to 40.
+## 2 BRCA2 mutation | Hereditary Breast Cancer
+? A tumor suppressor defect linked to ER-positive breast cancer, male breast cancer, pancreatic and prostate cancer.
+- BRCA1 mutation
+- TP53 mutation
+- PTEN mutation
+= Remove tubes and ovaries at 40 to 45.
+= PARP inhibitors work in mutation carriers.
+## 3 Inflammatory breast cancer | Inflammatory Breast Cancer
+? Rapid redness and peau d'orange that ignores antibiotics, from tumor in the dermal lymphatics.
+- Lactational mastitis
+- Paget disease of the nipple
+- Breast cellulitis
+= Chemotherapy, then modified radical mastectomy, then radiation.
+= No sentinel node, no lumpectomy, no immediate reconstruction.
+## 3 Invasive ductal carcinoma | Invasive Breast Carcinoma
+? The most common breast malignancy: a hard, fixed, spiculated mass that keeps E-cadherin.
+- Invasive lobular carcinoma
+- Fibroadenoma
+- Radial scar
+= Lumpectomy plus radiation equals mastectomy for survival.
+= Margin: no ink on tumor. Check ER, PR and HER2.
+## 3 Invasive lobular carcinoma | Invasive Breast Carcinoma
+? A breast cancer with single-file cells and no E-cadherin that hides on mammogram and is often multifocal.
+- Invasive ductal carcinoma
+- Lobular carcinoma in situ
+- Medullary breast carcinoma
+= Consider MRI for extent. It can spread to peritoneum and GI tract.
+## 3 HER2-positive breast cancer | Invasive Breast Carcinoma
+? An aggressive subtype treated with trastuzumab and pertuzumab, which can lower the ejection fraction.
+- Triple-negative breast cancer
+- Luminal A breast cancer
+- Ductal carcinoma in situ
+= Over 2 cm or node positive: neoadjuvant therapy.
+= Echo before and during. The heart effect is usually reversible.
+## 3 One or two positive sentinel nodes | Management of the Axilla in Breast Cancer
+? In a T1 or T2 cancer treated with lumpectomy and whole-breast radiation, this axillary finding no longer needs dissection.
+- Clinically matted axillary nodes
+- Four positive sentinel nodes
+- Residual nodal disease after chemotherapy
+= ACOSOG Z0011: same survival without dissection.
+= Three or more positive generally means levels I and II dissection.
+## 2 Long thoracic nerve injury | Management of the Axilla in Breast Cancer
+? After axillary dissection, the shoulder blade wings out when the patient pushes on a wall.
+- Thoracodorsal nerve injury
+- Intercostobrachial nerve injury
+- Medial pectoral nerve injury
+= Serratus anterior is weak.
+= Thoracodorsal is latissimus; intercostobrachial numbs the inner arm.
+## 3 Intraductal papilloma | Nipple Discharge and Intraductal Papilloma
+? The most common cause of spontaneous bloody discharge from a single duct.
+- Mammary duct ectasia
+- Ductal carcinoma in situ
+- Prolactinoma
+= Image first, then duct excision.
+## 2 Mammary duct ectasia | Nipple Discharge and Intraductal Papilloma
+? Thick, green or black discharge from several openings in a woman near menopause.
+- Intraductal papilloma
+- Prolactinoma
+- Paget disease of the nipple
+= Benign dilation of ducts. Reassure if imaging is normal.
+## 3 Paget disease of the nipple | Paget Disease of the Nipple
+? A scaly rash that starts on the nipple, with large pale cells in the epidermis and usually cancer beneath.
+- Eczema of the areola
+- Inflammatory breast cancer
+- Mammary duct ectasia
+= Punch biopsy plus mammogram.
+= Over 85 percent have underlying DCIS or invasive cancer.
+## 2 Capsular contracture | Postmastectomy Reconstruction Options
+? A hard, painful, distorted implant, made far more likely by radiation.
+- Implant rupture
+- Implant-associated large cell lymphoma
+- Seroma
+= If radiation is planned, prefer the patient's own tissue or delay.
+## 1 Implant-associated large cell lymphoma | Postmastectomy Reconstruction Options
+? Late fluid around a textured implant with CD30-positive, ALK-negative cells.
+- Capsular contracture
+- Implant rupture
+- Inflammatory breast cancer
+= Remove the implant and the whole capsule.
+## 3 BI-RADS 3 lesion | Radiographic Abnormalities of the Breast
+? A mammogram category with under 2 percent cancer risk that is rechecked at 6 months.
+- BI-RADS 0 lesion
+- BI-RADS 2 lesion
+- BI-RADS 4 lesion
+= 0 needs more imaging, 4 and 5 need core biopsy.
+= Suspicious image with benign core is discordant: excise.
+# Endocrine
+## 3 Cushing disease | Hypercortisolism and Cushing Syndrome/Disease
+? High cortisol with high ACTH that suppresses with high-dose dexamethasone.
+- Cortisol-secreting adrenal adenoma
+- Ectopic ACTH syndrome
+- Exogenous steroid use
+= A pituitary adenoma: transsphenoidal resection.
+= Unclear source: inferior petrosal sinus sampling.
+## 3 Cortisol-secreting adrenal adenoma | Hypercortisolism and Cushing Syndrome/Disease
+? High cortisol with a low ACTH and a 3 cm adrenal mass.
+- Cushing disease
+- Ectopic ACTH syndrome
+- Aldosterone-producing adenoma
+= Laparoscopic adrenalectomy.
+= Give steroids afterward, because the other adrenal is suppressed.
+## 2 Ectopic ACTH syndrome | Hypercortisolism and Cushing Syndrome/Disease
+? High cortisol, very high ACTH, no dexamethasone suppression and a lung tumor.
+- Cushing disease
+- Cortisol-secreting adrenal adenoma
+- Carcinoid syndrome
+= Small cell lung cancer or bronchial carcinoid. Low potassium is a clue.
+## 3 Primary hyperparathyroidism | Hyperparathyroidism
+? High calcium with an unsuppressed PTH, kidney stones and bone loss, 85 percent from one adenoma.
+- Secondary hyperparathyroidism
+- Hypercalcemia of malignancy
+- Familial hypocalciuric hypercalcemia
+= No symptoms: operate if under 50, calcium over 1 above normal, stones, osteoporosis or GFR under 60.
+= PTH should drop 50 percent at 10 minutes.
+## 3 Secondary hyperparathyroidism | Hyperparathyroidism
+? High PTH with low or normal calcium and high phosphate in a dialysis patient.
+- Primary hyperparathyroidism
+- Tertiary hyperparathyroidism
+- Parathyroid cancer
+= Binders, vitamin D, cinacalcet first.
+= Surgery for bone pain, calciphylaxis or persistently very high PTH.
+## 2 Tertiary hyperparathyroidism | Hyperparathyroidism
+? High calcium and high PTH that persist after a successful kidney transplant.
+- Primary hyperparathyroidism
+- Secondary hyperparathyroidism
+- Familial hypocalciuric hypercalcemia
+= Glands have become autonomous. Remove 3.5 glands.
+## 2 Familial hypocalciuric hypercalcemia | Hyperparathyroidism
+? Mildly high calcium and PTH with a urine calcium clearance ratio below 0.01.
+- Primary hyperparathyroidism
+- Hypercalcemia of malignancy
+- Milk-alkali syndrome
+= Calcium-sensing receptor mutation. Never operate.
+## 2 Hungry bone syndrome | Hyperparathyroidism
+? After parathyroidectomy, calcium and phosphate both fall while alkaline phosphatase is high.
+- Hypoparathyroidism
+- Vitamin D toxicity
+- Pseudohypoparathyroidism
+= In hypoparathyroidism, phosphate is high instead.
+= Aggressive calcium, calcitriol and magnesium.
+## 3 Graves disease | Hyperthyroidism
+? Hyperthyroidism from TSH receptor antibodies, with bulging eyes and diffuse uptake.
+- Toxic multinodular goiter
+- Subacute thyroiditis
+- Toxic adenoma
+= Severe eye disease or large goiter: total thyroidectomy, not iodine.
+= Make euthyroid first. Propylthiouracil in the first trimester.
+## 2 Toxic adenoma | Hyperthyroidism
+? One hot nodule on scan with the rest of the gland suppressed and a low TSH.
+- Graves disease
+- Toxic multinodular goiter
+- Papillary thyroid cancer
+= Hot nodules are almost never cancer: no FNA.
+= Lobectomy or radioactive iodine.
+## 2 Toxic multinodular goiter | Hyperthyroidism
+? An older patient with weight loss, atrial fibrillation and patchy uptake after an iodine contrast load.
+- Graves disease
+- Toxic adenoma
+- Hashimoto thyroiditis
+= Jod-Basedow effect: iodine triggers excess hormone.
+= Total thyroidectomy if compressive.
+## 2 Thyroid storm | Hyperthyroidism
+? Fever, delirium and fast atrial fibrillation after surgery in an undertreated hyperthyroid patient.
+- Malignant hyperthermia
+- Pheochromocytoma crisis
+- Septic shock
+= Beta-blocker, propylthiouracil, iodine an hour later, steroids. No aspirin.
+## 3 Nonfunctioning adrenal adenoma | Incidental Adrenal Mass
+? A 2 cm homogeneous adrenal mass of 5 Hounsfield units with normal hormone tests.
+- Pheochromocytoma
+- Adrenocortical carcinoma
+- Adrenal metastasis
+= Test all for cortisol; metanephrines if over 10 HU; aldosterone if hypertensive.
+= Resect if functional, suspicious or over 4 cm.
+## 1 Adrenocortical carcinoma | -
+? A large irregular adrenal mass that makes cortisol and androgens together.
+- Pheochromocytoma
+- Nonfunctioning adrenal adenoma
+- Cortisol-secreting adrenal adenoma
+= Open en bloc resection, then mitotane. Never biopsy or rupture it.
+## 3 Pheochromocytoma | Pheochromocytoma
+? Episodic headache, sweating and palpitations with high plasma metanephrines.
+- Carcinoid syndrome
+- Aldosterone-producing adenoma
+- Thyroid storm
+= Alpha-block first, then beta. The reverse causes crisis.
+= Offer genetic testing to all.
+## 2 Postoperative hypothyroidism | Postoperative Hypothyroidism
+? Fatigue, weight gain, cold intolerance and a high TSH weeks after total thyroidectomy.
+- Postoperative hypoparathyroidism
+- Recurrent laryngeal nerve injury
+- Secondary adrenal insufficiency
+= Levothyroxine about 1.6 mcg/kg a day; recheck TSH at 6 to 8 weeks.
+= After lobectomy, about 1 in 4 or 5 need it.
+## 3 Postoperative hypoparathyroidism | -
+? Tingling around the mouth and a cheek twitch on tapping the facial nerve, a day after total thyroidectomy.
+- Postoperative hypothyroidism
+- Hyperventilation
+- Hungry bone syndrome
+= Low PTH predicts it. Calcium and calcitriol; IV calcium if severe.
+= Implant devascularized glands in the sternocleidomastoid.
+## 3 Neck hematoma after thyroidectomy | -
+? Tense swelling and stridor within hours of thyroid surgery.
+- Bilateral recurrent laryngeal nerve injury
+- Tracheomalacia
+- Laryngospasm
+= Open the wound at the bedside first, then intubate.
+## 2 Recurrent laryngeal nerve injury | -
+? A hoarse, breathy voice after thyroidectomy with one vocal cord fixed near the midline.
+- External superior laryngeal nerve injury
+- Vocal cord edema from intubation
+- Hypoglossal nerve injury
+= Both sides injured: airway obstruction, tracheostomy.
+= Loss of high pitch only is the external superior laryngeal nerve.
+## 3 Primary aldosteronism | Primary Aldosteronism
+? Resistant hypertension and low potassium with high aldosterone and suppressed renin.
+- Renal artery stenosis
+- Pheochromocytoma
+- Cushing disease
+= Adrenal vein sampling before surgery in most over 35.
+= One side: adrenalectomy. Both: spironolactone.
+## 3 Papillary thyroid cancer | Thyroid Cancer
+? The most common thyroid cancer: psammoma bodies, clear nuclei, BRAF mutation and lymphatic spread.
+- Follicular thyroid cancer
+- Medullary thyroid cancer
+- Anaplastic thyroid cancer
+= Low risk and 2 cm or less: lobectomy.
+= Positive lateral node: total thyroidectomy with compartment neck dissection.
+## 3 Follicular thyroid cancer | Thyroid Cancer
+? A thyroid cancer FNA cannot diagnose, because it needs capsular or vascular invasion. It spreads by blood to bone and lung.
+- Papillary thyroid cancer
+- Medullary thyroid cancer
+- Follicular adenoma
+= Bethesda IV: molecular testing or diagnostic lobectomy.
+= Metastases take up radioactive iodine after total thyroidectomy.
+## 3 Medullary thyroid cancer | Thyroid Cancer
+? Cancer from parafollicular C cells that makes calcitonin and CEA, shows amyloid and does not take up iodine.
+- Papillary thyroid cancer
+- Follicular thyroid cancer
+- Thyroid lymphoma
+= Rule out pheochromocytoma first. RET testing for all.
+= Total thyroidectomy with central neck dissection.
+## 2 Anaplastic thyroid cancer | Thyroid Cancer
+? An elderly patient's neck mass doubles within weeks, causing stridor. Always stage IV.
+- Thyroid lymphoma
+- Medullary thyroid cancer
+- Subacute thyroiditis
+= Secure the airway and test BRAF V600E fast: dabrafenib with trametinib.
+## 2 Thyroid lymphoma | Thyroid Cancer
+? Rapid thyroid growth in a woman with long-standing Hashimoto disease.
+- Anaplastic thyroid cancer
+- Papillary thyroid cancer
+- Multinodular goiter
+= Core biopsy. Chemotherapy with or without radiation, not surgery.
+## 3 Hashimoto thyroiditis | Thyroiditis
+? The most common cause of hypothyroidism, with anti-TPO antibodies and lymphocytic infiltration.
+- Subacute thyroiditis
+- Graves disease
+- Riedel thyroiditis
+= Levothyroxine. Fast growth means lymphoma until excluded.
+## 2 Subacute thyroiditis | Thyroiditis
+? A painful, tender thyroid after a viral illness with a high ESR and low iodine uptake.
+- Hashimoto thyroiditis
+- Acute suppurative thyroiditis
+- Graves disease
+= NSAIDs, then steroids, plus a beta-blocker for symptoms. Resolves on its own.
+## 1 Riedel thyroiditis | Thyroiditis
+? A woody, rock-hard thyroid from fibrosis that invades nearby structures, linked to IgG4 disease.
+- Anaplastic thyroid cancer
+- Hashimoto thyroiditis
+- Subacute thyroiditis
+= Biopsy to exclude cancer. Steroids; isthmusectomy to free the airway.
+## 3 Substernal goiter | Thyroid Nodule
+? Raising both arms flushes the face and distends the neck veins.
+- Superior vena cava syndrome
+- Thymoma
+- Thyroid lymphoma
+= Pemberton sign. Remove it, usually through the neck.
+= Blood supply is still the inferior thyroid artery.
+## 3 Follicular neoplasm | Thyroid Nodule
+? A Bethesda IV thyroid nodule with a 25 to 40 percent chance of cancer.
+- Colloid nodule
+- Atypia of undetermined significance
+- Papillary thyroid cancer
+= FNA cannot see capsular invasion.
+= Molecular testing or diagnostic lobectomy.
+## 2 MEN 1 | -
+? Menin mutation: parathyroid hyperplasia, pancreatic endocrine tumors and pituitary adenoma.
+- MEN 2A
+- MEN 2B
+- Von Hippel-Lindau disease
+= Treat hyperparathyroidism first (3.5 glands and thymus).
+## 2 MEN 2A | -
+? RET mutation: medullary thyroid cancer, pheochromocytoma and hyperparathyroidism.
+- MEN 1
+- MEN 2B
+- Neurofibromatosis type 1
+= Remove the pheochromocytoma first.
+= Codon 634: thyroidectomy by age 5.
+## 2 MEN 2B | -
+? Mucosal neuromas, a marfanoid build, medullary thyroid cancer and pheochromocytoma, without parathyroid disease.
+- MEN 1
+- MEN 2A
+- Marfan syndrome
+= RET M918T: thyroidectomy in the first year of life.
+## 1 Parathyroid cancer | -
+? Calcium over 14, very high PTH and a palpable neck mass stuck to the thyroid.
+- Parathyroid adenoma
+- Hypercalcemia of malignancy
+- Medullary thyroid cancer
+= En bloc resection with the thyroid lobe. Do not rupture it.
+# Skin and soft tissue
+## 2 Hidradenitis suppurativa | Hidradenitis Suppurativa
+? Recurrent painful nodules, tunnels and scars in the armpits and groin of a smoker.
+- Pilonidal disease
+- Carbuncle
+- Cutaneous Crohn disease
+= Stop smoking, clindamycin, adalimumab.
+= Wide excision cures an area; drainage alone recurs.
+## 3 Melanoma | Melanoma and Nevi
+? A changing, asymmetric dark lesion whose outlook depends most on Breslow thickness.
+- Seborrheic keratosis
+- Pigmented basal cell carcinoma
+- Dysplastic nevus
+= Margins: 1 cm up to 1 mm, 1 to 2 cm for 1 to 2 mm, 2 cm beyond.
+= Sentinel node over 0.8 mm or ulcerated. No completion dissection.
+## 2 Acral lentiginous melanoma | Melanoma and Nevi
+? The most common melanoma in dark skin, found on soles, palms and under nails.
+- Superficial spreading melanoma
+- Subungual hematoma
+- Lentigo maligna
+= Pigment on the nail fold (Hutchinson sign) needs a nail matrix biopsy.
+## 3 Basal cell carcinoma | Nonmelanoma Skin Cancers
+? A pearly papule with fine vessels and a rolled edge that almost never metastasizes.
+- Squamous cell carcinoma of the skin
+- Merkel cell carcinoma
+- Actinic keratosis
+= 4 mm margins, or Mohs on the central face. Morpheaform is aggressive.
+## 3 Squamous cell carcinoma of the skin | Nonmelanoma Skin Cancers
+? A scaly, ulcerated lesion arising from actinic keratosis, and the leading skin cancer after transplant.
+- Basal cell carcinoma
+- Merkel cell carcinoma
+- Keratoacanthoma
+= Can spread to nodes. 4 to 6 mm margins or Mohs.
+## 2 Marjolin ulcer | Nonmelanoma Skin Cancers
+? A cancer that develops in a decades-old burn scar or chronic draining wound.
+- Venous stasis ulcer
+- Pyoderma gangrenosum
+- Merkel cell carcinoma
+= An aggressive squamous cell carcinoma. Biopsy the edge and excise widely.
+## 2 Merkel cell carcinoma | Nonmelanoma Skin Cancers
+? A fast-growing painless violet nodule in an elderly patient, CK20 positive, from a polyomavirus.
+- Amelanotic melanoma
+- Basal cell carcinoma
+- Kaposi sarcoma
+= Wide excision, sentinel node and radiation. PD-1 or PD-L1 drugs if advanced.
+## 2 Pilonidal disease | Pilonidal Disease
+? A hairy young man has a painful draining sinus in the natal cleft.
+- Fistula in ano
+- Hidradenitis suppurativa
+- Perianal abscess
+= Drain off midline when acute.
+= Recurrent: off-midline flap closure.
+## 2 Stage 3 pressure injury | Pressure Ulcer
+? A sacral wound through full-thickness skin into fat, with no exposed bone, tendon or muscle.
+- Stage 2 pressure injury
+- Stage 4 pressure injury
+- Deep tissue injury
+= Offload, feed and debride before any flap.
+= Exposed bone makes it stage 4.
+## 3 Soft tissue sarcoma | Sarcoma
+? A painless, deep thigh mass over 5 cm. Grade determines prognosis and it spreads to the lung.
+- Lipoma
+- Intramuscular hematoma
+- Desmoid tumor
+= MRI, then core biopsy along the planned incision.
+= Wide excision with radiation; chest CT for staging.
+## 2 Retroperitoneal liposarcoma | Sarcoma
+? A huge fatty mass displaces the kidney, and local recurrence is the usual cause of death.
+- Renal angiomyolipoma
+- Adrenal myelolipoma
+- Retroperitoneal lymphoma
+= En bloc resection, taking stuck organs. MDM2 amplification supports the diagnosis.
+## 1 Stewart-Treves syndrome | Sarcoma
+? Purple nodules in a chronically swollen arm 10 years after axillary dissection.
+- Kaposi sarcoma
+- Cellulitis
+- Radiation dermatitis
+= Lymphangiosarcoma from long-standing lymphedema. Poor prognosis.
+## 3 Necrotizing soft tissue infection | Soft Tissue Infections
+? Pain out of proportion, bullae, dishwater fluid and fat that peels off fascia easily.
+- Cellulitis
+- Pyoderma gangrenosum
+- Deep vein thrombosis
+= Debride now; do not wait for imaging. Look again in 24 hours.
+= Add clindamycin to block toxin.
+## 2 Clostridial gas gangrene | Soft Tissue Infections
+? Within 24 hours of injury: severe pain, bronze skin, crepitus and gram-positive rods with few neutrophils.
+- Group A streptococcal cellulitis
+- Vibrio vulnificus infection
+- Staphylococcal abscess
+= Alpha toxin (lecithinase). Debride, penicillin plus clindamycin.
+## 2 Vibrio vulnificus infection | Soft Tissue Infections
+? Hemorrhagic bullae and sepsis in a cirrhotic after raw oysters or seawater.
+- Clostridial gas gangrene
+- Cat bite infection
+- Necrotizing fasciitis from group A Streptococcus
+= Doxycycline plus ceftriaxone or ceftazidime, and early debridement.
+## 3 Lipoma | Soft Tissue Masses Evaluation
+? A soft, mobile, painless subcutaneous mass, unchanged for years and under 5 cm.
+- Soft tissue sarcoma
+- Epidermoid cyst
+- Ganglion cyst
+= Get MRI if deep, over 5 cm, growing or firm.
+## 2 Epidermoid cyst | Soft Tissue Masses Evaluation
+? A mobile skin nodule with a central punctum and cheesy keratin inside.
+- Lipoma
+- Pilomatricoma
+- Dermatofibroma
+= Remove the whole wall. If infected, drain now and excise later.
+# Critical care
+## 3 Abdominal compartment syndrome | Abdominal Compartment Syndrome
+? After massive resuscitation: tense abdomen, oliguria, high airway pressures and a bladder pressure over 20.
+- Tension pneumothorax
+- Hypovolemic shock
+- Acute respiratory distress syndrome
+= Sedate, paralyze, decompress stomach.
+= Still failing: decompressive laparotomy.
+## 3 Acetaminophen toxicity | Acute Liver Failure
+? The leading US cause of acute liver failure: ALT in the thousands, high INR and encephalopathy.
+- Ischemic hepatitis
+- Acute hepatitis B
+- Alcoholic hepatitis
+= N-acetylcysteine. King's College criteria for transplant.
+= Brain swelling is the feared cause of death.
+## 3 Anaphylaxis | Anaphylaxis
+? Hypotension, wheeze and hives minutes after an antibiotic dose.
+- Vasovagal reaction
+- Septic shock
+- Red man syndrome
+= IM epinephrine 0.3 to 0.5 mg in the thigh first.
+= Send tryptase. Watch for a second phase.
+## 3 Ventricular fibrillation | Cardiac Arrest
+? A pulseless patient with a chaotic rhythm and no organized complexes.
+- Pulseless electrical activity
+- Asystole
+- Atrial fibrillation
+= Defibrillate now, then CPR and epinephrine every 3 to 5 minutes. Amiodarone next.
+## 3 Pulseless electrical activity | Cardiac Arrest
+? The monitor shows organized complexes but there is no pulse, so hunt the Hs and Ts.
+- Ventricular fibrillation
+- Asystole
+- Cardiogenic shock
+= No shock: CPR, epinephrine and fix the cause.
+= In surgery think bleeding, tension pneumothorax, tamponade and embolism.
+## 3 Cardiogenic shock | Cardiac Failure and Cardiogenic Shock
+? Hypotension with a low cardiac index, high wedge pressure and high systemic resistance.
+- Hypovolemic shock
+- Septic shock
+- Neurogenic shock
+= Infarct: urgent revascularization. Norepinephrine plus an inotrope.
+## 3 Atrial fibrillation | Common Cardiac Arrhythmias
+? An irregularly irregular rhythm without P waves, peaking 2 to 4 days after surgery.
+- Multifocal atrial tachycardia
+- Sinus tachycardia
+- Ventricular tachycardia
+= Stable: fix potassium and magnesium, beta-blocker or diltiazem.
+= Unstable: synchronized cardioversion. Look for a leak or embolism.
+## 2 Torsades de pointes | Common Cardiac Arrhythmias
+? Polymorphic ventricular tachycardia with a twisting axis after ondansetron and haloperidol.
+- Ventricular fibrillation
+- Atrial fibrillation
+- Supraventricular tachycardia
+= IV magnesium. Stop drugs that prolong QT.
+## 3 Hyperkalemia | Derangements of Fluids and Acid Base
+? Peaked T waves, then a wide QRS, in crush injury or kidney failure.
+- Hypokalemia
+- Hypercalcemia
+- Hypocalcemia
+= Calcium gluconate first, then insulin with dextrose, then remove it.
+= Avoid succinylcholine in burns and spinal cord injury.
+## 2 Hypokalemia | Derangements of Fluids and Acid Base
+? U waves, flat T waves, ileus and weakness after days of diuretics.
+- Hyperkalemia
+- Hypomagnesemia
+- Hypocalcemia
+= If it will not correct, replace magnesium first.
+## 2 Hypocalcemia | Derangements of Fluids and Acid Base
+? A long QT, perioral tingling and carpal spasm when a blood pressure cuff is inflated.
+- Hypercalcemia
+- Hypokalemia
+- Hypermagnesemia
+= Add 0.8 for every 1 g albumin is under 4.
+= Massive transfusion causes it through citrate.
+## 3 Hypercalcemia of malignancy | Derangements of Fluids and Acid Base
+? The most common cause of severe high calcium in hospital patients, with a suppressed PTH.
+- Primary hyperparathyroidism
+- Familial hypocalciuric hypercalcemia
+- Tertiary hyperparathyroidism
+= Saline first, calcitonin for speed, zoledronic acid for duration.
+## 3 Hyponatremia with seizures | Derangements of Fluids and Acid Base
+? A sodium of 112 with convulsions, treated with a 3 percent saline bolus.
+- Hypernatremia
+- Hypocalcemia
+- Hypoglycemia
+= Raise by 4 to 6 quickly, then no more than 8 in 24 hours.
+= Too fast causes osmotic demyelination.
+## 2 Hyperchloremic metabolic acidosis | Derangements of Fluids and Acid Base
+? Low pH with a normal anion gap after liters of saline or a high-output pancreatic fistula.
+- Lactic acidosis
+- Diabetic ketoacidosis
+- Metabolic alkalosis
+= Expected PaCO2 is 1.5 x bicarbonate + 8.
+= Switch to a balanced crystalloid.
+## 3 Refeeding syndrome | -
+? A starved patient begins nutrition, and phosphate, potassium and magnesium plunge.
+- Tumor lysis syndrome
+- Hungry bone syndrome
+- Overfeeding
+= Start at 10 to 20 kcal/kg, replace electrolytes and give thiamine first.
+## 3 Adrenal crisis | Endocrine Dysfunction
+? Hypotension that ignores fluids and vasopressors, with low sodium, high potassium and chronic steroid use.
+- Septic shock
+- Myxedema coma
+- Hypovolemic shock
+= Hydrocortisone 100 mg IV at once. Do not wait for labs.
+## 2 Diabetes insipidus | Endocrine Dysfunction
+? Liters of dilute urine and rising sodium after a head injury.
+- SIADH
+- Cerebral salt wasting
+- Osmotic diuresis from hyperglycemia
+= Desmopressin and careful free water.
+## 2 SIADH | Endocrine Dysfunction
+? Low sodium with concentrated urine and normal volume status after brain injury or small cell lung cancer.
+- Diabetes insipidus
+- Cerebral salt wasting
+- Heart failure
+= Fluid restriction. Cerebral salt wasting looks alike but the patient is dry.
+## 3 Hypovolemic shock | Hypovolemic Shock
+? Low CVP, low cardiac output, high systemic resistance and cold skin.
+- Septic shock
+- Cardiogenic shock
+- Neurogenic shock
+= In trauma it is bleeding until proven otherwise: give blood 1:1:1.
+= Pressure falls only after about 30 percent of volume is lost.
+## 3 Neurogenic shock | Neurogenic Shock
+? Hypotension with bradycardia and warm, dry skin after a cord injury at T6 or above.
+- Spinal shock
+- Hypovolemic shock
+- Septic shock
+= Rule out bleeding. Modest fluid, then norepinephrine.
+= Spinal shock means lost reflexes, not low pressure.
+## 3 Acute tubular necrosis | Renal Failure
+? Muddy brown casts, urine sodium over 40 and FENa over 2 percent after prolonged hypotension.
+- Prerenal azotemia
+- Acute interstitial nephritis
+- Obstructive uropathy
+= Dialysis for AEIOU: acidosis, electrolytes, intoxication, overload, uremia.
+## 3 Prerenal azotemia | Renal Failure
+? Oliguria with FENa under 1 percent, urine sodium under 20 and BUN to creatinine ratio over 20.
+- Acute tubular necrosis
+- Obstructive uropathy
+- Contrast nephropathy
+= Give volume and look for bleeding.
+= On diuretics, use fractional excretion of urea.
+## 2 Rhabdomyolysis | Renal Failure
+? Dark urine, dipstick positive for blood but no red cells, and CK in the tens of thousands after crush injury.
+- Acute hemolytic transfusion reaction
+- Renal contusion
+- Acute interstitial nephritis
+= Aggressive isotonic fluid. Watch potassium and check compartments.
+## 3 Acute respiratory distress syndrome | Respiratory Failure: ARDS, Pulmonary Embolism, and Pneumonia
+? Bilateral infiltrates within a week of an insult and a PaO2 to FiO2 ratio of 300 or less, not from heart failure.
+- Cardiogenic pulmonary edema
+- Transfusion-associated circulatory overload
+- Bilateral pneumonia
+= 6 mL/kg predicted weight, plateau under 30.
+= Ratio under 150: prone 16 hours a day.
+## 3 Pulmonary embolism | Respiratory Failure: ARDS, Pulmonary Embolism, and Pneumonia
+? Sudden dyspnea, tachycardia and hypoxia with a clear chest film after pelvic surgery.
+- Pneumonia
+- Atelectasis
+- Pneumothorax
+= High suspicion: heparin before CT.
+= Hypotension: lysis, or embolectomy after recent surgery.
+## 3 Ventilator-associated pneumonia | Respiratory Failure: ARDS, Pulmonary Embolism, and Pneumonia
+? New infiltrate, fever and purulent sputum 48 hours or more after intubation.
+- Atelectasis
+- Aspiration pneumonitis
+- Acute respiratory distress syndrome
+= Cover Pseudomonas and Staphylococcus aureus, narrow by culture, treat 7 days.
+## 3 Septic shock | Sepsis and Septic Shock
+? Infection that needs vasopressors for a MAP of 65 with lactate over 2 after fluids, usually with warm skin and low resistance.
+- Neurogenic shock
+- Cardiogenic shock
+- Hypovolemic shock
+= Antibiotics within 1 hour, 30 mL/kg crystalloid, norepinephrine.
+= Then vasopressin and hydrocortisone. Source control within about 6 hours.
+## 3 Malignant hyperthermia | -
+? Rising end-tidal CO2, rigidity and later fever after succinylcholine or a volatile gas.
+- Thyroid storm
+- Neuroleptic malignant syndrome
+- Gas embolism
+= Ryanodine receptor defect. Stop the trigger and give dantrolene.
+## 2 Local anesthetic toxicity | -
+? Mouth numbness and ringing ears, then seizure and cardiac arrest after a nerve block.
+- Anaphylaxis
+- Vasovagal reaction
+- Malignant hyperthermia
+= 20 percent lipid emulsion. Maximum plain lidocaine 4 to 5 mg/kg, 7 with epinephrine.
+## 2 Tracheoinnominate fistula | -
+? A sentinel bright red bleed from a tracheostomy at 2 weeks.
+- Tracheal granulation tissue
+- Stomal skin bleeding
+- Tracheoesophageal fistula
+= Overinflate the cuff, press with a finger, then sternotomy and ligation.
+# Trauma
+## 2 Full-thickness burn | Burns
+? White, leathery, painless skin that does not blanch and needs excision and grafting.
+- Superficial burn
+- Superficial partial-thickness burn
+- Deep partial-thickness burn
+= Rule of nines counts second and third degree only.
+= Start near 2 mL/kg per percent, then follow urine output.
+## 2 Superficial partial-thickness burn | Burns
+? Wet, pink, very painful blistered skin that blanches and heals within 2 to 3 weeks.
+- Superficial burn
+- Deep partial-thickness burn
+- Full-thickness burn
+= Papillary dermis. Dressings only, no graft.
+= Not healed by 3 weeks: treat as deep and graft.
+## 3 Cardiac tamponade | Cardiac Injury
+? Hypotension, distended neck veins and muffled heart sounds after a stab beside the sternum.
+- Tension pneumothorax
+- Massive hemothorax
+- Blunt cardiac injury
+= FAST shows it. Go to sternotomy; open the pericardium.
+## 3 Blunt cardiac injury | Cardiac Injury
+? New arrhythmia and raised troponin after the chest hits a steering wheel.
+- Cardiac tamponade
+- Aortic transection
+- Commotio cordis
+= Normal ECG plus normal troponin rules it out.
+= Abnormal: monitor; echo if unstable.
+## 3 Tension pneumothorax | Chest Wall, Pleural, and Diaphragm Injuries
+? Hypotension, absent breath sounds, hyperresonance and a trachea pushed to the other side.
+- Cardiac tamponade
+- Massive hemothorax
+- Flail chest
+= Clinical diagnosis: decompress before any x-ray, then chest tube.
+## 3 Massive hemothorax | Chest Wall, Pleural, and Diaphragm Injuries
+? Dullness, absent breath sounds, flat neck veins and 1,500 mL from the chest tube at once.
+- Tension pneumothorax
+- Pulmonary contusion
+- Cardiac tamponade
+= Thoracotomy for 1,500 mL at once or 200 mL per hour for 2 to 4 hours.
+## 3 Flail chest | Chest Wall, Pleural, and Diaphragm Injuries
+? Part of the thoracic wall moves in with each breath, from two or more adjacent ribs broken in two or more places.
+- Open pneumothorax
+- Sternal fracture
+- Diaphragm rupture
+= The contusion underneath causes the hypoxia.
+= Regional pain control; consider rib fixation early.
+## 2 Traumatic diaphragm rupture | Chest Wall, Pleural, and Diaphragm Injuries
+? The nasogastric tube curls up into the left chest after blunt trauma.
+- Hemothorax
+- Paraesophageal hernia
+- Phrenic nerve palsy
+= Left is more often found, as the liver covers the right. Repair all of them.
+= Penetrating left thoracoabdominal wound: laparoscopy.
+## 3 Extraperitoneal rectal injury | Colon and Rectal Injury
+? A pelvic gunshot with blood on rectal exam and a hole below the peritoneal reflection, managed by proximal diversion.
+- Intraperitoneal rectal injury
+- Sigmoid colon injury
+- Extraperitoneal bladder rupture
+= Diversion; skip presacral drains and washout.
+= Intraperitoneal injuries are treated like colon.
+## 2 Colon injury | Colon and Rectal Injury
+? A gunshot destroys over half the wall of this organ; resection with primary anastomosis is right if the patient is stable.
+- Extraperitoneal rectal injury
+- Duodenal injury
+- Gastric injury
+= Under 50 percent of the wall: primary repair.
+= Divert for shock or heavy transfusion.
+## 3 Duodenal hematoma | Duodenal and Pancreatic Injuries
+? A child hit by a handlebar has bilious vomiting and a coiled-spring sign.
+- Duodenal perforation
+- Pancreatic transection
+- Intussusception
+= Nasogastric tube and parenteral nutrition for 2 to 3 weeks.
+= Operate only if it does not resolve.
+## 3 Pancreatic duct injury | Duodenal and Pancreatic Injuries
+? A deep blow across the spine with rising amylase. Whether this structure is intact decides between drainage and resection.
+- Duodenal hematoma
+- Splenic laceration
+- Common bile duct injury
+= Left of the mesenteric vessels: distal pancreatectomy.
+= Head: wide drainage. Unclear: MRCP or ERCP.
+## 2 Penetrating esophageal injury | Esophageal Injury
+? A transmediastinal gunshot with subcutaneous air and pain on swallowing. Contrast swallow plus endoscopy finds it.
+- Tracheobronchial injury
+- Boerhaave syndrome
+- Pharyngeal hematoma
+= Repair in two layers, buttress and drain within 24 hours.
+## 3 Mangled extremity | Extremity Injuries
+? Crushed bone, vessel, nerve and soft tissue. The order is tourniquet, shunt, fixation, vein graft, fasciotomy.
+- Compartment syndrome
+- Open tibial fracture
+- Traumatic amputation
+= Life over limb: amputate if the patient is dying from it.
+= Give antibiotics within an hour for open fractures.
+## 2 Hypothermia | Frostbite and Hypothermia
+? Osborn waves on ECG, then ventricular fibrillation risk below 28 C.
+- Hyperkalemia
+- Myxedema coma
+- Hypocalcemia
+= Arrest: extracorporeal warming. Not dead until warm and dead.
+## 2 Frostbite | Frostbite and Hypothermia
+? Numb, white, hard toes, best treated with a 37 to 39 C water bath once refreezing is not possible.
+- Trench foot
+- Chilblains
+- Acute limb ischemia
+= tPA within 24 hours if there is no flow.
+= Delay amputation for weeks.
+## 3 Blunt small bowel injury | Gastric and Small Intestinal Injury
+? A seat belt mark, a Chance fracture and free fluid with no solid organ injury.
+- Splenic injury
+- Bladder rupture
+- Pancreatic contusion
+= Explore if tender or worsening. Delay raises mortality.
+= Repair if under 50 percent of the wall; otherwise resect.
+## 3 Inhalation injury | Inhalation Injury
+? Hoarseness, singed nasal hair and carbonaceous sputum after an enclosed fire.
+- Carbon monoxide poisoning
+- Acute asthma
+- Anaphylaxis
+= Intubate early, before swelling closes the airway.
+= Bronchoscopy confirms.
+## 3 Carbon monoxide poisoning | Inhalation Injury
+? Headache and confusion after a fire with a normal pulse oximeter reading.
+- Cyanide poisoning
+- Methemoglobinemia
+- Inhalation injury
+= Send carboxyhemoglobin. 100 percent oxygen cuts the half-life to about an hour.
+## 2 Cyanide poisoning | Inhalation Injury
+? Lactate over 10 and shock after burning plastics, with carboxyhemoglobin near normal.
+- Carbon monoxide poisoning
+- Hypovolemic shock
+- Methemoglobinemia
+= Hydroxocobalamin.
+## 3 Exsanguinating limb hemorrhage | Initial Assessment and Management of Trauma
+? The one problem ATLS 11 treats before the airway.
+- Tension pneumothorax
+- Open pneumothorax
+- Cardiac tamponade
+= xABCDE: tourniquet first.
+= Tranexamic acid within 3 hours, blood early, little crystalloid.
+## 3 Trauma-induced coagulopathy | Initial Assessment and Management of Trauma
+? Diffuse oozing with acidosis, temperature under 35 and low calcium during laparotomy.
+- Disseminated intravascular coagulation from sepsis
+- Hemophilia
+- Surgical bleeding
+= Damage control: pack, staple bowel, leave open, go to the ICU.
+= 1:1:1 products and calcium.
+## 3 Zone II neck injury with hard signs | Initial Diagnosis and Management of Neck Trauma
+? An expanding hematoma between the cricoid and the angle of the mandible after a stab.
+- Zone I neck injury without hard signs
+- Superficial neck laceration above the platysma
+- Zone III neck injury without hard signs
+= Hard signs go to surgery. All others get CT angiography.
+= Never probe the wound.
+## 3 Blunt carotid injury | Management of Vascular Injuries to the Neck
+? A neurologic deficit that does not match the head CT, after a cervical fracture or hanging.
+- Diffuse axonal injury
+- Epidural hematoma
+- Brachial plexus injury
+= CT angiography. Antiplatelet or heparin lowers stroke.
+## 3 Laryngeal fracture | Neck Airway Injuries Management
+? Hoarseness, neck crepitus and loss of the Adam's apple contour after a clothesline injury.
+- Esophageal perforation
+- Recurrent laryngeal nerve injury
+- Tracheobronchial injury
+= Secure the airway by awake tracheostomy; blind intubation or cricothyroidotomy can worsen it.
+## 2 Child abuse | Pediatric Trauma
+? Posterior rib fractures, retinal hemorrhages and a story that does not fit the toddler's age.
+- Osteogenesis imperfecta
+- Accidental fall
+- Birth trauma
+= Report it by law. Skeletal survey under age 2.
+= In children, tachycardia is the first sign of shock.
+## 3 Open-book pelvic fracture | Pelvic Fractures and Retroperitoneal Hematoma
+? A widened pubic symphysis with hypotension and a negative FAST.
+- Splenic injury
+- Acetabular fracture
+- Intraperitoneal bladder rupture
+= Binder at the greater trochanters, blood, then packing or embolization.
+= Most bleeding is venous.
+## 3 Zone 1 retroperitoneal hematoma | Pelvic Fractures and Retroperitoneal Hematoma
+? A central midline hematoma, explored for both blunt and penetrating trauma.
+- Stable zone 2 hematoma from blunt injury
+- Zone 3 hematoma from pelvic fracture
+- Rectus sheath hematoma
+= It holds the aorta, cava and major branches: get control first.
+= Leave stable blunt zone 2 and 3 alone.
+## 3 Central cord syndrome | Spinal Cord Injury
+? Arms weaker than legs after a neck hyperextension injury in an older adult.
+- Anterior cord syndrome
+- Brown-Sequard syndrome
+- Cauda equina syndrome
+= MRI. MAP 85 to 90 and early decompression. No steroids.
+## 2 Brown-Sequard syndrome | Spinal Cord Injury
+? Weakness and lost position sense on one side, with lost pain and temperature on the other, after a stab.
+- Central cord syndrome
+- Anterior cord syndrome
+- Cauda equina syndrome
+= Hemisection of the cord. Best motor recovery of the incomplete types.
+## 2 Anterior cord syndrome | Spinal Cord Injury
+? Paralysis and loss of pain on both sides, with position and vibration sense kept.
+- Central cord syndrome
+- Brown-Sequard syndrome
+- Posterior cord syndrome
+= Anterior spinal artery territory. Also seen after aortic surgery. Worst prognosis.
+## 3 Splenic injury | Splenic Injury
+? The most commonly injured organ in blunt trauma, with left shoulder pain from diaphragm irritation.
+- Liver injury
+- Left kidney injury
+- Pancreatic duct injury
+= Stable: observe. Blush: embolize. Unstable: splenectomy.
+= Vaccinate afterward.
+## 3 Tracheobronchial injury | Tracheobronchial and Lung Injury
+? A large continuous air leak and a lung that will not expand despite a good chest tube.
+- Simple pneumothorax
+- Pulmonary contusion
+- Esophageal perforation
+= Most lie within 2.5 cm of the carina. Bronchoscopy, then repair.
+## 3 Pulmonary contusion | Tracheobronchial and Lung Injury
+? Hypoxia worsens over 24 to 48 hours with a nonsegmental infiltrate under broken ribs.
+- Aspiration pneumonia
+- Hemothorax
+- Pulmonary embolism
+= Pain control, lung hygiene, avoid excess fluid.
+## 3 Occult shock in an older adult | Trauma in Older Adults
+? A systolic pressure of 108 and heart rate of 80 on metoprolol after a fall, yet lactate is 5.
+- Normal aging physiology
+- Neurogenic shock
+- Vasovagal syncope
+= Treat a systolic under 110 as shock.
+= Reverse anticoagulants early and scan freely.
+## 3 Placental abruption | Trauma in Pregnancy
+? Uterine tenderness, contractions and fetal distress after a crash, the leading cause of fetal death when the mother survives.
+- Uterine rupture
+- Placenta previa
+- Round ligament pain
+= Monitor at least 4 hours after 20 to 24 weeks. Ultrasound can miss it.
+= Rh immune globulin if Rh-negative.
+## 3 Epidural hematoma | Traumatic Brain Injury
+? A lens-shaped bleed from the middle meningeal artery, often with a lucid interval.
+- Subdural hematoma
+- Subarachnoid hemorrhage
+- Diffuse axonal injury
+= Blown pupil on the same side. Craniotomy.
+## 3 Subdural hematoma | Traumatic Brain Injury
+? A crescent-shaped bleed from torn bridging veins that crosses suture lines.
+- Epidural hematoma
+- Intraparenchymal hemorrhage
+- Subarachnoid hemorrhage
+= Evacuate if over 10 mm thick or 5 mm shift.
+= Worse outcome than epidural.
+## 2 Diffuse axonal injury | Traumatic Brain Injury
+? A coma out of proportion to a near-normal CT, with tiny shear hemorrhages on MRI.
+- Subdural hematoma
+- Epidural hematoma
+- Concussion
+= Supportive care; no operation. Keep CPP 60 to 70 and ICP under 22.
+## 3 Liver injury | Traumatic Hepatic Injury: Operative and Nonoperative Management
+? The Pringle maneuver tests its bleeding. If bleeding continues, suspect hepatic veins or the retrohepatic cava.
+- Splenic injury
+- Right kidney injury
+- Duodenal injury
+= Stable: nonoperative at any grade.
+= Pack it. Late problems: biloma, hemobilia, abscess.
+## 3 Renal injury | Upper Urinary Tract Injuries
+? Flank bruising and gross hematuria. Most are watched, and contrast CT with delayed images grades it.
+- Bladder rupture
+- Ureteral injury
+- Urethral injury
+= Explore for instability or an expanding, pulsatile hematoma.
+= Confirm the other kidney works before nephrectomy.
+## 2 Ureteral injury | Upper Urinary Tract Injuries
+? A gunshot near the psoas; hematuria is often absent. Repair is spatulated over a stent, or reimplantation if distal.
+- Renal injury
+- Urethral injury
+- Bladder rupture
+= Delayed phase CT finds it.
+= Unstable: ligate and place a nephrostomy.
+## 3 Intraperitoneal bladder rupture | Lower Urinary Tract Injuries
+? A blow to a full bladder tears the dome, and the cystogram outlines loops of bowel.
+- Extraperitoneal bladder rupture
+- Urethral injury
+- Ureteral injury
+= Always repair surgically.
+## 3 Extraperitoneal bladder rupture | Lower Urinary Tract Injuries
+? A pelvic fracture with flame-shaped contrast near the bladder neck on cystogram.
+- Intraperitoneal bladder rupture
+- Urethral injury
+- Renal injury
+= Foley for 10 to 14 days. Repair if the neck is involved or during pelvic fixation.
+## 3 Urethral injury | Lower Urinary Tract Injuries
+? Blood at the meatus and a high-riding prostate with a pelvic fracture.
+- Extraperitoneal bladder rupture
+- Testicular rupture
+- Penile fracture
+= Retrograde urethrogram before any Foley.
+= Injured: suprapubic tube.
+## 2 Inferior vena cava injury | Vascular Abdominal Injury
+? Dark blood behind the duodenum, compressed above and below with sponge sticks. Below the renal veins it can be ligated.
+- Abdominal aortic injury
+- Portal vein injury
+- Superior mesenteric artery injury
+= Expose by a right medial visceral rotation (Cattell-Braasch).
+= Suprarenal ligation is poorly tolerated.
+## 3 Popliteal artery injury | Vascular Extremity Injury
+? Posterior knee dislocation with an ankle-brachial index under 0.9.
+- Common peroneal nerve injury
+- Superficial femoral artery occlusion
+- Tibial plateau fracture
+= Under 0.9 gets CT angiography; hard signs go to surgery.
+= Vein from the other leg, plus fasciotomy.
+## 3 Blunt aortic injury | Vascular Thoracic Injury
+? A wide mediastinum and lost aortic knob after a high-speed crash, with a tear just past the left subclavian.
+- Cardiac tamponade
+- Type A aortic dissection
+- Sternal fracture
+= Esmolol first, then stent graft.
+= Treat life-threatening bleeding elsewhere before repair.
+## 1 Human bite infection | -
+? A cut over the knuckle from a punch to the mouth, growing Eikenella corrodens.
+- Cat bite infection
+- Paronychia
+- Felon
+= Operative washout and ampicillin-sulbactam. Do not close it.
+## 1 Cat bite infection | -
+? Rapid swelling within a day of a puncture wound, from Pasteurella multocida.
+- Human bite infection
+- Cat scratch disease
+- Sporotrichosis
+= Amoxicillin-clavulanate, and leave it open.
+## 1 Pit viper envenomation | -
+? Fang marks, spreading swelling and falling fibrinogen and platelets.
+- Black widow bite
+- Brown recluse bite
+- Coral snake bite
+= Antivenom for spread or coagulopathy. No tourniquet, cutting or suction.
+# Vascular
+## 3 Acute arterial embolism | Acute Limb Ischemia
+? A suddenly cold, pulseless leg in atrial fibrillation, with normal pulses in the other leg.
+- Thrombosis of chronic arterial disease
+- Phlegmasia cerulea dolens
+- Critical limb ischemia
+= Heparin now. Weakness (IIb) means emergency embolectomy.
+= Lodges most at the common femoral bifurcation.
+## 3 Carotid stenosis | Carotid Artery Disease
+? Brief loss of vision in one eye with weakness of the opposite arm.
+- Vertebrobasilar insufficiency
+- Subclavian steal syndrome
+- Giant cell arteritis
+= Symptomatic at 50 percent or more: endarterectomy within 2 weeks.
+= Do not operate on a full occlusion.
+## 2 Cerebral hyperperfusion syndrome | Carotid Artery Disease
+? Severe one-sided headache, hypertension and seizure several days after carotid endarterectomy.
+- Carotid thrombosis after endarterectomy
+- Migraine
+- Cranial nerve injury
+= Control blood pressure tightly to prevent brain hemorrhage.
+## 3 Compartment syndrome | Compartment Syndrome and Fasciotomy
+? A tense calf with pain on passive toe stretch after reperfusion, often with pulses still present.
+- Deep vein thrombosis
+- Cellulitis
+- Acute arterial embolism
+= Delta pressure under 30: four-compartment fasciotomy.
+= Anterior compartment first: first web space numbness.
+## 3 Diabetic foot osteomyelitis | Diabetic Foot Infections
+? A neuropathic ulcer where a metal probe touches bone.
+- Charcot foot
+- Venous stasis ulcer
+- Gout
+= MRI and bone biopsy. Debride, antibiotics, offload.
+= Check toe pressures: ankle index is falsely high in diabetics.
+## 1 Charcot foot | Diabetic Foot Infections
+? A warm, swollen, collapsed midfoot in a neuropathic diabetic with no ulcer or fever.
+- Diabetic foot osteomyelitis
+- Deep vein thrombosis
+- Gout
+= Offload in a total contact cast.
+## 3 Intermittent claudication | Peripheral Vascular Occlusive Disease
+? Calf pain at the same walking distance that stops with rest, with an ankle-brachial index of 0.7.
+- Neurogenic claudication
+- Chronic limb-threatening ischemia
+- Chronic venous insufficiency
+= Exercise, statin, antiplatelet, stop smoking, cilostazol (not in heart failure).
+= Limb loss is rare.
+## 3 Chronic limb-threatening ischemia | Peripheral Vascular Occlusive Disease
+? Foot pain at night relieved by hanging the leg down, or a toe ulcer with an index under 0.4.
+- Intermittent claudication
+- Diabetic neuropathy
+- Venous stasis ulcer
+= Revascularize. Great saphenous vein is the best conduit.
+## 2 Leriche syndrome | Peripheral Vascular Occlusive Disease
+? Buttock pain with walking, impotence and absent femoral pulses.
+- Intermittent claudication from femoral disease
+- Lumbar spinal stenosis
+- Internal iliac aneurysm
+= Aortoiliac occlusion: stent, or aortobifemoral bypass.
+## 3 Abdominal aortic aneurysm | -
+? A pulsatile epigastric mass in a man who smoked; repair at 5.5 cm.
+- Pancreatic pseudocyst
+- Iliac artery aneurysm
+- Horseshoe kidney
+= Women: 5.0 cm. Also repair if symptomatic or growing over 0.5 cm in 6 months.
+= Screen once, men 65 to 75 who ever smoked.
+## 2 Type I endoleak | -
+? Contrast fills the aneurysm sac from a failed proximal or distal seal after EVAR.
+- Type II endoleak
+- Type III endoleak
+- Graft infection
+= Treat I and III now. Watch type II unless the sac grows.
+## 2 Type A aortic dissection | -
+? Tearing chest pain, unequal arm pressures and a flap in the ascending aorta.
+- Type B aortic dissection
+- Acute myocardial infarction
+- Pulmonary embolism
+= Esmolol first, then emergency surgery.
+## 2 Type B aortic dissection | -
+? A flap starting beyond the left subclavian, treated with esmolol unless organs lose flow.
+- Type A aortic dissection
+- Blunt aortic injury
+- Thoracic aneurysm without dissection
+= Malperfusion, rupture or persistent pain: TEVAR over the entry tear.
+## 2 Popliteal artery aneurysm | -
+? The most common peripheral aneurysm. It clots rather than ruptures, and half are on both sides.
+- Femoral artery aneurysm
+- Baker cyst
+- Popliteal entrapment syndrome
+= Check the other leg and the aorta.
+= Repair at 2 cm or with thrombus or symptoms.
+## 1 Fibromuscular dysplasia | -
+? A string of beads in the renal artery of a young hypertensive woman.
+- Atherosclerotic renal artery stenosis
+- Takayasu arteritis
+- Primary aldosteronism
+= Balloon angioplasty without a stent.
+## 1 Buerger disease | -
+? Finger and toe gangrene in a young heavy smoker with corkscrew collaterals.
+- Atherosclerotic occlusive disease
+- Raynaud phenomenon
+- Takayasu arteritis
+= Stopping tobacco is the only treatment that works.
+## 1 Effort thrombosis | -
+? Sudden arm swelling in a swimmer from a clot where the subclavian vein crosses the first rib.
+- Lymphedema
+- Neurogenic thoracic outlet syndrome
+- Superficial thrombophlebitis
+= Paget-Schroetter: thrombolysis, then first rib resection.
+## 3 Deep vein thrombosis | Evaluation of a Swollen Leg
+? One swollen calf after surgery with a noncompressible popliteal segment on duplex.
+- Cellulitis
+- Ruptured Baker cyst
+- Lymphedema
+= Provoked: anticoagulate for 3 months.
+= Filter only if anticoagulation is contraindicated or fails.
+## 2 Lymphedema | Evaluation of a Swollen Leg
+? Nonpitting swelling of the leg and toes, where the skin over the second toe cannot be pinched.
+- Chronic venous insufficiency
+- Deep vein thrombosis
+- Lipedema
+= Stemmer sign. Compression, massage and skin care.
+## 2 Superficial thrombophlebitis | Thrombophlebitis
+? A tender, red, palpable cord along the great saphenous vein.
+- Deep vein thrombosis
+- Cellulitis
+- Erythema nodosum
+= 5 cm or longer: fondaparinux for 45 days.
+= Within 3 cm of the deep system: treat as DVT.
+## 2 Suppurative thrombophlebitis | Thrombophlebitis
+? Pus from an old IV site with fever and positive blood cultures that persist on antibiotics.
+- Superficial thrombophlebitis
+- Cellulitis
+- Endocarditis
+= Remove the line and excise the infected vein.
+## 2 Varicose veins | Varicose Veins
+? Aching, ropelike leg vessels with saphenous reflux over 0.5 seconds on duplex.
+- Deep vein thrombosis
+- Superficial thrombophlebitis
+- Lymphedema
+= Compression, then endovenous ablation. Check the deep veins are open first.
+## 3 Venous stasis ulcer | Venous Stasis and Chronic Venous Insufficiency
+? A shallow wound above the medial ankle with brown, thickened skin and normal pulses.
+- Arterial ulcer
+- Diabetic neuropathic ulcer
+- Marjolin ulcer
+= Compression heals it. Check the ankle index first.
+= Then ablate refluxing veins.
+## 2 Phlegmasia cerulea dolens | Venous Thromboembolism
+? A massively swollen, blue, painful leg from iliofemoral clot that threatens the limb.
+- Acute arterial embolism
+- Cellulitis
+- Lymphedema
+= Heparin plus catheter or surgical thrombectomy.
+## 1 May-Thurner syndrome | Venous Thromboembolism
+? Left leg DVT in a young woman because the right iliac artery compresses the left iliac vein.
+- Factor V Leiden
+- Phlegmasia cerulea dolens
+- Pelvic tumor compression
+= Thrombolysis, then an iliac vein stent.
+## 3 Dialysis access steal syndrome | Vascular Access for Dialysis
+? A cold, painful hand after a brachial fistula that improves when the fistula is compressed.
+- Venous hypertension of the arm
+- Ischemic monomelic neuropathy
+- Carpal tunnel syndrome
+= DRIL or flow reduction saves the fistula and the hand.
+## 2 Dialysis fistula outflow stenosis | Vascular Access for Dialysis
+? Prolonged bleeding after dialysis, high venous pressures and a pulsatile fistula.
+- Dialysis access steal syndrome
+- Fistula aneurysm
+- Heparin overdose
+= Intimal hyperplasia. Balloon angioplasty.
+= Rule of 6s for maturity: 600 mL per minute, 6 mm wide, under 6 mm deep.
+# Thoracic
+## 2 Chylothorax | Chylothorax
+? Milky pleural fluid with triglycerides over 110 after esophagectomy.
+- Empyema
+- Pseudochylothorax
+- Malignant pleural effusion
+= Low-fat or medium-chain diet, drainage, octreotide.
+= High output: ligate or embolize the thoracic duct.
+## 3 Empyema | Pleural Effusion and Empyema
+? Pneumonia with loculated pleural fluid, pH under 7.2 and low glucose or pus.
+- Simple parapneumonic effusion
+- Chylothorax
+- Lung abscess
+= Drain it. tPA with DNase, or VATS for loculations.
+= Thick peel: decortication.
+## 2 Malignant pleural effusion | Pleural Effusion and Empyema
+? A recurrent exudate with positive cytology in metastatic breast cancer.
+- Empyema
+- Heart failure effusion
+- Chylothorax
+= Lung expands: talc pleurodesis or tunneled catheter. Trapped lung: catheter.
+## 3 Primary spontaneous pneumothorax | Pneumothorax and Pleurodesis
+? A tall, thin young smoker has sudden chest pain from a ruptured apical bleb.
+- Tension pneumothorax
+- Pulmonary embolism
+- Catamenial pneumothorax
+= VATS blebectomy and pleurodesis for a second episode, leak over 5 days, or pilots and divers.
+## 2 Squamous cell lung cancer | -
+? A central cavitating lung mass in a smoker with high calcium from PTH-related protein.
+- Small cell lung cancer
+- Lung adenocarcinoma
+- Bronchial carcinoid
+= Prove mediastinal nodes by EBUS before denying or offering surgery.
+## 2 Small cell lung cancer | -
+? A central lung mass with low sodium or Lambert-Eaton weakness, treated with chemoradiation rather than resection.
+- Squamous cell lung cancer
+- Lung adenocarcinoma
+- Bronchial carcinoid
+= Makes ADH and ACTH. Usually spread at diagnosis.
+## 1 Lung adenocarcinoma | -
+? The most common lung cancer, peripheral, seen in nonsmokers, and tested for EGFR and ALK.
+- Squamous cell lung cancer
+- Small cell lung cancer
+- Mesothelioma
+= Peripheral, 2 cm or less, node negative: sublobar resection is acceptable.
+## 2 Thymoma | -
+? An anterior mediastinal mass in a patient with drooping eyelids and acetylcholine receptor antibodies.
+- Mediastinal lymphoma
+- Mediastinal teratoma
+- Substernal goiter
+= Prepare myasthenia first, then remove the whole thymus.
+## 1 Superior vena cava syndrome | -
+? Facial swelling, distended neck veins and headache from a lung cancer at the right hilum.
+- Substernal goiter
+- Cardiac tamponade
+- Angioedema
+= Elevate the head, get tissue, stent for severe symptoms.
+# Pediatric
+## 2 Neuroblastoma | Abdominal Mass
+? An irregular, calcified abdominal mass that crosses the midline in a sick toddler with raccoon eyes.
+- Wilms tumor
+- Hepatoblastoma
+- Rhabdomyosarcoma
+= Urine VMA and HVA, MIBG scan.
+= N-myc amplification is a bad sign.
+## 2 Wilms tumor | Abdominal Mass
+? A smooth flank mass in a well-looking 3-year-old, sometimes with aniridia or hemihypertrophy.
+- Neuroblastoma
+- Polycystic kidney
+- Hepatoblastoma
+= Nephrectomy with nodes. Do not biopsy or spill.
+## 2 Mesenteric adenitis | Acute Abdominal Pain
+? Right lower quadrant pain after an upper respiratory infection, with large nodes and a normal appendix on ultrasound.
+- Pediatric appendicitis
+- Intussusception
+- Crohn disease
+= Resolves on its own. No operation.
+## 3 Bronchial foreign body | Aerodigestive Tract Foreign Bodies
+? A toddler chokes on a peanut, then has wheezing on one side only.
+- Asthma
+- Croup
+- Esophageal coin
+= Rigid bronchoscopy even if the film is normal. Right main bronchus is most common.
+## 3 Pediatric appendicitis | Appendicitis
+? A 9-year-old has migrating pain and a noncompressible 8 mm tubular structure on ultrasound.
+- Mesenteric adenitis
+- Intussusception
+- Meckel diverticulum
+= Ultrasound first, then MRI or CT if unclear.
+= Children under 5 are often perforated at diagnosis.
+## 3 Hypertrophic pyloric stenosis | Hypertrophic Pyloric Stenosis
+? Nonbilious projectile vomiting at 5 weeks with an olive-shaped mass.
+- Malrotation with volvulus
+- Duodenal atresia
+- Infant reflux
+= Correct hypochloremic alkalosis first, then pyloromyotomy.
+= Muscle over 3 to 4 mm thick, channel over 15 mm.
+## 3 Pediatric inguinal hernia | Inguinal Hernia
+? A groin bulge in a premature infant that appears with crying, from a patent processus vaginalis.
+- Communicating hydrocele
+- Undescended testis
+- Femoral hernia
+= Repair soon by high ligation, no mesh. Incarceration risk is highest in infants.
+## 3 Intussusception | Intussusception
+? Colicky pain with legs drawn up, currant jelly stool and a target sign in a 10-month-old.
+- Malrotation with volvulus
+- Meckel diverticulum
+- Gastroenteritis
+= Air or contrast enema unless there is peritonitis.
+= In adults, resect: suspect a tumor.
+## 2 Juvenile polyp | Lower Gastrointestinal Bleeding
+? Painless streaks of blood in a 4-year-old from a single hamartoma in the rectosigmoid.
+- Meckel diverticulum
+- Anal fissure
+- Intussusception
+= Remove by colonoscopy. One polyp carries no cancer risk; five or more suggests a syndrome.
+## 3 Malrotation with volvulus | Malrotation
+? Green vomiting in a newborn with a corkscrew duodenum.
+- Duodenal atresia
+- Hypertrophic pyloric stenosis
+- Necrotizing enterocolitis
+= Emergency Ladd: untwist counterclockwise, divide bands, widen mesentery, appendectomy.
+## 1 Biliary atresia | -
+? Conjugated jaundice and pale stools at 4 weeks, with no excretion on HIDA.
+- Choledochal cyst
+- Breast milk jaundice
+- Neonatal hepatitis
+= Kasai before 60 days. Top reason for liver transplant in children.
+## 2 Hirschsprung disease | -
+? No meconium by 48 hours, a tight rectum and explosive stool after rectal exam.
+- Meconium ileus
+- Imperforate anus
+- Meconium plug syndrome
+= Suction rectal biopsy: no ganglion cells. Pull-through.
+= Enterocolitis is the dangerous complication.
+## 1 Congenital diaphragmatic hernia | -
+? A newborn with a scaphoid abdomen, respiratory distress and bowel in the left chest.
+- Congenital lung cyst
+- Tracheoesophageal fistula
+- Omphalocele
+= Gentle ventilation and treat pulmonary hypertension. Repair when stable.
+## 1 Undescended testis | -
+? An empty scrotum at 6 months, with higher risk of cancer and infertility.
+- Retractile testis
+- Pediatric inguinal hernia
+- Hydrocele
+= Orchiopexy between 6 and 18 months.
+## 2 Tracheoesophageal fistula | -
+? A newborn drools and chokes with feeds, and the feeding tube coils in the upper pouch.
+- Duodenal atresia
+- Congenital diaphragmatic hernia
+- Laryngomalacia
+= Type C (blind upper pouch, distal connection) is 85 percent.
+= Echo first; look for VACTERL.
+## 2 Gastroschisis | -
+? Bowel outside the abdomen to the right of the cord with no covering sac.
+- Omphalocele
+- Umbilical hernia
+- Bladder exstrophy
+= Few other anomalies except intestinal atresia.
+= Cover, keep warm, reduce or use a silo.
+## 1 Omphalocele | -
+? A midline abdominal wall defect with a sac, often with heart defects or trisomy.
+- Gastroschisis
+- Umbilical hernia
+- Congenital diaphragmatic hernia
+= Look for other anomalies first (echo, genetics).
+## 2 Necrotizing enterocolitis | -
+? A premature infant with bloody stool, distension and gas in the bowel wall after starting feeds.
+- Malrotation with volvulus
+- Hirschsprung disease
+- Milk protein allergy
+= Bowel rest and antibiotics. Free air means surgery.
+## 1 Duodenal atresia | -
+? A double bubble on x-ray in a newborn with Down syndrome.
+- Jejunal atresia
+- Hypertrophic pyloric stenosis
+- Malrotation with volvulus
+= Duodenoduodenostomy after an echo.
+## 1 Thyroglossal duct cyst | -
+? A midline neck mass in a child that rises when the tongue sticks out.
+- Second branchial cleft cyst
+- Dermoid cyst
+- Lymphadenitis
+= Sistrunk: remove the cyst with the central hyoid.
+# Urology, gynecology, head and neck
+## 2 Acute urinary retention | Acute Urinary Retention
+? Lower abdominal pain and 700 mL on bladder scan after hemorrhoid surgery under spinal anesthesia.
+- Oliguric renal failure
+- Urinary tract infection
+- Bladder rupture
+= Catheterize. Risks: BPH, opioids, anticholinergics, spinal anesthesia, too much IV fluid.
+## 2 Hydrocele | Hydrocele
+? A painless scrotal swelling that glows when a light is held against it.
+- Varicocele
+- Testicular cancer
+- Inguinal hernia
+= Infants: watch until age 1 to 2.
+= New in an adult: ultrasound for a tumor.
+## 3 Testicular torsion | Scrotal Pain and Masses
+? Sudden scrotal pain with a high-riding testis and no cremasteric reflex.
+- Epididymitis
+- Torsion of the appendix testis
+- Incarcerated inguinal hernia
+= Explore within 6 hours without waiting for ultrasound. Fix both sides.
+## 2 Epididymitis | Scrotal Pain and Masses
+? Gradual scrotal pain and dysuria, eased by lifting the testis, with the cremasteric reflex kept.
+- Testicular torsion
+- Testicular cancer
+- Varicocele
+= Under 35: gonorrhea and chlamydia. Over 35: E. coli.
+## 2 Varicocele | Scrotal Pain and Masses
+? A bag-of-worms scrotal swelling that is usually left-sided and shrinks when lying down.
+- Hydrocele
+- Inguinal hernia
+- Spermatocele
+= Right-sided or fixed: image for a retroperitoneal or kidney tumor.
+## 2 Testicular cancer | Scrotal Pain and Masses
+? A firm, painless scrotal lump in a 28-year-old that does not transilluminate.
+- Hydrocele
+- Epididymitis
+- Spermatocele
+= Ultrasound, AFP, hCG, LDH.
+= Radical orchiectomy through the groin, never the scrotum.
+## 2 Fournier gangrene | -
+? A diabetic with perineal and scrotal pain, crepitus and black skin.
+- Scrotal cellulitis
+- Epididymitis
+- Perianal abscess
+= Immediate wide debridement. The testes are usually spared.
+## 1 Renal cell carcinoma | -
+? Hematuria, high red cell count and a tumor growing into the renal vein, linked to VHL.
+- Bladder cancer
+- Renal angiomyolipoma
+- Wilms tumor
+= 7 cm or less: partial nephrectomy. No biopsy for a typical mass.
+## 3 Ectopic pregnancy | Delivering Obstetric and Gynecologic Care
+? Pelvic pain, a positive hCG and an empty uterus on ultrasound.
+- Threatened miscarriage
+- Ovarian torsion
+- Ruptured ovarian cyst
+= Unstable: operate. Small, stable: methotrexate.
+## 3 Ovarian torsion | Delivering Obstetric and Gynecologic Care
+? Sudden pelvic pain with vomiting and a 7 cm adnexal mass with reduced blood flow.
+- Ectopic pregnancy
+- Pelvic inflammatory disease
+- Acute appendicitis
+= Untwist and keep the ovary, even if dusky. Normal Doppler does not exclude it.
+## 2 Pelvic inflammatory disease | Delivering Obstetric and Gynecologic Care
+? Lower abdominal pain, fever and cervical motion tenderness with cervical discharge.
+- Ectopic pregnancy
+- Acute appendicitis
+- Ovarian torsion
+= Ceftriaxone, doxycycline and metronidazole. Drain a tubo-ovarian abscess that fails antibiotics.
+## 1 Krukenberg tumor | -
+? Bilateral ovarian masses with signet ring cells, spread from the stomach.
+- Serous ovarian cancer
+- Ovarian teratoma
+- Endometrioma
+= Do an upper endoscopy.
+## 3 Metastatic squamous cancer in a neck node | Neck Mass Evaluation
+? A 60-year-old smoker has a firm lateral neck mass present for over 2 weeks.
+- Second branchial cleft cyst
+- Reactive lymph node
+- Carotid body tumor
+= FNA first, not open biopsy.
+= No primary found: panendoscopy, PET and tonsillectomy.
+## 2 Second branchial cleft cyst | Neck Mass Evaluation
+? A young adult has a soft mass at the anterior border of the sternocleidomastoid that swells with colds.
+- Thyroglossal duct cyst
+- Carotid body tumor
+- Lipoma
+= The most common branchial anomaly. The tract runs between the carotids.
+= Over 40, treat it as cancer until proven otherwise.
+## 1 Carotid body tumor | Neck Mass Evaluation
+? A pulsatile neck mass that moves side to side but not up and down, splaying the carotid bifurcation.
+- Second branchial cleft cyst
+- Carotid artery aneurysm
+- Metastatic squamous cancer in a neck node
+= Do not biopsy. Resect in the plane next to the artery.
+## 3 Failed airway | Upper Airway Obstruction
+? Face trauma, falling saturation, and neither intubation nor mask ventilation works.
+- Esophageal intubation
+- Laryngospasm
+- Bronchospasm
+= Cricothyroidotomy. In children under about 8 to 12, needle technique.
+## 2 Ludwig angina | Upper Airway Obstruction
+? A dental infection causes a woody, swollen floor of the mouth and a raised tongue.
+- Peritonsillar abscess
+- Angioedema
+- Epiglottitis
+= Secure the airway first (awake fiberoptic), then antibiotics and drainage.
+## 1 Pleomorphic adenoma | -
+? The most common salivary tumor: a slow, painless, mobile parotid mass with normal facial movement.
+- Warthin tumor
+- Mucoepidermoid carcinoma
+- Parotid lymph node metastasis
+= Superficial parotidectomy sparing the facial nerve. Never enucleate.
+## 1 Mucoepidermoid carcinoma | -
+? The most common malignant salivary tumor.
+- Pleomorphic adenoma
+- Warthin tumor
+- Adenoid cystic carcinoma
+= Facial weakness suggests malignancy. Minor gland tumors are more often malignant.
+# Infection, blood and wounds
+## 3 Surgical site infection | -
+? Redness, pain and pus from the incision 6 days after colectomy.
+- Wound seroma
+- Fascial dehiscence
+- Enterocutaneous fistula
+= Open the wound; antibiotics only if cellulitis or sepsis.
+= Prevent: cefazolin within 60 minutes, stop at closure.
+## 3 Fascial dehiscence | -
+? Sudden salmon-colored drainage from a laparotomy wound on day 6.
+- Wound seroma
+- Surgical site infection
+- Enterocutaneous fistula
+= Suture pulling through fascia is the usual cause.
+= Bowel showing: moist gauze and back to surgery.
+## 3 Anastomotic leak | -
+? Tachycardia, fever, ileus and confusion 6 days after a low anterior resection.
+- Paralytic ileus
+- Surgical site infection
+- Pulmonary embolism
+= CT with rectal contrast.
+= Contained: drain. Peritonitis: operate and divert.
+## 3 Heparin-induced thrombocytopenia | -
+? Platelets fall by half on day 7 of DVT prophylaxis, with new clots rather than bleeding.
+- Immune thrombocytopenia
+- Disseminated intravascular coagulation
+- Thrombotic thrombocytopenic purpura
+= Antibody to platelet factor 4. Stop all heparin, start argatroban.
+= No warfarin until platelets recover.
+## 2 Von Willebrand disease | -
+? The most common inherited bleeding disorder: nosebleeds, heavy periods and often a normal PT.
+- Hemophilia A
+- Factor V Leiden
+- Vitamin K deficiency
+= Type I: desmopressin. Type III: factor concentrate.
+## 2 Hemophilia A | -
+? X-linked joint bleeding with a long PTT and normal PT, from low factor VIII.
+- Von Willebrand disease
+- Vitamin K deficiency
+- Hemophilia C
+= Raise factor VIII to 80 to 100 percent for major surgery.
+## 2 Factor V Leiden | -
+? The most common inherited clotting disorder, from resistance to activated protein C.
+- Protein C deficiency
+- Antithrombin deficiency
+- Prothrombin gene mutation
+= Heparin fails to raise the PTT: think antithrombin deficiency instead.
+## 2 Disseminated intravascular coagulation | -
+? Low platelets, low fibrinogen, long PT and PTT and a high D-dimer in sepsis.
+- Vitamin K deficiency
+- Heparin-induced thrombocytopenia
+- Coagulopathy of liver disease
+= Treat the cause. Factor VIII is low here but normal or high in liver disease.
+## 3 Transfusion-related acute lung injury | -
+? Hypoxia, bilateral infiltrates and low blood pressure within 6 hours of plasma, from donor antibodies.
+- Transfusion-associated circulatory overload
+- Acute hemolytic transfusion reaction
+- Febrile transfusion reaction
+= Supportive ventilation; avoid diuretics.
+= Overload has high pressure, high BNP and responds to diuretics.
+## 3 Acute hemolytic transfusion reaction | -
+? Fever, flank pain and dark urine minutes after red cells, from an ABO clerical error.
+- Febrile transfusion reaction
+- Transfusion-related acute lung injury
+- Delayed hemolytic transfusion reaction
+= Stop the blood, give saline, send a Coombs test.
+## 2 Hyperacute rejection | -
+? A kidney graft turns blue minutes after reperfusion because of preformed antibodies.
+- Acute cellular rejection
+- Renal vein thrombosis
+- Delayed graft function
+= Remove the graft. A crossmatch prevents it.
+## 2 Acute cellular rejection | -
+? Rising creatinine weeks after kidney transplant, with lymphocytes invading the tubules on biopsy.
+- Hyperacute rejection
+- Chronic rejection
+- BK virus nephropathy
+= Pulse steroids, then antithymocyte globulin.
+## 2 Posttransplant lymphoproliferative disorder | -
+? An EBV-driven bowel or nodal mass in a transplant recipient.
+- CMV infection
+- Acute cellular rejection
+- Kaposi sarcoma
+= Reduce immunosuppression first, then rituximab.
+## 2 CMV infection | -
+? The most common viral infection 1 to 6 months after transplant: fever, low white count and colitis with owl-eye cells.
+- BK virus nephropathy
+- Posttransplant lymphoproliferative disorder
+- C. difficile colitis
+= Ganciclovir. Highest risk: donor positive, recipient negative.
+## 2 Catheter-related bloodstream infection | -
+? Blood from the central line grows at least 2 hours before blood from the arm.
+- Suppurative thrombophlebitis
+- Endocarditis
+- Skin contamination of cultures
+= Remove the line for sepsis, S. aureus, Pseudomonas or Candida.
+## 1 Tetanus | -
+? Lockjaw and painful spasms after a dirty wound in someone never vaccinated.
+- Rabies
+- Strychnine poisoning
+- Meningitis
+= Immune globulin, toxoid, metronidazole and debridement.
+## 2 Zinc deficiency | -
+? Rash around the mouth, hair loss, taste loss and poor healing on long-term parenteral nutrition.
+- Copper deficiency
+- Selenium deficiency
+- Essential fatty acid deficiency
+= Losses rise with diarrhea and fistulas.
+## 1 Keloid | -
+? A raised scar that grows past the edges of the original wound and rarely regresses.
+- Hypertrophic scar
+- Dermatofibroma
+- Marjolin ulcer
+= Hypertrophic scars stay inside the wound.
+= Steroid injection; excision alone recurs.
+## 2 Flexor tenosynovitis | -
+? A flexed, sausage-shaped finger, tender along the sheath, that hurts most with passive extension.
+- Felon
+- Paronychia
+- Septic arthritis of the finger
+= Kanavel signs. Operative washout.

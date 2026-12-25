@@ -1,6 +1,6 @@
 // SCORE: 500 surgery questions, a short read on each condition, and analytics.
 // #score is practice, #score/analytics the charts, #score/read/<n> one topic to read.
-import { arrow, shuffle } from '../lib/ui.js';
+import { arrow, bars, shuffle } from '../lib/ui.js';
 import { kinds, latest, load, log, rank, read, record, save, tally } from './score/bank.js';
 
 const SIZE = 10;
@@ -160,10 +160,6 @@ function entry(condition, last, open = false) {
 }
 
 /* Analytics */
-
-const bars = (rows) => `<div class="bars">${rows.map((r) => `
-  <${r.href ? `a href="${r.href}"` : 'div'} class="row"><span>${r.name}</span><span>${r.value}</span>
-    <i><b style="width:${Math.max(1, r.width)}%"></b></i><small>${r.note}</small></${r.href ? 'a' : 'div'}>`).join('')}</div>`;
 
 const states = { none: ['', 'Not tried'], weak: ['×', 'Half or more missed'], mixed: ['–', 'Some missed'], solid: ['✓', 'All right'] };
 function stateOf(t) {

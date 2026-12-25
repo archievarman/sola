@@ -2,8 +2,9 @@
 import { unlock } from './lib/gate.js';
 import absite from './tools/absite.js';
 import score from './tools/score.js';
+import conditions from './tools/conditions.js';
 
-const tools = [absite, score];
+const tools = [absite, score, conditions];
 
 const nav = document.getElementById('nav');
 const main = document.getElementById('main');

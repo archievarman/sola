@@ -27,6 +27,20 @@ The letter after `?` is the type: D diagnosis, W choosing the test, M management
 
 Progress is saved in the browser (`localStorage`), so each device has its own.
 
+## Conditions
+
+One clue, four conditions to choose from. `tools/conditions/clues.txt` covers every topic marked common in the 2025-2026 SCORE outline (patient care diseases), plus other conditions that are tested often:
+
+```
+# Topic
+## 3 Condition name | SCORE topic it belongs to, or - if it was added
+? The clue, which must not name the condition
+- A wrong condition (three of these)
+= A key point (one or two)
+```
+
+The number is how early it comes up: 3 first, 1 last. History is saved by condition name, so clues can be reworded freely.
+
 ## Passcode
 
 `lib/gate.js` asks for a passcode once per tab. This repository is public, so it only keeps casual visitors out. Do not put anything private here.
