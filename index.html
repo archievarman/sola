@@ -6,15 +6,22 @@
 <title>Sola</title>
 <meta name="description" content="Small things built by Archie Varman.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/plex-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="locked">
 <header class="side">
   <a class="brand" href="#">Sola</a>
   <nav id="nav" aria-label="Tools"></nav>
 </header>
-<main id="main"><noscript>Sola needs JavaScript turned on.</noscript></main>
+<div class="top">
+  <button id="toggle" class="icon" type="button" aria-label="Collapse sidebar" aria-expanded="true">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg>
+  </button>
+  <span>Archie Varman</span>
+</div>
+<main id="main"></main>
+<noscript>Sola needs JavaScript turned on.</noscript>
 <script type="module" src="app.js"></script>
 </body>
 </html>

@@ -1,16 +1,20 @@
 // Every tool in the sidebar. To add one: create tools/<name>.js and list it here.
+import { unlock } from './lib/gate.js';
 import addition from './tools/addition.js';
+import absite from './tools/absite.js';
 
-const tools = [addition];
+const tools = [addition, absite];
 
 const nav = document.getElementById('nav');
 const main = document.getElementById('main');
+const toggle = document.getElementById('toggle');
 let stop;
 
 for (const tool of tools) {
   const link = document.createElement('a');
   link.href = `#${tool.id}`;
-  link.textContent = tool.name;
+  link.title = tool.name;
+  link.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${tool.icon}</svg><span>${tool.name}</span>`;
   // Clicking the tool that is already open starts it again.
   link.addEventListener('click', () => {
     if (location.hash === link.hash) open();
@@ -27,8 +31,23 @@ function open() {
   }
   document.title = `${tool.name} – Sola`;
   main.replaceChildren();
+  scrollTo(0, 0);
   stop = tool.start(main);
 }
 
+function setCollapsed(collapsed) {
+  document.body.classList.toggle('collapsed', collapsed);
+  toggle.setAttribute('aria-expanded', String(!collapsed));
+  toggle.setAttribute('aria-label', collapsed ? 'Expand sidebar' : 'Collapse sidebar');
+}
+toggle.addEventListener('click', () => {
+  const collapsed = !document.body.classList.contains('collapsed');
+  setCollapsed(collapsed);
+  try { localStorage.setItem('collapsed', collapsed ? '1' : ''); } catch {}
+});
+try { setCollapsed(localStorage.getItem('collapsed') === '1'); } catch {}
+
+await unlock();
+document.body.classList.remove('locked');
 addEventListener('hashchange', open);
 open();
