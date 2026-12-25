@@ -1,0 +1,173 @@
+# Perioperative care and anesthesia
+## Preoperative cardiac and pulmonary risk
+First ask whether the surgery is an emergency; if so, go. Next look for active problems: recent infarct, decompensated heart failure, serious arrhythmia or severe valve disease. If the patient can do 4 METs (climb two flights) no stress test is needed. Test only if it would change care. Delay elective surgery 60 days after an infarct, 30 days after a bare stent, and ideally 6 to 12 months after a drug-eluting stent (3 if time-sensitive). Continue beta-blockers and statins; do not start a beta-blocker on the day of surgery. Hold ACE inhibitors 24 hours. Severe aortic stenosis with symptoms is fixed first. Pulmonary risks: COPD, smoking, age and upper abdominal incision. Smoking cessation helps at 4 weeks or more.
+? W A 62-year-old who jogs 2 miles daily needs an elective colectomy. What cardiac testing is needed?
++ None beyond a possible ECG
+- Stress echocardiogram
+- Coronary angiography
+- Nuclear stress test
+= Function above 4 METs predicts low risk whatever the risk factors.
+? M A drug-eluting stent was placed 6 weeks ago for angina. Elective hernia repair is planned. What is best?
++ Delay surgery at least 6 months
+- Stop both antiplatelets and proceed
+- Proceed on aspirin alone
+- Bridge with heparin
+= Early interruption causes stent thrombosis, with high mortality. Heparin does not protect stents.
+? M A patient takes metoprolol daily. What do you do on the morning of surgery?
++ Continue it
+- Stop it
+- Double the dose
+- Stop it 1 week before
+= Withdrawal raises infarct risk. Starting high doses on the day of surgery raises stroke and death (POISE).
+? D An older man has an ejection murmur, fainting with effort and needs elective colectomy. What must be done first?
++ Echocardiogram
+- Treadmill test
+- Proceed under spinal anesthesia
+- Start nitrates
+= Severe symptomatic aortic stenosis is treated before elective surgery. Spinal anesthesia can cause collapse.
+? S Which preoperative step most lowers postoperative lung complications?
++ Smoking cessation and breathing training
+- Routine spirometry
+- Prophylactic antibiotics
+- Routine nasogastric tube
+= Start training before surgery. Routine nasogastric tubes raise pneumonia.
+## Medicines around surgery
+Warfarin: stop 5 days before; bridge only for high-risk mechanical valves (mitral), recent clot or stroke. Direct oral anticoagulants: stop 1 day for low bleeding risk, 2 for high, longer for dabigatran with poor kidneys. Clopidogrel 5 to 7 days, ticagrelor 3 to 5, prasugrel 7 to 10; keep aspirin in most patients with stents. SGLT2 inhibitors: stop 3 to 4 days before because of ketoacidosis with normal glucose. Metformin: hold on the day. GLP-1 drugs: most patients continue, with a liquid diet for 24 hours or a gastric ultrasound if they are in the dose-increase phase or have GI symptoms. Give stress steroids for recent long-term prednisone. Keep glucose at 100 to 180.
+? C A diabetic on empagliflozin has nausea and a gap acidosis after surgery. Glucose is 160. What is it?
++ Euglycemic ketoacidosis
+- Lactic acidosis from metformin
+- Hyperosmolar state
+- Uremia
+= Check beta-hydroxybutyrate. Treat with insulin plus dextrose. Stop the drug 3 to 4 days before surgery.
+? M A patient on apixaban with normal kidneys needs a colectomy. When is it stopped?
++ 2 days before
+- 6 hours before
+- 5 days before
+- 7 days before
+= High bleeding risk surgery needs 2 full days off. No bridging is needed.
+? M Which patient on warfarin needs heparin bridging?
++ Mechanical mitral valve
+- Atrial fibrillation without prior stroke
+- DVT 2 years ago
+- Bioprosthetic aortic valve
+= The BRIDGE trial showed more bleeding and no benefit in ordinary atrial fibrillation.
+## Venous thromboembolism prevention
+Score patients with Caprini: age, cancer, prior clot, BMI, and length of surgery. Low risk (0 to 2) walks or uses compression devices; moderate and high (3 or more) gets heparin prophylaxis plus devices. Extend enoxaparin for 4 weeks after abdominal or pelvic cancer surgery. Trauma patients get 40 mg twice daily or weight-based dosing, started within 24 to 48 hours, including after stable brain or solid organ injury. Use unfractionated heparin when creatinine clearance is under 30. Enoxaparin timing with epidurals: wait 12 hours after a prophylactic dose before placing or removing. Falling platelets on days 5 to 10 suggest heparin-induced thrombocytopenia.
+? M How long is VTE prophylaxis given after colectomy for cancer?
++ 4 weeks
+- Until discharge
+- 7 days
+- 3 months
+= A third of clots occur after discharge. Extended dosing cuts them by more than half.
+? M A patient with creatinine clearance of 18 needs VTE prophylaxis. Which drug is best?
++ Subcutaneous unfractionated heparin
+- Weight-based enoxaparin twice daily
+- Fondaparinux
+- Rivaroxaban
+= The others build up in kidney failure.
+## General anesthesia
+Induction: propofol lowers pressure, etomidate is stable but suppresses the adrenal, ketamine keeps breathing and pressure and opens airways. Paralysis: succinylcholine is fastest, with high potassium and malignant hyperthermia as risks; rocuronium is reversed with sugammadex; cisatracurium breaks down on its own (Hofmann) in kidney or liver failure. MAC is the gas dose that stops movement in half of patients; low MAC means potent and slow. Nitrous oxide expands gas, so avoid it in bowel obstruction and pneumothorax. Malignant hyperthermia: rising CO2 first, then rigidity, fever and acidosis; stop the trigger, give dantrolene, cool and treat potassium. It is a ryanodine receptor (RYR1) defect.
+? D Ten minutes after succinylcholine and sevoflurane, end-tidal CO2 climbs and the jaw is stiff. What do you give?
++ Dantrolene
+- Neostigmine
+- Dexmedetomidine
+- Labetalol
+= Start at 2.5 mg/kg and repeat. Rising CO2 is the earliest sign; fever is late.
+? S Which paralytic suits a patient with both kidney and liver failure?
++ Cisatracurium
+- Rocuronium
+- Vecuronium
+- Pancuronium
+= Hofmann elimination depends on temperature and pH, not organs.
+? C Which induction drug suppresses cortisol synthesis?
++ Etomidate
+- Propofol
+- Ketamine
+- Midazolam
+= It blocks 11-beta-hydroxylase, even after one dose.
+? D During laparoscopy, end-tidal CO2 suddenly drops and the patient is hypotensive. What is the cause?
++ Gas embolism
+- Malignant hyperthermia
+- Subcutaneous emphysema
+- Light anesthesia
+= Release the pneumoperitoneum, place left side down with head low, give 100 percent oxygen and aspirate the central line.
+## Local, regional and pain control
+Maximum doses: lidocaine 4 to 5 mg/kg plain and 7 with epinephrine; bupivacaine 2.5 and 3. One percent is 10 mg/mL. Toxicity goes from mouth numbness and ringing ears to seizures and cardiac arrest: give 20 percent lipid emulsion. Amides have two i's in the name; esters cause more allergy. Infected tissue is acidic and resists local. Spinal and epidural cause hypotension; a high block slows the heart. Multimodal pain plans use acetaminophen, NSAIDs, gabapentinoids with caution, regional blocks, and opioids only as needed. Reverse opioids with naloxone and benzodiazepines with flumazenil. Severe back pain with leg weakness after an epidural is a hematoma: MRI and decompress.
+? S What is the maximum volume of 1 percent plain lidocaine for a 70 kg patient at 4.5 mg/kg?
++ About 31 mL
+- About 70 mL
+- About 15 mL
+- About 49 mL
+= 315 mg at 10 mg/mL. With epinephrine (7 mg/kg) it is 49 mL.
+? M After a block with bupivacaine the patient seizes and arrests. Besides CPR, what is given?
++ 20 percent lipid emulsion
+- Procainamide
+- Naloxone
+- Calcium chloride
+= It draws the drug out of the heart. Use small epinephrine doses.
+? C A patient with an epidural develops leg weakness and back pain after enoxaparin. What is next?
++ Emergency MRI of the spine
+- Stop the infusion and recheck tomorrow
+- Epidural blood patch
+- Lumbar puncture
+= Epidural hematoma recovers best when decompressed within 8 hours.
+? M Which plan best limits opioid use after laparoscopic cholecystectomy?
++ Scheduled acetaminophen and ibuprofen with a few opioid tablets
+- Extended-release oxycodone for 2 weeks
+- Fentanyl patch
+- Gabapentin with a benzodiazepine
+= Most patients need 0 to 10 tablets. Check the monitoring program and teach safe disposal.
+## Common postoperative problems
+Ileus lasting beyond 3 to 5 days: check potassium, opioids and look for a leak or abscess. Enhanced recovery (carbohydrate drink, little opioid, early food and walking, no routine tubes) shortens the stay. Anastomotic leak shows by days 5 to 7 with tachycardia, fever, ileus or confusion: CT, drain if contained, operate if peritonitis. Delirium: reorient, treat pain, sleep, avoid benzodiazepines, and look for a cause. Urinary retention over about 500 mL gets a catheter. Alcohol withdrawal peaks at 48 to 96 hours: benzodiazepines. Atelectasis is common early but does not truly cause fever. Salmon-colored drainage around day 5 means dehiscence; evisceration: cover with moist gauze and go to surgery.
+? D On day 6 after a midline laparotomy, salmon-colored fluid soaks the dressing. What does it mean?
++ Fascial dehiscence
+- Seroma
+- Superficial infection
+- Enterocutaneous fistula
+= The usual cause is suture pulling through fascia. Return to surgery for evisceration.
+? D Six days after low anterior resection a patient has heart rate 118, ileus and confusion. What is next?
++ CT with rectal contrast
+- Haloperidol
+- Diltiazem
+- Nasogastric tube only
+= Leak until proven otherwise. A normal exam does not exclude a pelvic leak.
+? M An 80-year-old is delirious after hip and bowel surgery. Which drug should be avoided?
++ Lorazepam
+- Acetaminophen
+- Low-dose haloperidol
+- Melatonin
+= Benzodiazepines prolong delirium unless it is alcohol or sedative withdrawal.
+## Geriatric surgery and frailty
+Frailty predicts complications, discharge to a facility and death better than age. Fried features: weight loss, exhaustion, weakness, slow walking and low activity; three or more means frail. Screen for cognition, function, falls, nutrition and medicines before surgery, and ask what outcomes matter to the patient. Prehabilitation with exercise, protein and anemia treatment helps most when there are several weeks. Avoid Beers list drugs: benzodiazepines, anticholinergics such as diphenhydramine, and meperidine. Lower drug doses for reduced kidney function, which a normal creatinine can hide. Expect fewer signs of sepsis, less heart rate response and more delirium.
+? S Which factor best predicts poor outcome after elective surgery in older adults?
++ Frailty
+- Age in years
+- BMI
+- Living alone
+= Measure it with Fried criteria, gait speed or the Clinical Frailty Scale.
+? M Which drug for sleep should be avoided in a hospitalized 82-year-old?
++ Diphenhydramine
+- Melatonin
+- Ramelteon
+- No drug
+= Anticholinergic drugs cause delirium, urinary retention and constipation.
+## Laparoscopy and surgical energy
+CO2 at 15 mmHg lowers venous return and raises resistance, airway pressure and PaCO2. Bradycardia at insufflation is a vagal reflex: release the gas, then give atropine. Subcutaneous emphysema raises CO2. In pregnancy use 10 to 15 mmHg. Monopolar energy travels from tip to pad and can injure by direct coupling, insulation failure or capacitive coupling; bipolar stays between the tips and is safer near implanted devices. Cut is a continuous low-voltage wave, coagulation is interrupted and high voltage. Advanced bipolar seals vessels up to 7 mm, ultrasonic up to 5 to 7 mm. For an operating room fire, stop gases, remove burning material and pour saline.
+? M The heart rate drops to 30 as the abdomen is insufflated. What is first?
++ Release the pneumoperitoneum
+- Epinephrine 1 mg
+- Transcutaneous pacing
+- Convert to open
+= Peritoneal stretch triggers the vagus. Give atropine if it does not recover, then reinflate slowly.
+? S Which energy source is safest near a pacemaker?
++ Bipolar
+- Monopolar coagulation
+- Monopolar cut
+- Argon beam
+= If monopolar is needed, use short bursts with the pad placed so current avoids the device.
+? M An airway fire starts during tracheostomy. What is the first step?
++ Remove the tube and stop all gases
+- Pour saline down the tube while ventilating
+- Raise oxygen to 100 percent
+- Call for a bronchoscope
+= Then pour saline, mask ventilate and reintubate. Prevent it with oxygen under 30 percent and no energy on entering the trachea.

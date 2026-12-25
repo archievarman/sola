@@ -1,0 +1,75 @@
+# Thoracic
+## Lung cancer
+Screen yearly with low-dose CT at ages 50 to 80 with 20 pack-years who smoke or quit within 15 years. Adenocarcinoma is most common and peripheral; squamous is central, cavitates and makes PTH-related protein; small cell is central, makes ACTH or ADH, and gets chemoradiation. Stage with CT, PET and brain MRI, then prove mediastinal nodes with EBUS or mediastinoscopy. Stage I and II are resected with node sampling; peripheral tumors up to 2 cm may have sublobar resection. N2 disease gets multimodality therapy with neoadjuvant chemoimmunotherapy in selected patients. Test for EGFR, ALK and PD-L1. Predicted postoperative FEV1 and DLCO over 60 percent are safe; under 30 percent is high risk.
+? W A resectable lung cancer has a PET-positive 1.4 cm subcarinal node. What is next?
++ Endobronchial ultrasound biopsy
+- Lobectomy
+- Definitive chemoradiation
+- Repeat PET in 3 months
+= PET has false positives from inflammation. Never deny surgery without tissue proof of nodal disease.
+? W Before lobectomy, FEV1 is 48 percent predicted. What is next?
++ Predicted postoperative function
+- Cancel surgery
+- Lobectomy without further testing
+- Arterial blood gas only
+= Work out FEV1 and DLCO after resection, with a perfusion scan if borderline. Values of 30 to 60 percent lead to exercise testing: VO2 max under 10 is prohibitive.
+? D A smoker has a central lung mass and calcium of 13.5. What type is most likely?
++ Squamous cell carcinoma
+- Small cell carcinoma
+- Adenocarcinoma
+- Carcinoid
+= It makes PTH-related peptide. Small cell causes SIADH, Cushing and Lambert-Eaton.
+? M A 1.5 cm peripheral adenocarcinoma with negative nodes in a fit patient. What resection is now accepted besides lobectomy?
++ Segmentectomy or wedge with node sampling
+- Pneumonectomy
+- Bronchial sleeve only
+- Radiofrequency ablation as standard
+= Trials (JCOG0802 and CALGB 140503) support sublobar resection for tumors up to 2 cm.
+## Pneumothorax
+Primary spontaneous pneumothorax affects tall, thin young smokers from ruptured apical blebs. If small and stable, observe; if larger or symptomatic, aspirate or place a small tube. Operate with VATS blebectomy and pleurodesis for a second episode, an air leak over 5 days, bilateral or opposite-side disease, or a high-risk job such as pilot or diver. Secondary pneumothorax (COPD, Pneumocystis) is less well tolerated: tube and earlier pleurodesis. Catamenial pneumothorax is endometriosis, usually right-sided. Place chest tubes above the rib in the 4th to 5th space, anterior to the midaxillary line. Rapid expansion of a long-collapsed lung can cause re-expansion pulmonary edema.
+? M A 22-year-old has a second left spontaneous pneumothorax. After a tube, what is recommended?
++ VATS blebectomy with pleurodesis
+- Observation
+- Heimlich valve only
+- Open lobectomy
+= Recurrence is about 30 percent after the first and over 60 percent after the second.
+## Pleural effusion, empyema and chylothorax
+Light criteria call an effusion exudative with any one: pleural to serum protein over 0.5, LDH ratio over 0.6, or LDH over two thirds of the upper normal. Drain with a tube if pH is under 7.2, glucose is low, Gram stain is positive or there is pus. Empyema stages: exudative (tube), fibrinopurulent (tPA with DNase, or VATS), organized (decortication). Malignant effusion that reaccumulates gets an indwelling catheter or talc pleurodesis if the lung expands. Chylothorax is milky fluid with triglycerides over 110, usually from thoracic duct injury: medium-chain or no-fat diet, drainage and octreotide. If output stays over 1 L a day, ligate or embolize the duct at the right hiatus.
+? D Milky chest tube fluid appears after esophagectomy. Which value confirms the diagnosis?
++ Triglycerides over 110 mg/dL
+- Amylase over 1,000
+- Cholesterol over 200 mg/dL
+- pH under 7.2
+= Chylothorax also shows lymphocytes. Losing chyle depletes protein, lymphocytes and fat-soluble vitamins.
+? M Pleural fluid in pneumonia is loculated with a pH of 7.05. What is the treatment?
++ Drainage with tPA and DNase, or VATS
+- Antibiotics alone
+- Single thoracentesis
+- Talc pleurodesis
+= Neither tPA nor DNase alone worked in MIST2; the combination cut the need for surgery.
+? S Where does the thoracic duct cross from right to left?
++ T4 to T5
+- T8 to T9
+- T10 to T11
+- T12 to L1
+= Below that level an injury gives a right effusion, above it a left one. It empties at the left subclavian-jugular junction.
+## Mediastinum
+Anterior: thymoma, teratoma (germ cell), thyroid, terrible lymphoma. Middle: bronchogenic and pericardial cysts, nodes. Posterior: neurogenic tumors, the most common in children. For an anterior mass check AFP, beta-hCG and acetylcholine receptor antibodies. Thymoma: about a third to half have myasthenia gravis; remove the whole thymus without a biopsy if it looks resectable, and prepare myasthenia first with pyridostigmine or plasma exchange. Raised AFP means a nonseminomatous germ cell tumor: chemotherapy first. Lymphoma needs core tissue, not resection. Superior vena cava syndrome is mostly lung cancer: elevate the head, get tissue, stent for severe symptoms. Descending mediastinitis comes from dental infection.
+? D A 40-year-old has drooping eyelids and a 4 cm well-defined anterior mediastinal mass. What is the treatment?
++ Total thymectomy after medical optimization
+- Core biopsy, then radiation
+- R-CHOP
+- Observation
+= Thymoma with myasthenia. Capsular invasion (Masaoka stage) sets the prognosis.
+? D A young man has an anterior mediastinal mass and high AFP. What is first?
++ Chemotherapy
+- Resection
+- Radiation
+- Thymectomy
+= AFP is never raised in pure seminoma. Resect what is left after chemotherapy. Examine the testes too.
+? D A patient has dental infection, neck swelling, chest pain and gas in the mediastinum on CT. What is the treatment?
++ Urgent surgical drainage of neck and mediastinum
+- Oral antibiotics
+- Needle aspiration of the neck
+- Observation for 48 hours
+= Descending necrotizing mediastinitis spreads down the retropharyngeal (danger) space, with high mortality.

@@ -9,6 +9,24 @@ Small things I build, at sola.archievarman.com. Plain HTML, CSS and JavaScript w
 
 ABSITE questions are in `tools/absite-questions.js`. Shared pieces are in `lib/ui.js`.
 
+## SCORE
+
+500 questions on 172 conditions, written from the topics in the SCORE outline and weighted like the ABSITE content outline. Each topic is a text file in `tools/score/`:
+
+```
+# Topic
+## Condition
+One paragraph about the condition.
+? M The question
++ The right answer
+- A wrong answer (three of these)
+= Why, in a sentence or two
+```
+
+The letter after `?` is the type: D diagnosis, W choosing the test, M management, S anatomy and science, C complications. For a new file, raise `FILES` in `tools/score/bank.js`. Changing a question's wording resets its history.
+
+Progress is saved in the browser (`localStorage`), so each device has its own.
+
 ## Passcode
 
 `lib/gate.js` asks for a passcode once per tab. This repository is public, so it only keeps casual visitors out. Do not put anything private here.

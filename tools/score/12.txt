@@ -1,0 +1,61 @@
+# Endoscopy
+## Colonoscopy and polypectomy
+Average-risk screening starts at 45: colonoscopy every 10 years, yearly FIT, or CT colonography every 5 years. A positive stool test must be followed by colonoscopy. If one first-degree relative had colorectal cancer before 60, start at 40 or 10 years before the youngest case and repeat every 5 years. Quality marks are a cecal intubation rate of at least 90 to 95 percent, a withdrawal time of at least 6 to 8 minutes and an adenoma detection rate of 25 to 35 percent or more. Perforation is about 1 in 1,000 and most often in the sigmoid from scope pressure. Post-polypectomy syndrome is a full-thickness burn: local pain and fever without free air, treated with antibiotics and rest.
+? C A patient has pain and fever 12 hours after hot snare polypectomy in the cecum. CT shows no free air. What is best?
++ Antibiotics and bowel rest
+- Right hemicolectomy
+- Repeat colonoscopy with clips
+- Diagnostic laparoscopy
+= Post-polypectomy syndrome is a transmural burn without perforation.
+? M A patient's father had colon cancer at 48. When does screening start?
++ Age 38
+- Age 40
+- Age 45
+- Age 48
+= Take the earlier of age 40 or 10 years before the relative's age, then every 5 years.
+? S Which measure best predicts interval colon cancer after colonoscopy?
++ Adenoma detection rate
+- Sedation time
+- Patient satisfaction
+- Number of biopsies
+= Each 1 percent rise in detection lowers interval cancer by about 3 percent.
+? M Two 6 mm tubular adenomas without high-grade dysplasia are removed at colonoscopy. When is the next one?
++ 7 to 10 years
+- 1 year
+- 3 years
+- 5 years
+= Three to 4 small adenomas: 3 to 5 years. Five to 10, or any of 10 mm or more: 3 years.
+? C During diagnostic colonoscopy with a good prep the endoscopist sees peritoneal fat. The patient is stable. What is best?
++ Prompt closure of the hole
+- Observation at home
+- Diverting colostomy only
+- Total colectomy
+= A clean, early hole can be closed by laparoscopy or endoscopic clips. Free air with sepsis or delay calls for resection.
+## Upper endoscopy, PEG and ERCP
+Do endoscopy for dysphagia, bleeding, alarm symptoms and refractory reflux. A PEG is placed after transillumination and a clear finger impression; give one dose of prophylactic antibiotics. If a PEG falls out within the first 2 to 4 weeks, the tract is not mature: do not replace it blindly at the bedside, since the tube may enter the peritoneum. Later, replace it quickly with a Foley or new tube. A buried bumper comes from too much traction. ERCP is for treatment, not diagnosis. Its most common complication is pancreatitis, 3 to 10 percent, reduced by rectal indomethacin and a pancreatic stent. Retroperitoneal air after sphincterotomy is a duodenal perforation, often managed without surgery if stable.
+? C A PEG placed 5 days ago is pulled out by a confused patient with a soft abdomen. What is next?
++ Nasogastric decompression, antibiotics and delayed replacement
+- Replace the tube blindly at the bedside
+- Immediate laparotomy
+- Feed through the open tract
+= The stomach has not yet stuck to the wall. Peritonitis would mean surgery.
+? C Which drug lowers the risk of pancreatitis after ERCP?
++ Rectal indomethacin
+- IV octreotide
+- IV pantoprazole
+- Oral prednisone
+= Give it around the time of the procedure. Prophylactic pancreatic stents help high-risk patients.
+## Bronchoscopy
+Flexible bronchoscopy clears mucus plugs, finds bleeding, stages cancer with ultrasound-guided needle biopsy and samples the lower airway. Lavage growing 10,000 colony-forming units per mL or more supports ventilator pneumonia; protected brush uses 1,000. Expect a short fall in oxygen, so give 100 percent first. Watch for pneumothorax after transbronchial biopsy. Massive hemoptysis is over about 500 mL a day, and the danger is drowning, not blood loss: put the bleeding side down, intubate with a large tube, use rigid bronchoscopy to clear and block the bleeding side, then embolize the bronchial arteries. A chest foreign body in a child is removed by rigid bronchoscopy and most often sits in the right main bronchus.
+? M A patient has massive hemoptysis from the left lung. How do you position the patient first?
++ Left side down
+- Right side down
+- Prone
+- Sitting upright
+= Keep the good lung up and dry. Then secure the airway and embolize a bronchial artery.
+? D A toddler chokes on a peanut, then has wheezing on one side. The chest film is normal. What is next?
++ Rigid bronchoscopy
+- Bronchodilators and discharge
+- CT with contrast
+- Flexible esophagoscopy
+= Most food is not visible on x-ray. History alone justifies bronchoscopy.

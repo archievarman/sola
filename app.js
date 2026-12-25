@@ -2,8 +2,9 @@
 import { unlock } from './lib/gate.js';
 import addition from './tools/addition.js';
 import absite from './tools/absite.js';
+import score from './tools/score.js';
 
-const tools = [addition, absite];
+const tools = [addition, absite, score];
 
 const nav = document.getElementById('nav');
 const main = document.getElementById('main');
@@ -23,7 +24,8 @@ for (const tool of tools) {
 }
 
 function open() {
-  const tool = tools.find((t) => t.id === location.hash.slice(1)) ?? tools[0];
+  // A tool can have its own pages, such as #score/analytics.
+  const tool = tools.find((t) => t.id === location.hash.slice(1).split('/')[0]) ?? tools[0];
   stop?.();
   for (const link of nav.children) {
     if (link.hash === `#${tool.id}`) link.setAttribute('aria-current', 'page');

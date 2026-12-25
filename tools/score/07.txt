@@ -1,0 +1,103 @@
+# Esophagus
+## Achalasia and motility disorders
+Achalasia is loss of inhibitory ganglion cells, so the lower sphincter does not relax and the body has no peristalsis. Dysphagia to solids and liquids together is the clue. Barium shows a bird beak; endoscopy excludes cancer (pseudoachalasia); manometry confirms it. Type II has the best response to treatment and type III is spastic. Laparoscopic Heller myotomy, 6 cm up the esophagus and 2 to 3 cm onto the stomach with a partial fundoplication, pneumatic dilation and peroral endoscopic myotomy (POEM) all work; POEM suits type III but causes more reflux. Botulinum toxin is for patients unfit for the others. Hypercontractile esophagus and distal spasm cause chest pain and start with medical therapy.
+? W What confirms the diagnosis of achalasia?
++ High-resolution manometry
+- Barium swallow
+- Upper endoscopy
+- 24-hour pH study
+= It shows incomplete sphincter relaxation (high IRP) with absent peristalsis. Endoscopy is still required to exclude cancer.
+? M Which fundoplication is added to a Heller myotomy?
++ Partial (Dor or Toupet)
+- Full 360 degree Nissen
+- None in any patient
+- Collis gastroplasty with Nissen
+= A full wrap causes dysphagia against an esophagus without peristalsis.
+? C A small mucosal perforation is seen during Heller myotomy. What is best?
++ Close it and cover with an anterior (Dor) wrap
+- Convert to esophagectomy with gastric pull-up
+- Place a covered stent and finish the myotomy
+- Drain only
+= Dor covers the myotomy. Check for leaks with endoscopy or dye before leaving.
+## Zenker diverticulum
+This is a false (pulsion) diverticulum of mucosa and submucosa through Killian triangle, between the inferior pharyngeal constrictor and the cricopharyngeus. The cause is a cricopharyngeus that does not relax. An older patient regurgitates undigested food and has bad breath, choking or aspiration. Barium swallow is the test; an endoscope can perforate it. The key step in treatment is cricopharyngeal myotomy. Pouches under 2 cm need myotomy alone, while larger ones get myotomy with diverticulectomy or suspension, or endoscopic stapled division of the common wall when at least 3 cm. Midesophageal diverticula are true traction diverticula from inflamed nodes, and epiphrenic ones are pulsion with an underlying motility disorder.
+? M What step is essential when treating Zenker diverticulum?
++ Cricopharyngeal myotomy
+- Diverticulectomy alone
+- Lower sphincter myotomy
+- Fundoplication
+= The muscle is the cause. Removing only the pouch leads to leak and recurrence.
+? S Through which site does a Zenker diverticulum protrude?
++ Between the inferior constrictor and cricopharyngeus
+- Between the cricopharyngeus and esophageal muscle
+- Between the superior and middle constrictors
+- Through the thyrohyoid membrane
+= Killian triangle lies above the cricopharyngeus, posteriorly. Laimer triangle is below it.
+## Reflux and Barrett esophagus
+Typical heartburn and regurgitation can be treated with a proton pump inhibitor first; alarm symptoms (dysphagia, bleeding, weight loss) need endoscopy. Before antireflux surgery, do endoscopy, pH testing (DeMeester score above 14.7) and manometry to rule out achalasia, plus barium swallow for anatomy. Good predictors are typical symptoms, a positive pH study and response to medication. Nissen is the standard; use a partial wrap for weak peristalsis, and gastric bypass in severe obesity. Barrett is intestinal metaplasia of at least 1 cm. Survey nondysplastic Barrett every 3 to 5 years. Confirmed low-grade or high-grade dysplasia is treated endoscopically with ablation, and T1a cancer with endoscopic resection.
+? W A patient has normal endoscopy and wants a fundoplication. Which test proves reflux?
++ Ambulatory pH monitoring off medication
+- Barium esophagram
+- Gastric emptying study
+- Manometry
+= Manometry is still needed, but to rule out achalasia and plan the wrap, not to prove reflux.
+? M Barrett esophagus with high-grade dysplasia is confirmed by a second pathologist. What is the treatment?
++ Endoscopic resection and ablation
+- Esophagectomy
+- Nissen fundoplication
+- Repeat biopsy in 12 months
+= Endoscopic therapy matches surgery for survival with far less morbidity. Resect any visible nodule first, because it stages.
+? C Severe retching occurs 1 day after Nissen, then new chest pain and dysphagia. What happened?
++ Acute wrap herniation
+- Vagal nerve injury
+- Expected edema
+- Gastroparesis
+= Early herniation needs prompt reoperation. Mild early dysphagia alone is edema and settles with liquids.
+## Hiatal hernia
+Type I (sliding) is about 95 percent of cases: the junction moves up, and treatment is for reflux. Type II has a normal junction with fundus alongside; type III combines both; type IV contains another organ. Elderly patients have postprandial chest pain, dyspnea, vomiting or iron-deficiency anemia from Cameron ulcers. Watch truly asymptomatic paraesophageal hernias, but repair symptomatic ones: remove the sac, gain 2 to 3 cm of intra-abdominal esophagus, close the crura and add a fundoplication. Borchardt triad (pain, retching without vomit, inability to pass a tube) means gastric volvulus; decompress and operate urgently. Paraesophageal volvulus is usually organoaxial.
+? D Severe epigastric pain, retching without vomit and a tube that will not pass. What is the diagnosis?
++ Gastric volvulus
+- Boerhaave syndrome
+- Gastric outlet obstruction from ulcer
+- Acute pancreatitis
+= Borchardt triad. The risk is gastric necrosis, so decompress and go to surgery.
+? D An older woman has iron-deficiency anemia, a large hiatal hernia and linear erosions at the hiatus. What are these?
++ Cameron lesions
+- Dieulafoy lesions
+- Mallory-Weiss tears
+- Curling ulcers
+= They come from the diaphragm rubbing the stomach. Repair of the hernia resolves the anemia.
+## Esophageal cancer
+Adenocarcinoma of the distal esophagus follows reflux, Barrett and obesity and is the most common US type. Squamous cancer follows tobacco and alcohol. Progressive dysphagia to solids, then liquids, with weight loss leads to endoscopy with biopsy. Stage with CT and PET, then EUS for depth and nodes; add bronchoscopy for tumors at or above the carina. T1a is resected endoscopically. T1b goes to surgery. T2 or deeper, or node positive, gets neoadjuvant therapy: perioperative FLOT chemotherapy is now favored for adenocarcinoma, while chemoradiation remains standard for squamous. The conduit is stomach, fed by the right gastroepiploic artery. Cervical squamous cancer gets definitive chemoradiation.
+? S Which vessel supplies the gastric conduit after esophagectomy?
++ Right gastroepiploic artery
+- Left gastric artery
+- Short gastric arteries
+- Left gastroepiploic artery
+= Protect it along the greater curve. The left gastric is divided to clear nodes.
+? W Which test best determines T stage in esophageal cancer?
++ Endoscopic ultrasound
+- PET-CT
+- CT with contrast
+- Barium swallow
+= PET finds distant disease; EUS separates layers and lets you sample nodes. Endoscopic resection stages T1 lesions best.
+? M A smooth 5 cm submucosal mass in the mid esophagus causes dysphagia. EUS places it in the muscularis propria. What is the treatment?
++ Enucleation without endoscopic biopsy
+- Esophagectomy
+- Endoscopic mucosal resection
+- Chemoradiation
+= Leiomyoma is the most common benign esophageal tumor. Biopsy scars the mucosa and makes enucleation riskier.
+## Esophageal perforation and caustic injury
+Most perforations are iatrogenic, during endoscopy, often at the cricopharyngeus. Boerhaave tears follow vomiting and lie in the left posterolateral distal esophagus, with a left effusion. Diagnose by water-soluble contrast swallow or CT esophagram, followed by thin barium if negative. Give broad antibiotics, resuscitate and act within 24 hours: debride, open the muscle to see the whole mucosal tear, repair in two layers, buttress and drain. Contained leaks in stable patients can be managed without surgery. Treat achalasia on the opposite side with myotomy. For caustic ingestion, alkali causes liquefactive necrosis; do not induce vomiting or neutralize, get CT and endoscopy within 24 hours, and operate for perforation or full-thickness necrosis.
+? M A man has chest pain after vomiting, a left effusion and contrast leaking freely into the chest at 8 hours. What is best?
++ Thoracotomy, repair, buttress and drainage
+- Antibiotics and nothing by mouth alone
+- Chest tube alone
+- Esophagectomy with immediate anastomosis
+= Before closing the mucosa, extend the muscle opening, because the mucosal tear is longer than it looks.
+? D A battery is lodged in a toddler's esophagus. What is the next step?
++ Emergency endoscopic removal
+- Repeat film in 12 hours
+- Induced vomiting
+- Glucagon
+= Button batteries cause burns within 2 hours. On x-ray look for the double ring.

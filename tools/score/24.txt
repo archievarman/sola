@@ -1,0 +1,103 @@
+# Infection and antimicrobials
+## Surgical site infection
+Classes and rough infection risk: clean 1 to 2 percent, clean-contaminated 5 to 10, contaminated 15 to 20, dirty over 30. Give cefazolin within 60 minutes before incision (vancomycin within 120), 2 g or 3 g over 120 kg, and repeat every 4 hours or after 1,500 mL of blood loss. Stop at closure. Add metronidazole for colon surgery, plus oral antibiotics with mechanical bowel prep. Other measures: clip hair, use chlorhexidine-alcohol, keep temperature at 36 or more and glucose under 180. Staphylococcus aureus is the most common organism. Infection in the first 48 hours with severe pain is Streptococcus or Clostridium: open the wound. Most infections appear on days 5 to 7 and need opening, not just antibiotics.
+? M When should prophylactic cefazolin stop after an uncomplicated colectomy?
++ At wound closure
+- After 24 hours
+- After 48 hours
+- When the drain is out
+= Longer courses do not lower infection and raise C. difficile and resistance.
+? D Eighteen hours after hernia repair a patient has fever, severe wound pain and thin gray drainage. What is the likely cause?
++ Clostridium or group A Streptococcus
+- Staphylococcus aureus
+- Escherichia coli
+- Candida
+= Only these cause wound infection this early. Open, debride and give penicillin with clindamycin.
+? S A cholecystectomy without spillage is which wound class?
++ Clean-contaminated
+- Clean
+- Contaminated
+- Dirty
+= A tract was entered under control. Gross spillage makes it contaminated; established infection makes it dirty.
+? M Cefazolin was given at 8:00. The case is still open at 12:15. What is needed?
++ Repeat the dose
+- Nothing
+- Change to vancomycin
+- Add gentamicin
+= Redose at two half-lives, about 4 hours, or with major blood loss.
+## Intra-abdominal infection
+Source control plus antibiotics against enteric gram-negatives and anaerobes, chiefly E. coli and Bacteroides fragilis. After good source control, 4 days is enough (STOP-IT trial). Community mild disease: ceftriaxone with metronidazole. High-risk or hospital-acquired: piperacillin-tazobactam or a carbapenem, with enterococcal cover, and antifungals for Candida in critically ill patients or upper GI perforation. Postoperative abscess typically appears on days 5 to 10 with fever and ileus: CT, then percutaneous drainage. Tertiary peritonitis persists after good treatment, with low-virulence organisms such as Enterococcus, Candida and Staphylococcus epidermidis, and carries high mortality.
+? M A perforated appendix is removed and washed out. How long are antibiotics continued?
++ 4 days
+- 10 days
+- 14 days
+- Until the white count is normal
+= The STOP-IT trial found the same outcomes as longer courses. Persistent signs call for CT, not more days.
+? D Seven days after a colectomy a patient has fever, ileus and a rim-enhancing 6 cm pelvic collection. What is next?
++ Percutaneous drainage
+- Antibiotics alone
+- Immediate laparotomy
+- Remove the anastomosis
+= Drain anything over about 3 to 4 cm. Operate for peritonitis or a free leak.
+## Hospital-acquired infections
+Catheter infection: draw paired cultures; the line grows at least 2 hours before the peripheral. Remove the line for sepsis, tunnel infection, Staphylococcus aureus, Pseudomonas or Candida. Prevent with full barrier, chlorhexidine and daily review of need. Urinary infection is linked to catheter days, and bacteria without symptoms should not be treated except in pregnancy or before urologic surgery. Candidemia: an echinocandin, remove the line, daily cultures, eye exam, and 14 days after the first negative culture. S. aureus bacteremia: echo and at least 14 days. C. difficile spreads by spores, so wash with soap and water. Postoperative fever: wind day 1 to 2, water 3 to 5, wound 5 to 7, walking after 5.
+? M Blood cultures in an ICU patient grow Candida. What is the first drug, and what else?
++ Micafungin, line removal and eye exam
+- Fluconazole and keep the line
+- Amphotericin alone
+- Observe, as it is a contaminant
+= Candida in blood is never a contaminant. Step down to fluconazole once stable and sensitive.
+? M A catheterized patient without symptoms has 100,000 E. coli in urine. What is best?
++ No antibiotics
+- Ciprofloxacin for 7 days
+- Ceftriaxone for 3 days
+- Change the catheter and treat
+= Treating colonization breeds resistance and C. difficile.
+## Antimicrobial agents
+Beta-lactams block cell wall cross-linking; vancomycin binds D-ala-D-ala; aminoglycosides and tetracyclines block the 30S ribosome; macrolides, clindamycin and linezolid the 50S; fluoroquinolones DNA gyrase; metronidazole breaks anaerobic DNA. Pseudomonas cover: piperacillin-tazobactam, cefepime, ceftazidime, meropenem (not ertapenem), ciprofloxacin, aminoglycosides. MRSA: vancomycin, daptomycin (not for lung), linezolid, ceftaroline. ESBL organisms get a carbapenem. VRE gets linezolid or daptomycin. Beta-lactams depend on time above the MIC; aminoglycosides depend on peak, so dose once daily. Toxicity: aminoglycoside kidney and ear, linezolid low platelets, metronidazole neuropathy.
+? S Which drug does not cover Pseudomonas?
++ Ertapenem
+- Meropenem
+- Cefepime
+- Piperacillin-tazobactam
+= Ertapenem also misses Enterococcus and Acinetobacter. It still covers ESBL organisms.
+? M MRSA pneumonia. Which drug must be avoided?
++ Daptomycin
+- Vancomycin
+- Linezolid
+- Ceftaroline
+= Surfactant inactivates it. It is good for bacteremia; follow CK.
+? M Blood cultures grow ESBL-producing Klebsiella. What is the best choice?
++ Meropenem
+- Ceftriaxone
+- Piperacillin-tazobactam
+- Cefepime
+= The MERINO trial showed higher mortality with piperacillin-tazobactam.
+## Occupational and opportunistic infection
+Needlestick risk without treatment: hepatitis B about 30 percent if the source is e-antigen positive and the worker is not immune, hepatitis C about 1 to 2, HIV 0.3. Wash, report, test the source. Start HIV prophylaxis with three drugs within hours, up to 72, for 28 days. If not immune to hepatitis B, give immune globulin and vaccine. Hepatitis C has no prophylaxis: test and treat early. In advanced HIV, CMV causes GI ulcers and perforation, and lymphoma and Kaposi sarcoma cause bleeding or obstruction. Neutropenic enterocolitis (typhlitis) is right lower quadrant pain with neutropenia: antibiotics and bowel rest, with surgery only for perforation, bleeding or decline.
+? M A surgeon is stuck by a needle from an HIV-positive patient. What is next after washing?
++ Start three-drug prophylaxis now
+- Wait for the surgeon's HIV test
+- Start within 7 days
+- Single-dose zidovudine
+= Best within 2 hours and not useful after 72. Continue for 28 days.
+? M A leukemia patient with 100 neutrophils has right lower quadrant pain and a thick cecum on CT without free air. What is best?
++ Broad antibiotics and bowel rest
+- Right hemicolectomy
+- Appendectomy
+- Colonoscopy
+= Typhlitis improves as counts recover. Operate only for perforation, uncontrolled bleeding or decline.
+## Tetanus, bites and global infections
+Tetanus: for a dirty wound give toxoid if the last dose was over 5 years ago (10 for a clean one), and add immune globulin if fewer than 3 lifetime doses. Established tetanus gets debridement, metronidazole, immune globulin and ICU care. Human and animal bites: amoxicillin-clavulanate; Eikenella from humans, Pasteurella from cats. A fight bite over the knuckle needs operative washout. Pit viper bites: antivenom for spreading swelling or abnormal clotting; do not cut, suck or use a tourniquet. Brown recluse causes necrosis: wait to debride. Typhoid perforation is in the terminal ileum: resect or close. Ileocecal tuberculosis mimics Crohn: biopsy before giving biologics.
+? M A dirty wound in a patient who has never been vaccinated. What is given for tetanus?
++ Toxoid and immune globulin
+- Toxoid only
+- Immune globulin only
+- Penicillin only
+= Give them at different sites. With 3 or more doses, immune globulin is not needed.
+? M A man has a cut over the knuckle after punching someone in the mouth. What is best?
++ Operative washout and ampicillin-sulbactam
+- Suture closure and cephalexin
+- Dressing only
+- Oral ciprofloxacin
+= The joint is often entered. Eikenella resists first-generation cephalosporins and clindamycin.

@@ -1,0 +1,115 @@
+# Small intestine
+## Small bowel obstruction
+Adhesions cause most cases, then hernias and tumors; no prior surgery means look hard for a hernia or cancer. Check every groin. CT with IV contrast finds the transition point and signs of strangulation: reduced enhancement, mesenteric edema, free fluid, closed loop. Operate at once for peritonitis, ischemia or a closed loop. Otherwise place a nasogastric tube, replace fluid and potassium, and give water-soluble contrast: reaching the colon within 24 hours predicts resolution without surgery. Operate if there is no progress by about 3 to 5 days. Fever, tachycardia, leukocytosis and constant pain suggest strangulation, but no lab rules it out. Early postoperative obstruction is usually treated without surgery unless caused by a port site hernia.
+? W Which nonoperative test predicts that an adhesive obstruction will resolve?
++ Water-soluble contrast reaching the colon by 24 hours
+- Lactate below 2
+- Nasogastric output under 1 liter
+- Flatus on admission
+= It predicts success with over 95 percent accuracy and shortens the hospital stay.
+? M CT shows a C-shaped dilated loop with two transition points and mesenteric haze. What is next?
++ Urgent operation
+- Nasogastric tube and contrast challenge
+- Repeat CT in 24 hours
+- Colonoscopic decompression
+= A closed loop cannot decompress and strangulates quickly, even with a normal lactate.
+? D A patient with no prior surgery and no hernia has a small bowel obstruction. What is the main concern?
++ Tumor
+- Adhesions
+- Paralytic ileus
+- Radiation enteritis
+= A virgin abdomen lowers the threshold to explore, although congenital adhesions are also found.
+## Acute mesenteric ischemia
+Severe pain with a benign exam in an older patient is mesenteric ischemia until CT angiography says otherwise; do not wait for creatinine or lactate. Embolism is the most common cause: atrial fibrillation, lodging beyond the middle colic so the proximal jejunum is spared. Thrombosis occurs at the SMA origin on top of chronic postprandial pain. Nonocclusive disease affects ICU patients on vasopressors and is treated by fixing the low flow and with intra-arterial papaverine. Mesenteric vein thrombosis is subacute, tied to a clotting disorder and treated with heparin. For arterial occlusion give heparin and antibiotics, revascularize first, resect dead bowel, and plan a second look at 24 to 48 hours.
+? D A man in atrial fibrillation has sudden severe pain and a soft abdomen. Which bowel is usually spared?
++ Proximal jejunum
+- Distal ileum
+- Cecum
+- Ascending colon
+= Emboli lodge just past the middle colic origin. Thrombosis at the origin takes everything.
+? M CT shows mesenteric vein thrombosis without peritonitis. What is the treatment?
++ Heparin anticoagulation
+- Immediate thrombectomy
+- Exploratory laparotomy
+- Papaverine infusion
+= Then test for a clotting disorder and JAK2. Operate only for infarction.
+? M At laparotomy for embolic ischemia the bowel is dusky. What is the correct order?
++ Revascularize, reassess, then resect
+- Resect, then revascularize
+- Resect all dusky bowel and close
+- Close and anticoagulate
+= Restoring flow rescues marginal bowel. Leave the abdomen open for a second look if unsure.
+? D A thin smoker has pain 30 minutes after meals, fear of food and weight loss. What is the diagnosis?
++ Chronic mesenteric ischemia
+- Peptic ulcer
+- Biliary colic
+- Irritable bowel syndrome
+= Usually two of three vessels are narrowed at their origins. Stent first; bypass for long lesions.
+## Crohn disease
+Crohn is transmural inflammation anywhere from mouth to anus, with skip lesions, noncaseating granulomas, creeping fat and fistulas. The terminal ileum is the most common site. Colonoscopy with ileal biopsies and CT or MR enterography make the diagnosis. Steroids induce remission; biologics maintain it and work best with early use. Surgery treats complications: obstruction, fistula, abscess, bleeding, cancer and failure of drugs. Preserve bowel: resect to grossly normal margins of about 2 cm, and use strictureplasty for multiple fibrotic strictures. Drain abscesses percutaneously first, then resect electively. Smoking is the strongest preventable risk for recurrence. Perianal disease gets drainage and setons, with infliximab.
+? M A patient with Crohn has several short jejunal strictures and prior resections. What is best?
++ Strictureplasty
+- Resect all involved bowel
+- Bypass
+- Endoscopic stents
+= Heineke-Mikulicz fits strictures under 10 cm, Finney 10 to 25 cm. Biopsy the stricture for cancer.
+? S What margin is needed when resecting Crohn disease?
++ Grossly normal bowel
+- Microscopically negative margins
+- 10 cm on each side
+- 5 cm on each side
+= Microscopic disease at the margin does not raise recurrence, so do not waste bowel.
+? D A patient with prior pelvic radiation has bowel obstruction years later from a fixed pelvic loop. What change in the vessels explains it?
++ Obliterative arteritis
+- Recurrent septic emboli
+- Vasospasm
+- Amyloid deposits
+= Radiation enteritis can mimic Crohn strictures. Resect with at least one end from nonradiated bowel, and avoid wide adhesiolysis.
+## Small bowel tumors
+Neuroendocrine tumors and adenocarcinoma are the most common cancers. Adenocarcinoma favors the duodenum; neuroendocrine tumors favor the ileum, are often multiple and pull in the mesentery with a desmoplastic reaction. Carcinoid syndrome (flushing, diarrhea, right heart valve disease) means liver metastases or drainage that bypasses the liver. Test 24-hour urine 5-HIAA and image with DOTATATE PET. Resect the bowel with its mesentery, palpate all of it, and consider removing liver disease; give octreotide for symptoms and before anesthesia. For appendiceal tumors under 1 cm, appendectomy is enough; over 2 cm needs right hemicolectomy. Melanoma is the most common metastasis to small bowel.
+? D A patient with an ileal neuroendocrine tumor has flushing and diarrhea. What does this imply?
++ Liver metastases
+- Appendiceal rupture
+- Tumor under 1 cm
+- Adrenal metastases
+= The liver normally clears serotonin from portal blood.
+? M A patient with carcinoid becomes hypotensive and flushed during surgery. What do you give?
++ IV octreotide
+- Epinephrine
+- Diphenhydramine
+- Hydrocortisone alone
+= Catecholamines can trigger more mediator release.
+? M Appendectomy pathology shows a 0.8 cm neuroendocrine tumor at the tip with clear margins. What is next?
++ No further surgery
+- Right hemicolectomy
+- Octreotide for 1 year
+- CT every 6 months
+= Over 2 cm, or 1 to 2 cm with bad features such as mesoappendix or base involvement, prompts hemicolectomy.
+? S What is the most common metastatic tumor to the small bowel?
++ Melanoma
+- Lung cancer
+- Breast cancer
+- Renal cell carcinoma
+= It can cause bleeding, intussusception or obstruction. Resection relieves symptoms.
+## Fistula and short bowel
+Enterocutaneous fistulas mostly follow surgery. Work in order: control sepsis and replace fluids, protect the skin, start nutrition, define anatomy, then wait. Sepsis is the leading cause of death. About a third close on their own, usually within 6 weeks. FRIEND features prevent closure: foreign body, radiation, inflammation, epithelialization, neoplasm and distal obstruction. High output is over 500 mL a day. Repair with resection after 3 to 6 months. Short bowel is under about 200 cm; needs drop with an ileocecal valve and colon. Losing the terminal ileum causes B12 deficiency, bile salt diarrhea, gallstones and oxalate kidney stones. Teduglutide can reduce parenteral nutrition.
+? M A patient has a new enterocutaneous fistula, fever and an undrained abscess. What comes first?
++ Drain the abscess and treat sepsis
+- Early operative repair
+- Start octreotide
+- Fistulogram
+= Sepsis kills these patients. Repair waits for months.
+? C Which stone risk follows ileal resection with an intact colon?
++ Calcium oxalate kidney stones
+- Struvite kidney stones
+- Uric acid kidney stones
+- Cystine kidney stones
+= Unabsorbed fat binds calcium, leaving oxalate free for the colon to absorb.
+## Meckel diverticulum
+This is a true diverticulum from a persistent vitelline (omphalomesenteric) duct, on the antimesenteric border of the ileum. The rule of 2s: 2 percent of people, within 2 feet of the ileocecal valve, 2 inches long, 2 tissue types (gastric and pancreatic) and symptoms often by age 2. Children have painless bleeding from ulcerated ileum next to gastric mucosa; adults more often have obstruction or diverticulitis that mimics appendicitis. A technetium scan finds gastric mucosa. Resect all symptomatic ones: diverticulectomy for a narrow base, and segmental resection for bleeding, a wide base or a tumor. Incidental ones may be removed in young patients or when palpably abnormal.
+? D A 2-year-old has painless, large-volume rectal bleeding. Which test finds the cause?
++ Technetium scan
+- Colonoscopy
+- Contrast enema
+- CT angiography
+= It labels ectopic gastric mucosa. The ulcer is in the ileum beside the diverticulum, so resect that segment.

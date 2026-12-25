@@ -1,0 +1,83 @@
+# Anorectal
+## Hemorrhoids and fissure
+Internal hemorrhoids lie above the dentate line and bleed without pain. Grade I bleeds, II reduces on its own, III needs a finger, IV stays out. Start with fiber, fluids and less straining; use rubber band ligation for grades I to III, and hemorrhoidectomy for grade IV, large mixed disease or failures. A thrombosed external hemorrhoid is painful and is excised within 72 hours. Anal fissure causes tearing pain with bowel movements, almost always in the posterior midline. Use fiber, sitz baths and topical nifedipine, diltiazem or nitroglycerin; then botulinum toxin or lateral internal sphincterotomy, which heals best but risks incontinence. A lateral fissure suggests Crohn, HIV, syphilis, tuberculosis or cancer.
+? M A thrombosed external hemorrhoid has been severely painful for 24 hours. What is best?
++ Excision under local anesthesia
+- Rubber band ligation
+- Incision and clot removal only
+- Stapled hemorrhoidopexy
+= After 72 hours the pain is fading, so treat without surgery. Never band below the dentate line.
+? C Three days after banding a patient has pelvic pain, fever and urinary retention. What is the concern?
++ Pelvic sepsis
+- Normal sloughing
+- Band slippage
+- Fissure
+= The triad is an emergency: admit, give broad antibiotics and examine under anesthesia.
+? D An anal fissure lies in the lateral position. What does this suggest?
++ Crohn disease or infection
+- High resting sphincter tone
+- Chronic constipation
+- Pregnancy
+= Typical fissures are posterior midline, where blood flow is poor. Biopsy odd ones.
+? M A chronic fissure fails topical therapy in a young man. What operation has the best healing?
++ Lateral internal sphincterotomy
+- Fissurectomy alone
+- Anal dilation
+- Posterior sphincterotomy
+= Healing is over 90 percent. Prefer botulinum toxin or a flap in patients at risk of incontinence.
+## Anorectal abscess and fistula
+Infected anal glands at the dentate line form an abscess; about a third to half become fistulas. Drain promptly; fluctuance is not required, and antibiotics alone are not treatment. Keep the incision close to the anal verge. Add antibiotics for cellulitis, diabetes, immunosuppression or valve disease. By the Goodsall rule, anterior openings run straight in and posterior ones curve to the posterior midline. Simple low fistulas are laid open. If more than about a third of the sphincter is involved, or the patient is a woman with an anterior fistula or has Crohn, spare the sphincter with a seton, LIFT or advancement flap. MRI maps complex tracts. A supralevator abscess from the pelvis is drained toward its source.
+? M A diabetic has severe anal pain and tenderness but no fluctuance. What is next?
++ Examination under anesthesia with drainage
+- Oral antibiotics and recheck in a week
+- Topical nifedipine
+- Colonoscopy
+= Deep abscesses are not visible. Delay in diabetics can lead to necrotizing infection.
+? M A transsphincteric fistula crosses half of the external sphincter. What is safest first?
++ Loose draining seton
+- Fistulotomy
+- Fibrin injection with fistulotomy
+- Diverting colostomy
+= Fistulotomy here causes incontinence. Follow with a LIFT or advancement flap.
+## Anal cancer
+Most is squamous cell carcinoma from HPV 16, with higher risk in HIV, transplant and receptive anal intercourse. Bleeding, pain or a mass is often mistaken for hemorrhoids, so biopsy. Stage with exam including the groins, CT, pelvic MRI and PET. The primary treatment is chemoradiation with fluorouracil and mitomycin (Nigro). Tumors keep shrinking for months: allow up to 26 weeks before calling it a failure. Persistent or recurrent disease gets abdominoperineal resection. Small, well-differentiated perianal skin tumors can be excised with 1 cm margins. Treat high-grade dysplasia, which lowers cancer risk in people with HIV. Anal melanoma has poor survival; wide excision is preferred if possible.
+? M Twelve weeks after chemoradiation, an anal cancer is smaller but still present. What is next?
++ Continue close observation
+- Abdominoperineal resection
+- Second course of radiation
+- Wide local excision
+= Complete response can take 6 months. Operate for progression or persistence after that.
+## Rectal cancer
+The tumor lies within 12 to 15 cm of the anal verge. Pelvic MRI is the key staging test: depth, nodes, sphincter and the circumferential margin. T1 without bad features can be excised transanally if under 3 cm and under 30 percent of the wall. T2N0 goes straight to surgery. T3 or node positive gets neoadjuvant therapy, increasingly total neoadjuvant therapy with all chemotherapy and radiation first. Total mesorectal excision is the operation. Low anterior resection needs a 1 cm distal margin for low tumors; abdominoperineal resection is for sphincter invasion or poor function. Complete clinical response may be watched. Mismatch repair deficient tumors can vanish with immunotherapy alone. Divert low anastomoses.
+? W Which test best shows the circumferential margin in rectal cancer?
++ Pelvic MRI
+- CT of the pelvis
+- PET-CT
+- Rigid proctoscopy
+= A threatened margin (within 1 mm) calls for neoadjuvant therapy. Endorectal ultrasound is best for T1 against T2.
+? M A mid-rectal cancer is T3N1 on MRI with proficient mismatch repair. What is the best plan?
++ Neoadjuvant therapy, then total mesorectal excision
+- Surgery first, then chemotherapy
+- Transanal excision
+- Radiation only
+= Preoperative treatment halves local recurrence with less toxicity than postoperative.
+? M A locally advanced rectal cancer is mismatch repair deficient. What is preferred first?
++ PD-1 immunotherapy
+- FOLFOX
+- Short-course radiation
+- Abdominoperineal resection
+= Dostarlimab produced complete clinical responses in nearly all patients in trials, avoiding radiation and surgery.
+? M A 6 mm rectal neuroendocrine tumor was removed by polypectomy with a clear margin. What is next?
++ No further surgery
+- Low anterior resection
+- Transanal excision of the scar
+- Octreotide
+= Under 1 cm is cured by local removal. Over 2 cm needs a radical resection.
+## Rectal prolapse and incontinence
+Full-thickness prolapse shows concentric rings; mucosal prolapse shows radial folds. It affects older women and is linked to straining, incontinence and a deep pouch. Do a colonoscopy first. Fit patients get an abdominal repair: rectopexy, by ventral mesh or suture, adding sigmoid resection for constipation; recurrence is low. Frail patients get a perineal repair: Altemeier (perineal rectosigmoidectomy), or Delorme for short prolapse. Reduce an incarcerated prolapse with sugar and pressure; resect if dead. For fecal incontinence, start with fiber, loperamide and biofeedback. Endoanal ultrasound finds sphincter defects. Sacral nerve stimulation is the most useful operation; overlapping sphincteroplasty suits recent obstetric injury.
+? M A frail 88-year-old has a 7 cm full-thickness rectal prolapse. Which repair fits best?
++ Perineal rectosigmoidectomy (Altemeier)
+- Ventral mesh rectopexy
+- Low anterior resection
+- Hemorrhoidectomy
+= Lower operative risk, but higher recurrence than abdominal repair.

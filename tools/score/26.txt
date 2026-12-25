@@ -1,0 +1,87 @@
+# Blood and coagulation
+## Clotting tests and drugs
+PT and INR test the extrinsic pathway (factor VII, the shortest half-life) and warfarin; PTT tests the intrinsic pathway and unfractionated heparin. Heparin boosts antithrombin; reverse with protamine, 1 mg per 100 units. Enoxaparin blocks Xa and is only partly reversed. Warfarin blocks factors II, VII, IX, X, C and S; reverse with four-factor prothrombin complex plus vitamin K for major bleeding. Dabigatran is reversed by idarucizumab; apixaban and rivaroxaban by andexanet where available, or prothrombin complex. Starting warfarin alone can cause skin necrosis from protein C loss. On thromboelastography: long R gives plasma, low alpha angle gives cryoprecipitate, low MA gives platelets, high LY30 gives tranexamic acid.
+? M A patient on warfarin has an INR of 4 and a perforated ulcer. What is the fastest reversal?
++ Four-factor prothrombin complex and vitamin K
+- Fresh frozen plasma alone
+- Oral vitamin K
+- Protamine
+= It works in minutes with little volume. Vitamin K keeps the effect going.
+? M A thromboelastogram shows a low maximum amplitude. What do you transfuse?
++ Platelets
+- Plasma
+- Cryoprecipitate
+- Tranexamic acid
+= Maximum amplitude is clot strength, mostly platelets. R is factors, alpha is fibrinogen, LY30 is lysis.
+? M A patient on dabigatran has a brain hemorrhage. What reverses it?
++ Idarucizumab
+- Andexanet
+- Protamine
+- Vitamin K
+= It is an antibody fragment. Dialysis also removes dabigatran.
+## Bleeding disorders
+Von Willebrand disease is the most common inherited bleeding disorder: mucosal bleeding with a long bleeding time and normal or slightly long PTT. Type I (low amount) responds to desmopressin; type III and most type II need von Willebrand and factor VIII concentrate. Hemophilia A (VIII) and B (IX) are X-linked, with joint bleeding, long PTT and normal PT; bring levels to 80 to 100 percent for major surgery. Uremic platelets: desmopressin, dialysis. DIC: low platelets, low fibrinogen, long PT and PTT, and high D-dimer; treat the cause. In liver disease, factor VIII is normal, which separates it from DIC. A bleeding history is the best screening test before surgery.
+? M A patient with type I von Willebrand disease needs a hernia repair. What is given?
++ Desmopressin
+- Fresh frozen plasma
+- Platelets
+- Factor IX
+= It releases stored von Willebrand factor and factor VIII. Test the response beforehand.
+? M Uremic bleeding before an emergency operation. What works fastest?
++ Desmopressin
+- Platelet transfusion
+- Estrogen
+- Vitamin K
+= It acts within an hour. Transfused platelets become uremic too.
+? W What is the best screening test for a bleeding disorder before surgery?
++ Bleeding history
+- PT and PTT
+- Platelet function assay
+- Bleeding time
+= Ask about dental work, surgery, childbirth and family. Test only if positive.
+## Heparin-induced thrombocytopenia and clotting disorders
+HIT is IgG against heparin-platelet factor 4 complexes, causing a platelet drop over 50 percent on days 5 to 10 with clots rather than bleeding. Use the 4T score, send the PF4 test, stop all heparin including flushes, and start argatroban (liver-cleared) or bivalirudin; confirm by serotonin release. Do not give platelets or start warfarin until platelets are over 150. Factor V Leiden is the most common inherited clotting disorder; prothrombin mutation is next. Antithrombin deficiency shows as heparin resistance: give antithrombin concentrate or plasma. Antiphospholipid syndrome has a long PTT but clots; use warfarin.
+? M On day 7 of heparin, platelets fall from 240 to 80 and the leg clots. What is next?
++ Stop heparin and start argatroban
+- Switch to enoxaparin
+- Start warfarin alone
+- Transfuse platelets
+= Enoxaparin cross-reacts. Warfarin early can cause venous gangrene.
+? D Large heparin doses fail to raise the PTT. What deficiency is likely?
++ Antithrombin
+- Protein C
+- Factor VII
+- Vitamin K
+= Give antithrombin concentrate or plasma. It can also follow long heparin use.
+## Transfusion and its reactions
+Transfuse at a hemoglobin of 7 in stable patients and 8 with heart disease; one unit raises it by 1. Platelets: under 10 always, under 50 for surgery, under 100 for brain. Cryoprecipitate holds fibrinogen, VIII and von Willebrand factor. Reactions: febrile (cytokines, most common), allergic, acute hemolytic (ABO clerical error: fever, flank pain, dark urine; stop, saline), TRALI (hypoxia within 6 hours, normal pressure in the left heart, donor antibodies; leading cause of death along with overload), TACO (overload: high pressure, responds to diuretics), delayed hemolytic at 5 to 10 days. Platelets carry the highest bacterial risk because they are stored at room temperature.
+? D Two hours after plasma, a patient has hypoxia, bilateral infiltrates, fever and low blood pressure. What is it?
++ Transfusion-related acute lung injury
+- Transfusion-associated circulatory overload
+- Acute hemolysis
+- Anaphylaxis
+= Support the lungs and avoid diuretics. Overload has hypertension, raised JVP and high BNP.
+? M A patient under anesthesia has diffuse oozing, hypotension and red urine after starting blood. What is first?
++ Stop the transfusion
+- Give platelets
+- Give diphenhydramine
+- Slow the transfusion
+= ABO-incompatible hemolysis. Then saline, send a Coombs test and recheck labels.
+? M A stable ICU patient has a hemoglobin of 7.4 and no heart disease. What is best?
++ No transfusion
+- One unit
+- Two units
+- Erythropoietin
+= The TRICC trial supports a threshold of 7.
+? S Which product carries the highest risk of bacterial contamination?
++ Platelets
+- Red cells
+- Fresh frozen plasma
+- Cryoprecipitate
+= They are stored at room temperature. Red cells more often grow Yersinia.
+? S What does cryoprecipitate mainly provide?
++ Fibrinogen
+- Factor VII
+- Antithrombin
+- Protein C
+= Also factor VIII, XIII and von Willebrand factor. Give it when fibrinogen is under 150 in bleeding.

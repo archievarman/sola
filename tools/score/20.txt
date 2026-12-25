@@ -1,0 +1,95 @@
+# Transplant and immunology
+## Rejection
+Hyperacute: minutes to hours, from preformed antibodies to ABO or HLA; the graft turns blue and thromboses, and must come out. A crossmatch prevents it. Acute cellular: days to months, from T cells, with tubulitis or portal inflammation; treat with pulse steroids, then antithymocyte globulin. Antibody-mediated: C4d staining and donor-specific antibody; plasma exchange, IVIG and rituximab. Chronic: months to years, with fibrosis and vessel narrowing, and no good treatment: vanishing ducts in liver, bronchiolitis obliterans in lung, coronary disease in heart. HLA-DR matching matters most for kidneys, then B, then A. Liver tolerates HLA mismatch and mainly needs ABO match.
+? D A kidney turns blue and mottled minutes after clamp release. What caused it?
++ Preformed antibodies
+- T cell infiltration
+- Calcineurin toxicity
+- Cold ischemia
+= Hyperacute rejection: remove the graft. A crossmatch mixes recipient serum with donor lymphocytes.
+? M Biopsy 3 weeks after kidney transplant shows lymphocytes in the tubules. What is first-line treatment?
++ Pulse methylprednisolone
+- Plasma exchange
+- Graft removal
+- Higher dose of azathioprine
+= Acute cellular rejection. Steroid-resistant cases get antithymocyte globulin.
+## Immunosuppression and its complications
+Tacrolimus and cyclosporine block calcineurin and IL-2 transcription; both injure kidneys and raise potassium, and tacrolimus causes diabetes and tremor. Mycophenolate blocks purine synthesis: diarrhea and low white cells. Sirolimus blocks mTOR: poor wound healing, mouth ulcers and hepatic artery thrombosis, so avoid it early. Basiliximab blocks the IL-2 receptor. CMV is the most common viral infection, at 1 to 6 months: ganciclovir. BK virus injures the kidney: reduce immunosuppression. EBV causes posttransplant lymphoproliferative disorder: reduce immunosuppression, then rituximab. Skin cancer, mainly squamous, is the most common malignancy. Azole antifungals raise tacrolimus levels; rifampin lowers them.
+? M A kidney recipient has an EBV-positive bowel lymphoma. What is the first step?
++ Reduce immunosuppression
+- CHOP chemotherapy
+- Bowel resection
+- Radiation
+= Add rituximab if it is CD20 positive. It can present as obstruction, perforation or bleeding.
+? C Which immunosuppressant is stopped before elective hernia repair because of wound healing?
++ Sirolimus
+- Tacrolimus
+- Prednisone 5 mg
+- Mycophenolate
+= mTOR inhibitors block fibroblast and vessel growth. Switch to tacrolimus around surgery.
+? S What is the mechanism of tacrolimus?
++ Calcineurin inhibition that lowers IL-2
+- mTOR inhibition
+- Purine synthesis inhibition
+- IL-2 receptor blockade
+= It binds FK-binding protein; cyclosporine binds cyclophilin. The kidney is the main site of toxicity.
+? D Four months after transplant a patient has fever, low white cells and colitis with owl-eye inclusions. What is the treatment?
++ Ganciclovir
+- Acyclovir
+- Metronidazole
+- Fluconazole
+= CMV. Highest risk is a positive donor with a negative recipient.
+## Organ transplantation
+Kidney: placed in the iliac fossa; survival beats dialysis, and a living donor is best. Early low urine output is most often acute tubular injury; use duplex to exclude thrombosis. Lymphocele weeks later compresses the ureter: drain into the peritoneum. Renal artery stenosis shows hypertension and a bruit. Liver: listed by MELD; alcohol and fatty liver disease lead. Hepatic artery thrombosis is the most feared early vascular complication, causing bile duct necrosis, abscess and graft failure; retransplant if early. Pancreas: most often with a kidney for type 1 diabetes; graft thrombosis is the main early loss. Cold time limits: kidney 24 to 36 hours, liver 12, pancreas 12 to 18, heart and lung 4 to 6.
+? D Five days after liver transplant, enzymes soar and bile turns poor. What is the first test?
++ Hepatic artery duplex
+- Percutaneous liver biopsy
+- ERCP
+- HIDA scan
+= Look for hepatic artery thrombosis: the bile ducts depend on that flow alone. Early thrombosis needs thrombectomy or retransplant.
+? D Six weeks after kidney transplant there is a clear fluid collection, hydronephrosis and a rising creatinine. Fluid creatinine equals serum. What is it?
++ Lymphocele
+- Urine leak
+- Hematoma
+- Abscess
+= A urine leak has much higher fluid creatinine. Make a peritoneal window if it recurs.
+? S Which organ tolerates the shortest cold ischemia?
++ Heart
+- Kidney
+- Liver
+- Pancreas
+= About 4 hours. Kidneys tolerate the most.
+? C What is the most common cause of poor urine output in the first days after deceased donor kidney transplant?
++ Acute tubular necrosis
+- Acute rejection
+- Ureteral stricture
+- Recurrent disease
+= Delayed graft function tracks with cold time. Do a duplex first to exclude vessel thrombosis.
+## Donation and brain death
+Brain death is irreversible loss of all brain function, including the brainstem. First exclude hypothermia, drugs, paralysis and severe metabolic or blood pressure problems. Show coma, absent pupillary, corneal, gag, cough and vestibular reflexes, and a positive apnea test: PaCO2 of 60 or more, and 20 above baseline, without breathing. Spinal reflexes may remain. If apnea testing cannot be done, use a flow study. Refer every likely death to the organ procurement organization early; the treating team does not ask for donation. Support the donor with volume, vasopressin, thyroid hormone and steroids. Donation after circulatory death needs a separate team and a 2 to 5 minute wait after the heart stops.
+? D Which finding is still compatible with brain death?
++ Triple flexion of the leg to pain
+- Cough with suction
+- Extensor posturing
+- One breath with PaCO2 of 65
+= Spinal reflexes survive. Posturing requires a working brainstem.
+? S What makes an apnea test positive for brain death?
++ No breathing with PaCO2 at 60 or more
+- No breathing with PaO2 under 60
+- No breathing for 2 minutes off the ventilator
+- pH under 7.2
+= The rise must also be 20 or more above baseline. Stop if the patient desaturates or becomes hypotensive.
+## Immune system basics
+Innate immunity acts at once without memory: neutrophils, macrophages, NK cells and complement. Adaptive immunity uses T and B cells. CD8 cells see MHC class I (all nucleated cells); CD4 cells see class II (antigen-presenting cells). Th1 (IL-2, interferon gamma) drives cell-mediated responses, Th2 (IL-4, IL-5) antibodies. IgM is first, IgG is the most abundant and crosses the placenta, IgA guards mucosa. TNF alpha and IL-1 start the inflammatory response and fever; IL-6 drives acute phase proteins; IL-8 pulls in neutrophils; IL-10 calms it. Hypersensitivity: I IgE (anaphylaxis), II antibody (transfusion reaction), III immune complex (serum sickness), IV T cell (tuberculin test).
+? S Which cytokine drives the liver to make C-reactive protein?
++ IL-6
+- IL-10
+- IL-2
+- Interferon gamma
+= TNF and IL-1 start the cascade. IL-10 is anti-inflammatory.
+? M A patient becomes hypotensive and wheezy minutes after cefazolin. What is first?
++ Intramuscular epinephrine
+- IV diphenhydramine
+- IV hydrocortisone
+- Inhaled albuterol
+= 0.3 to 0.5 mg in the thigh. Send a tryptase and watch for a second phase.

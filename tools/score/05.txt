@@ -1,0 +1,121 @@
+# Pancreas
+## Acute pancreatitis
+Gallstones and alcohol cause most cases; then think of triglycerides over 1,000, ERCP, drugs and hypercalcemia. Diagnosis needs two of three: typical pain, lipase over three times normal, or imaging. Get a right upper quadrant ultrasound in everyone. Severity depends on organ failure lasting over 48 hours, not on lipase. Treat with moderate goal-directed lactated Ringer, pain control and early oral or enteral feeding. Do not give prophylactic antibiotics. ERCP is urgent only with cholangitis or a persistent duct stone. Mild gallstone pancreatitis gets cholecystectomy during the same admission; after severe disease, wait until collections settle. CT is most useful after 72 hours or if the patient worsens.
+? M A patient recovers from mild gallstone pancreatitis. When should cholecystectomy be done?
++ During the same admission
+- 6 weeks after discharge
+- Only if pancreatitis recurs
+- After elective ERCP
+= Waiting leads to recurrence in about 1 in 5 patients within weeks.
+? M A patient has severe acute pancreatitis on day 3 and cannot eat. What is the best nutrition?
++ Enteral tube feeding
+- Total parenteral nutrition
+- Nothing by mouth until lipase normalizes
+- Dextrose infusion for 7 days
+= Gut feeding lowers infection, organ failure and death compared with parenteral. Gastric feeding is acceptable.
+? M Gallstone pancreatitis without cholangitis and with falling bilirubin. What is the role of urgent ERCP?
++ None
+- ERCP within 24 hours
+- ERCP before any imaging
+- ERCP with pancreatic stent
+= Urgent ERCP helps only with cholangitis or ongoing duct obstruction.
+? D Which finding defines severe acute pancreatitis?
++ Organ failure lasting more than 48 hours
+- Lipase over ten times normal
+- Peripancreatic fluid on CT
+- White count over 16,000
+= The revised Atlanta classification uses persistent organ failure. Lipase does not track severity.
+## Pancreatic necrosis and pseudocyst
+Name the collection by content and age. Without necrosis: acute fluid collection before 4 weeks, pseudocyst after. With necrosis: acute necrotic collection before 4 weeks, walled-off necrosis after. Most sterile collections are watched. Suspect infected necrosis with new fever, sepsis or gas on CT, usually after the second week. Start a carbapenem, then use the step-up approach: percutaneous or endoscopic drainage first, and minimally invasive necrosectomy only if that fails, delayed to about 4 weeks when possible. Pseudocysts that cause pain, obstruction or infection are drained internally once the wall matures, most often by endoscopic cystgastrostomy. Sudden bleeding suggests a pseudoaneurysm: get CT angiography and embolize.
+? M A patient has gas in pancreatic necrosis and sepsis at week 3. After antibiotics, what is the first intervention?
++ Percutaneous or endoscopic drainage
+- Open necrosectomy
+- Distal pancreatectomy
+- Observation until week 8
+= The step-up approach lowers organ failure and hernias. About a third never need necrosectomy.
+? M A patient with a known pseudocyst has a sudden drop in hemoglobin and upper GI bleeding. What is next?
++ CT angiography, then embolization
+- Endoscopic cystgastrostomy
+- Percutaneous drainage of the cyst
+- Observation with transfusion
+= Think splenic or gastroduodenal pseudoaneurysm. Never drain a collection before excluding one.
+? M An asymptomatic 7 cm pseudocyst is seen 8 weeks after pancreatitis. What is best?
++ Observation
+- Endoscopic drainage
+- Surgical cystgastrostomy
+- Percutaneous drainage
+= Symptoms, not size, are the reason to drain. External drainage risks a pancreatic fistula.
+## Chronic pancreatitis
+Alcohol and smoking cause most cases; consider autoimmune (IgG4, responds to steroids) and genetic causes such as PRSS1 and CFTR. Patients have chronic epigastric pain, then steatorrhea and diabetes. CT shows calcifications and a beaded, dilated duct; MRCP and EUS define it. Start with stopping alcohol and tobacco, analgesia and enzyme replacement. When pain is refractory, surgery gives better lasting relief than repeated endoscopy. A main duct over 6 to 7 mm gets a lateral pancreaticojejunostomy (Puestow). An enlarged head gets a duodenum-preserving head resection (Frey or Beger) or a Whipple. Small-duct diffuse disease in selected patients may need total pancreatectomy with islet autotransplant. Always consider cancer in a new head mass.
+? M Refractory pain in chronic pancreatitis, a 9 mm main duct and a normal-size head. What operation fits?
++ Lateral pancreaticojejunostomy
+- Pancreaticoduodenectomy
+- Distal pancreatectomy
+- Celiac ganglionectomy
+= The Puestow drains a large duct. Add coring of the head (Frey) when the head is enlarged.
+? D A man has painless jaundice, a sausage-shaped pancreas and raised IgG4. What is the treatment?
++ Prednisone
+- Pancreaticoduodenectomy
+- Gemcitabine
+- Pancreatic enzymes
+= Autoimmune pancreatitis mimics cancer. Exclude cancer by EUS biopsy, then expect a rapid steroid response.
+## Pancreatic adenocarcinoma
+Risks are smoking, chronic pancreatitis, obesity, new diabetes and mutations including BRCA2. Head tumors cause painless jaundice and weight loss. Order a pancreas-protocol CT first; EUS biopsy is needed before chemotherapy but not before resection. CA 19-9 follows treatment and is unreliable in jaundice or Lewis-negative patients. Resectable means no arterial contact and up to 180 degrees of vein contact. Borderline tumors touch the SMA by up to 180 degrees or distort the vein, and get neoadjuvant FOLFIRINOX. Contact of more than 180 degrees with the SMA or celiac is locally advanced. After resection, give modified FOLFIRINOX when fit. Do not stent routinely before surgery unless there is cholangitis, severe itching or a delay.
+? W A 65-year-old has painless jaundice and dilated ducts on ultrasound. What is the best next test?
++ Pancreas-protocol CT
+- ERCP with stent
+- CA 19-9
+- PET scan
+= Stage before you stent, because post-ERCP inflammation hides vessel involvement.
+? M CT shows a classic resectable pancreatic head mass in a fit patient going straight to surgery. Is a biopsy needed?
++ No
+- Yes, by percutaneous route
+- Yes, by endoscopic ultrasound
+- Yes, by laparoscopy
+= A negative biopsy would not change the plan. Tissue is required before neoadjuvant therapy.
+? D Which finding makes a pancreatic head cancer locally advanced?
++ Superior mesenteric artery encased by 270 degrees
+- Superior mesenteric vein contact of 90 degrees
+- Common bile duct obstruction
+- Duodenal invasion
+= Over 180 degrees of SMA or celiac contact is locally advanced. The duodenum and bile duct come out with the specimen.
+? C A patient has high drain amylase after a Whipple but is well and eating. What is this?
++ Biochemical leak, managed expectantly
+- Grade C fistula needing reoperation
+- Chyle leak needing parenteral nutrition
+- Bile leak needing a stent
+= Soft gland and small duct are the main risks for fistula. Delayed gastric emptying is the most common complication overall.
+## Pancreatic cysts
+Sort cysts by who, where and what is in the fluid. Serous cystadenoma: older woman, microcystic with a central scar, low CEA, benign, so observe. Mucinous cystic neoplasm: middle-aged woman, body or tail, ovarian stroma, no duct connection, high CEA; resect it. IPMN connects to the duct, with mucin from a fish-mouth papilla. Main-duct IPMN carries the highest cancer risk. High-risk stigmata mean resection: obstructive jaundice, an enhancing nodule of 5 mm or more, or a main duct of 10 mm or more. Worrisome features, such as a cyst of 3 cm or a duct of 5 to 9 mm, need EUS. Solid pseudopapillary tumors occur in young women and are resected with excellent survival.
+? M A patient has an IPMN with a 12 mm main pancreatic duct. What is the recommendation?
++ Resection
+- MRI in 6 months
+- Endoscopic pancreatic stent
+- Fluid CEA every year
+= A main duct of 10 mm or more is a high-risk stigma. Main-duct disease carries cancer in well over a third.
+? D Cyst fluid shows CEA 800 ng/mL and low amylase in a 48-year-old woman with a tail cyst. What is it?
++ Mucinous cystic neoplasm
+- Serous cystadenoma
+- Pseudocyst
+- Branch-duct IPMN
+= CEA over 192 means mucinous. Low amylase means no duct connection, which separates it from IPMN.
+## Pancreatic neuroendocrine tumors
+Insulinoma is the most common functional type: usually single, benign and spread evenly through the gland. Whipple triad is symptoms, low glucose and relief with glucose; a 72-hour fast shows high insulin and C-peptide. Enucleate it if small and away from the duct. Gastrinoma causes refractory ulcers and diarrhea; it sits in the gastrinoma triangle, often the duodenal wall, and is commonly malignant. Fasting gastrin over 1,000 with acid gastric pH confirms it, and secretin stimulation helps in between. Glucagonoma: diabetes, necrolytic migratory erythema and clots. VIPoma: watery diarrhea, low potassium and no acid. Somatostatinoma: diabetes, gallstones and steatorrhea. Nonfunctioning tumors over 2 cm are resected with nodes; screen for MEN 1.
+? D A patient has low glucose, high insulin and low C-peptide. What is the cause?
++ Injected insulin
+- Insulinoma
+- Sulfonylurea use
+- Nesidioblastosis
+= Endogenous insulin comes with C-peptide. Sulfonylureas raise both, so also order a drug screen.
+? S What are the borders of the gastrinoma triangle?
++ Cystic-common duct junction, second-third duodenum, neck-body of pancreas
+- Portal vein, splenic vein, inferior mesenteric vein
+- Pylorus, ampulla, ligament of Treitz
+- Celiac axis, splenic hilum, pancreatic tail
+= Most gastrinomas lie here. Open the duodenum at surgery, because small wall tumors are easy to miss.
+? D New diabetes, a deep vein clot and a migrating blistering rash on the groin. Which tumor is this?
++ Glucagonoma
+- Somatostatinoma
+- VIPoma
+- Gastrinoma
+= Necrolytic migratory erythema is the giveaway. Most are in the tail and malignant at diagnosis.

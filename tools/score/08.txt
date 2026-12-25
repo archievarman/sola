@@ -1,0 +1,139 @@
+# Stomach
+## Peptic ulcer disease
+Helicobacter pylori and NSAIDs cause nearly all ulcers. Duodenal ulcers improve with food and carry high acid; gastric ulcers worsen with food and must be biopsied for cancer. Test and treat H. pylori with bismuth quadruple therapy for 14 days and confirm eradication by breath or stool test. Surgery is now for complications: bleeding, perforation, obstruction and a nonhealing ulcer. Most perforations are repaired with an omental (Graham) patch and washout, then H. pylori treatment. Perforated gastric ulcers are excised or biopsied. Acid-reducing operations are kept for patients who fail medical therapy. Highly selective vagotomy has the fewest side effects and highest recurrence; vagotomy with antrectomy has the lowest recurrence and more morbidity.
+? M A perforated duodenal ulcer is found 6 hours after onset in a stable man with no prior treatment. What operation?
++ Omental patch and washout
+- Vagotomy and antrectomy
+- Highly selective vagotomy with patch
+- Total gastrectomy
+= Then treat H. pylori. Modern drug therapy has replaced routine acid surgery.
+? S Which acid operation has the lowest ulcer recurrence?
++ Truncal vagotomy with antrectomy
+- Truncal vagotomy with pyloroplasty
+- Highly selective vagotomy
+- Gastrojejunostomy alone
+= Recurrence is about 1 to 2 percent. It pays with more dumping and diarrhea.
+? D A gastric outlet obstruction causes days of vomiting. Which acid-base pattern results?
++ Hypochloremic, hypokalemic metabolic alkalosis
+- Hyperchloremic metabolic acidosis
+- Anion gap metabolic acidosis
+- Respiratory alkalosis
+= The urine turns acidic late as the kidney trades H+ for sodium. Start with normal saline, then potassium.
+? W A type III gastric ulcer lies in which place, and what drives it?
++ Prepyloric, high acid
+- Lesser curve body, high acid
+- Near the junction, high acid
+- Anywhere, high acid
+= Types II and III are high-acid. Types I and IV are not, and type V comes from NSAIDs.
+## Upper GI bleeding
+Start with two large IVs, blood to keep hemoglobin at 7 (8 with cardiac disease), a high-dose PPI and airway protection if vomiting blood. Endoscopy within 24 hours finds and treats most lesions. High-risk ulcers (active bleeding or a visible vessel) need two methods of endoscopic control. If bleeding recurs, repeat endoscopy; if that fails, go to embolization or surgery. A posterior duodenal ulcer erodes the gastroduodenal artery: open the duodenum and place three sutures. Mallory-Weiss tears usually stop on their own. A Dieulafoy lesion is a large submucosal artery on the lesser curve. Blood from the ampulla is hemobilia, and any bleed after an aortic graft is an aortoenteric fistula until excluded.
+? M A duodenal ulcer rebleeds after successful endoscopic treatment. The patient is stable. What is next?
++ Repeat endoscopy
+- Immediate surgery
+- Embolization first
+- Observation with PPI
+= A second attempt works in about three quarters. Go to embolization or surgery after two failures or if unstable.
+? S A posterior duodenal ulcer bleeds from which artery?
++ Gastroduodenal
+- Right gastric
+- Left gastric
+- Superior mesenteric
+= Three-point ligation controls the artery above and below plus the transverse pancreatic branch. Anterior ulcers perforate instead.
+? D Upper GI bleeding, jaundice and right upper quadrant pain 2 weeks after liver trauma. What is the treatment?
++ Angiographic embolization
+- ERCP with stent
+- Hepatic resection
+- Octreotide
+= This is Quincke triad for hemobilia, from an arterial-biliary fistula.
+? M Which ICU patient most needs stress ulcer prophylaxis?
++ Ventilated over 48 hours or with a coagulopathy
+- Any patient with a feeding tube
+- Any patient after elective surgery
+- Any patient with a fever
+= Also burns (Curling) and brain injury (Cushing). Enteral feeding helps protect the mucosa.
+## Gastric adenocarcinoma
+Intestinal type follows H. pylori, atrophic gastritis and smoked food; diffuse type has signet ring cells, spreads as linitis plastica and is tied to CDH1. Endoscopy with multiple biopsies is the diagnosis. Stage with CT, EUS and PET, and do laparoscopy with washings for T1b and above, because CT misses peritoneal disease. Small, well-differentiated T1a cancers are removed endoscopically. T2 or node-positive cancers get perioperative chemotherapy (FLOT). Aim for 5 cm margins and a D2 lymphadenectomy with at least 16 nodes. Distal tumors get subtotal gastrectomy, proximal or diffuse get total. Test metastatic disease for HER2, PD-L1 and mismatch repair. CDH1 carriers are offered prophylactic total gastrectomy.
+? W CT and EUS show a T3N1 gastric cancer. What is still needed before chemotherapy?
++ Staging laparoscopy with peritoneal washings
+- Bone scan and serum alkaline phosphatase
+- Brain MRI with and without contrast
+- Colonoscopy
+= It finds unseen peritoneal disease in about a quarter. Positive cytology is stage IV.
+? M A 28-year-old has a CDH1 mutation and a family history of diffuse gastric cancer. What do you discuss?
++ Prophylactic total gastrectomy
+- Subtotal gastrectomy
+- H. pylori treatment only
+- CT every 6 months
+= Include all gastric mucosa. Women also have a high risk of lobular breast cancer.
+? S What is the minimum number of nodes for adequate gastric cancer staging?
++ 16
+- 12
+- 8
+- 25
+= Remember 12 for colon and 16 for stomach.
+## GIST, lymphoma and gastric neuroendocrine tumors
+GISTs come from the interstitial cells of Cajal, carry KIT (CD117) or PDGFRA mutations, and are most common in the stomach. They look like smooth submucosal masses that bleed. Resect with a negative margin and an intact capsule; no node dissection is needed. Risk depends on size, mitotic rate and site, with small bowel worse than stomach. Give imatinib for 3 years in high-risk disease, or first to shrink a large tumor; PDGFRA D842V resists it. Low-grade MALT lymphoma is treated by eradicating H. pylori, unless it has t(11;18). Diffuse large B-cell lymphoma gets chemotherapy. Gastric neuroendocrine tumors type 1 (atrophic gastritis, high gastrin) are small and benign; type 3 is sporadic and aggressive.
+? M A 6 cm gastric GIST is resectable by wedge. What about lymph nodes?
++ No lymphadenectomy
+- D1 lymphadenectomy
+- D2 lymphadenectomy
+- Sentinel node biopsy
+= GISTs spread to the liver and peritoneum, rarely to nodes. Rupture is what ruins the prognosis.
+? M Biopsy shows low-grade gastric MALT lymphoma with H. pylori. What is first?
++ Antibiotics and a PPI
+- R-CHOP chemotherapy
+- Subtotal gastrectomy
+- Radiation
+= About three quarters regress once H. pylori is gone. Radiate if it persists.
+## Bariatric surgery
+Surgery is now advised for a BMI of 35 or more regardless of disease and considered at 30 to 34.9 with metabolic disease. Sleeve gastrectomy is the most common operation; it is simpler but worsens reflux and leaks near the angle of His. Roux-en-Y gastric bypass suits reflux and diabetes. After any operation, tachycardia over 120 is a leak until proven otherwise, and an unstable patient goes back to surgery even with normal imaging. Months later, colicky pain after bypass is an internal hernia; look for a mesenteric swirl. Marginal ulcers come from smoking and NSAIDs. Rapid weight loss causes gallstones, reduced by ursodiol. Vomiting plus confusion is thiamine deficiency: give thiamine before glucose.
+? C On day 2 after gastric bypass a patient has a heart rate of 130 and feels anxious. What must you exclude?
++ Anastomotic leak
+- Dumping syndrome
+- Alcohol withdrawal
+- Marginal ulcer
+= Sustained tachycardia is the earliest and most reliable sign. Pulmonary embolism is the other killer.
+? D Two years after gastric bypass a patient has severe intermittent pain and a mesenteric swirl on CT. What is next?
++ Urgent diagnostic laparoscopy
+- Upper endoscopy
+- Nasogastric tube and observation
+- Small bowel follow-through
+= Internal hernia, often through the Petersen or jejunojejunal defect, can kill the whole midgut. A normal CT does not exclude it.
+? C A patient vomits for weeks after sleeve gastrectomy, then has ataxia, confusion and nystagmus. What do you give?
++ IV thiamine
+- IV dextrose
+- Vitamin B12
+- Folate
+= Wernicke encephalopathy. Glucose first uses up the remaining thiamine.
+? M A patient with BMI 44, type 2 diabetes and severe reflux wants surgery. Which operation is best?
++ Roux-en-Y gastric bypass
+- Sleeve gastrectomy
+- Adjustable gastric band
+- Nissen fundoplication
+= Bypass treats all three. A sleeve can make reflux worse or cause it.
+? C A smoker has epigastric pain and melena 1 year after gastric bypass. What is likely?
++ Marginal ulcer
+- Internal hernia
+- Dumping syndrome
+- Gallstones
+= It sits on the jejunal side. Stop smoking and NSAIDs, give a PPI, and look for a gastrogastric fistula.
+? S Which class of obesity drug gives the greatest average weight loss?
++ Dual GIP and GLP-1 agonist (tirzepatide)
+- Orlistat
+- Phentermine
+- Bupropion with naltrexone
+= About 20 percent, against about 15 with semaglutide. Surgery still gives more durable loss.
+## Postgastrectomy syndromes
+Early dumping starts 15 to 30 minutes after eating, from a rapid osmotic load: cramps, flushing and tachycardia. Late dumping is reactive hypoglycemia at 1 to 3 hours. Treat with small, dry, low-sugar meals and octreotide if severe. Afferent limb obstruction after Billroth II causes pain relieved by sudden bilious, food-free vomiting; early after surgery it can blow the duodenal stump. Bile reflux gastritis gives constant burning pain with bilious vomiting not relieved by vomiting, and is fixed by a Roux limb of at least 40 to 60 cm. Give B12 after total gastrectomy. Iron deficiency is the most common anemia after gastrectomy.
+? D After Billroth II, postprandial pain is suddenly relieved by projectile bilious vomiting without food. What is it?
++ Afferent loop syndrome
+- Efferent loop obstruction
+- Bile reflux gastritis
+- Early dumping
+= Convert to a Roux-en-Y. In bile reflux gastritis, vomiting does not help and contains food.
+? M Which first-line treatment works for most early dumping?
++ Small, low-carbohydrate meals without liquids
+- Conversion to a Roux-en-Y gastrojejunostomy
+- Metoclopramide
+- High-dose PPI
+= Most improve with diet and time. Octreotide is next.

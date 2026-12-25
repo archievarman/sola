@@ -1,0 +1,125 @@
+# Skin and soft tissue
+## Melanoma
+Breslow thickness is the most important factor in the primary, followed by ulceration. Biopsy with a full-thickness narrow excision (1 to 3 mm margin), or punch the thickest area of a large lesion; do not shave deep lesions. Margins: in situ 0.5 to 1 cm, up to 1 mm 1 cm, 1 to 2 mm 1 to 2 cm, over 2 mm 2 cm. Offer sentinel node biopsy over 0.8 mm or with ulceration. A positive sentinel node is followed with ultrasound, not completion dissection (MSLT-II). Palpable nodes: biopsy, then neoadjuvant immunotherapy and dissection. Stage III disease gets PD-1 inhibitors, or BRAF and MEK inhibitors when mutated. Superficial spreading is the most common type; acral lentiginous is the most common in dark skin.
+? M A melanoma on the back is 2.6 mm thick. What excision margin is right?
++ 2 cm
+- 0.5 cm
+- 1 cm
+- 4 cm
+= Wider than 2 cm gives no benefit. Excise down to fascia.
+? M A 1.6 mm melanoma has one positive sentinel node and a normal ultrasound. What is next?
++ Nodal ultrasound surveillance
+- Completion lymph node dissection
+- Radiation to the basin
+- Repeat sentinel node biopsy
+= Also discuss adjuvant therapy. MSLT-II: immediate dissection improved regional control but not survival, and caused more lymphedema.
+? W A 1.5 cm dark lesion on the calf is suspicious. Which biopsy is best?
++ Excisional biopsy with 1 to 3 mm margins
+- Superficial shave
+- Wide excision with 2 cm margins
+- Fine needle aspiration
+= It gives true depth without disturbing the lymphatics. Orient it along the limb.
+? S What is the most common site of melanoma in dark-skinned patients?
++ Palms, soles and nail beds
+- Back and shoulders
+- Face, ears and neck
+- Scalp
+= Acral lentiginous. A dark streak that reaches the nail fold (Hutchinson sign) needs a nail matrix biopsy.
+? S What is the strongest prognostic factor in a melanoma patient without distant metastases?
++ Sentinel lymph node status
+- Location of the primary tumor
+- Clark level
+- Sex
+= Breslow depth is the strongest feature of the primary tumor itself.
+## Nonmelanoma skin cancer
+Basal cell carcinoma is the most common cancer: a pearly papule with telangiectasia that invades locally and rarely spreads. Take 4 mm margins for low-risk lesions; morpheaform type is aggressive. Squamous cell carcinoma arises from sun damage, actinic keratosis, burns and chronic wounds (Marjolin ulcer) and can spread to nodes; take 4 to 6 mm margins, more for high-risk. Use Mohs surgery for the face, hands, feet, genitals, recurrent or poorly defined tumors. Transplant patients get far more squamous than basal cancers. Merkel cell carcinoma is a fast red-violet nodule in the elderly tied to polyomavirus: wide excision, sentinel node and radiation, with PD-L1 or PD-1 drugs for advanced disease.
+? D A nonhealing ulcer appears in a 30-year-old burn scar. What is next?
++ Biopsy for squamous cell carcinoma
+- Excision of the edges with skin grafting
+- Compression wraps
+- Topical silver
+= Marjolin ulcer is more aggressive than ordinary squamous cancer. Biopsy the edge.
+? D A fast-growing painless violet nodule on an older man's face is CK20 positive. What is it?
++ Merkel cell carcinoma
+- Basal cell carcinoma
+- Amelanotic melanoma
+- Kaposi sarcoma
+= Do wide excision plus sentinel node biopsy, even with a normal exam. It is very radiosensitive.
+? M A basal cell carcinoma sits on the nasal ala. What is the best treatment?
++ Mohs surgery
+- Excision with 2 cm margins
+- Cryotherapy
+- Topical imiquimod
+= Mohs checks the whole margin and saves tissue in the central face.
+## Soft tissue sarcoma
+Think sarcoma for any mass that is deep, growing or over 5 cm. Get an MRI first, then a core needle biopsy placed along the line of the future incision. Grade is the most important prognostic factor. Spread is by blood to the lung, so get a chest CT; exceptions that go to nodes include synovial, clear cell, epithelioid, rhabdomyosarcoma and angiosarcoma. Treat with limb-sparing wide excision, adding radiation for large, deep, high-grade tumors. Preoperative radiation uses a lower dose with more wound problems, while postoperative causes more fibrosis. Retroperitoneal sarcomas are usually liposarcoma or leiomyosarcoma; en bloc resection is key, and local recurrence is the usual cause of death.
+? W A 7 cm deep thigh mass has been imaged with MRI. What is next?
++ Core needle biopsy along the planned incision
+- Excisional biopsy
+- Fine needle aspiration
+- Transverse incisional biopsy
+= Bad biopsy placement contaminates compartments. If you must cut, use a longitudinal incision.
+? S What is the most important prognostic factor in extremity sarcoma?
++ Histologic grade
+- Tumor location
+- Patient age
+- Lymph node status
+= Size and depth come next. The lung is the first site of spread.
+? S Lymphangiosarcoma in a chronically swollen arm after mastectomy is called what?
++ Stewart-Treves syndrome
+- Kaposi sarcoma
+- Li-Fraumeni syndrome
+- Marjolin ulcer
+= It appears about 10 years later as purple nodules and has a poor prognosis.
+## Necrotizing soft tissue infection
+Pain out of proportion, rapid spread, bullae, crepitus, gray discharge, tense edema beyond the redness and shock point to necrotizing infection. Diagnosis is clinical and confirmed in the operating room by tissue that peels easily with dishwater fluid; do not delay for imaging. Low sodium and a white count over 15,000 raise suspicion. Type I is polymicrobial in diabetics; type II is group A strep; Clostridium causes gas gangrene; Vibrio follows seawater or raw oysters in liver disease. Debride widely at once, repeat at 24 hours, and give vancomycin, piperacillin-tazobactam (or a carbapenem) and clindamycin, which blocks toxin. Time to first debridement determines survival.
+? M A diabetic has severe leg pain, bullae and hypotension. What is the most important next step?
++ Immediate operative debridement
+- MRI of the leg
+- IV antibiotics and observation for 12 hours
+- Hyperbaric oxygen
+= A normal film or CT does not rule it out. If unsure, make a small incision and look at the fascia.
+? S Why is clindamycin added in necrotizing infection?
++ It blocks toxin production
+- It covers resistant gram-negatives
+- It penetrates abscesses best
+- It covers MRSA reliably
+= It stops protein synthesis and still works on slow-growing bacteria. Linezolid is an alternative.
+? D A cirrhotic has hemorrhagic bullae a day after eating raw oysters. What is the organism?
++ Vibrio vulnificus
+- Aeromonas hydrophila
+- Group A strep
+- Pasteurella multocida
+= Give doxycycline with ceftazidime or ceftriaxone, and debride early.
+## Chronic skin conditions
+Hidradenitis suppurativa affects apocrine areas (axilla, groin) with painful nodules, tunnels and scars. Stop smoking and lose weight; use topical clindamycin, doxycycline, then adalimumab; wide excision cures an area best. Drainage alone recurs. Pilonidal disease is hair-driven in the natal cleft: drain the acute abscess off midline, clip hair, and do off-midline flap repair (Karydakis, Bascom, Limberg) for recurrence. Pressure injury stages: 1 redness, 2 partial thickness, 3 full thickness to fat, 4 to muscle or bone. Offload, feed, debride and treat osteomyelitis before a flap. Lymphedema is treated with compression and massage. Epidermoid cysts are excised with their punctum.
+? S A sacral wound extends through fat, but no muscle or bone is seen. What stage is it?
++ Stage 3
+- Stage 1
+- Stage 2
+- Stage 4
+= Exposed bone, tendon or muscle makes it stage 4. Eschar hiding the base makes it unstageable.
+? M What is the most definitive treatment for severe scarred axillary hidradenitis?
++ Wide local excision
+- Incision and drainage
+- Oral cephalexin
+- Botulinum toxin
+= Drainage only relieves pain and nearly always recurs. Leave wounds open, graft or flap.
+? M Pilonidal disease has recurred twice. Which closure lowers recurrence?
++ Off-midline flap
+- Midline primary closure
+- Incision and drainage
+- Fistulotomy with seton
+= Midline closures in the cleft break down. Flattening the cleft is the goal.
+? D An older woman has a painful leg ulcer with violet, undermined edges and a history of ulcerative colitis. It grew after debridement. What is it?
++ Pyoderma gangrenosum
+- Venous ulcer
+- Necrotizing fasciitis
+- Marjolin ulcer
+= Trauma makes it worse (pathergy), so do not debride. Treat with steroids or infliximab.
+? S What is the first step in healing a clean stage 3 sacral pressure injury?
++ Pressure relief and nutrition
+- Immediate gluteal rotation flap
+- Long-term antibiotics
+- Hyperbaric oxygen
+= Flaps fail without offloading. Look for osteomyelitis by MRI and bone biopsy when bone is exposed.

@@ -1,0 +1,153 @@
+# Fluids, electrolytes and nutrition
+## Fluids
+Total body water is 60 percent of weight in men and 50 in women; two thirds is inside cells, one third outside, of which a quarter is plasma. Maintenance by 4-2-1: 4 mL/kg per hour for the first 10 kg, 2 for the next 10, and 1 for each after. Lactated Ringer holds sodium 130, potassium 4, chloride 109; normal saline has 154 of sodium and chloride and causes hyperchloremic acidosis. Match losses: gastric gets saline with potassium; bile, pancreas and small bowel get lactated Ringer. Saliva has the most potassium of the GI fluids, and pancreas the most bicarbonate. Bleeding needs blood, not crystalloid. Best guide to volume is urine output of 0.5 mL/kg per hour with dynamic measures.
+? S What is the hourly maintenance rate for a 70 kg adult by the 4-2-1 rule?
++ 110 mL
+- 70 mL
+- 90 mL
+- 140 mL
+= 40 plus 20 plus 50. Shortcut above 20 kg: weight plus 40.
+? M A patient loses 2 L a day through a nasogastric tube. What is the best replacement?
++ Normal saline with potassium
+- Lactated Ringer
+- 5 percent dextrose in water
+- 5 percent albumin
+= Chloride is what corrects the alkalosis. The low potassium comes mainly from kidney loss.
+? C Which acid-base problem follows large-volume normal saline?
++ Hyperchloremic non-gap acidosis
+- Lactic acidosis
+- Metabolic alkalosis
+- Respiratory acidosis
+= Balanced fluids reduce this and may lower kidney injury.
+## Sodium disorders
+Low sodium: check serum osmolality, volume, then urine sodium. Hypovolemic loses salt; hypervolemic is heart, liver or kidney failure; euvolemic is SIADH, hypothyroidism or adrenal failure. Seizures or coma get 3 percent saline, 100 to 150 mL boluses, to raise sodium by 4 to 6 quickly. Limit correction to 8 mmol/L in 24 hours to avoid osmotic demyelination. Correct for glucose: add about 1.6 for every 100 above 100. High sodium is a water deficit: 0.6 x weight x (sodium / 140 - 1); restore volume first, then replace water. If chronic, lower by no more than 10 to 12 a day to avoid brain swelling. TUR syndrome is acute low sodium from irrigation.
+? M A patient with sodium 112 is seizing. What is the treatment?
++ 3 percent saline bolus
+- Normal saline at 150 mL per hour
+- Fluid restriction
+- Tolvaptan
+= Raise by 4 to 6 to stop seizures, then slow down to at most 8 in 24 hours.
+? C What follows overly rapid correction of chronic hyponatremia?
++ Osmotic demyelination
+- Cerebral edema
+- Subdural hematoma
+- Wernicke encephalopathy
+= Low to high, the pons will die; high to low, the brain will blow (swell).
+? S A 70 kg man has a sodium of 160. What is his free water deficit?
++ 6 L
+- 3 L
+- 9 L
+- 12 L
+= 0.6 x 70 x (160 / 140 - 1) = 6. Replace over 48 hours or more plus ongoing losses.
+## Potassium disorders
+High potassium: peaked T waves, then wide QRS, then sine wave. Treat in order: calcium gluconate to protect the heart, insulin with dextrose and albuterol to shift it, then remove it with diuretics, binders or dialysis. Think crush, reperfusion, kidney failure, succinylcholine in burns or spinal injury, and hemolyzed sample. Low potassium: U waves, ileus and arrhythmia. Replace through a central line at up to 20 mEq per hour with monitoring; each drop of 1 is a deficit of roughly 200 to 300 mEq. If it will not correct, fix magnesium first, because low magnesium makes the kidney waste potassium. In diabetic ketoacidosis, total potassium is low even when serum is high.
+? M Potassium is 7.1 with a wide QRS. What is given first?
++ Calcium gluconate
+- Insulin with dextrose
+- Sodium bicarbonate
+- Dialysis
+= Calcium stabilizes the membrane in minutes and does not lower potassium. Then shift and remove.
+? M Potassium stays 2.7 after 80 mEq of replacement. What should be checked and corrected?
++ Magnesium
+- Phosphate
+- Calcium
+- Sodium
+= Without magnesium, the ROMK channel leaks potassium into urine.
+? C Which drug can cause fatal high potassium in a patient with a 5-day-old spinal cord injury?
++ Succinylcholine
+- Rocuronium
+- Propofol
+- Cisatracurium
+= New receptors spread over denervated muscle after 1 to 3 days. Same for burns and crush. Use rocuronium.
+? S A burn patient's ECG shows U waves and flat T waves. What is the electrolyte problem?
++ Low potassium
+- High potassium
+- High calcium
+- High magnesium
+= High potassium gives peaked T waves. High calcium shortens the QT and low calcium lengthens it.
+## Calcium, magnesium and phosphate
+High calcium: primary hyperparathyroidism in outpatients, cancer in inpatients. Treat severe cases with normal saline, calcitonin for speed and zoledronic acid for lasting effect; add denosumab in kidney failure. Low calcium: tingling, Chvostek, Trousseau and long QT; correct for albumin by adding 0.8 for each gram under 4, or use ionized. High magnesium: lost reflexes, then slow breathing; give calcium. Low phosphate, seen in refeeding, alcoholism and after hepatectomy, causes weakness and failure to wean from the ventilator. High phosphate is kidney failure, tumor lysis or rhabdomyolysis. In refeeding, phosphate, potassium and magnesium all fall as insulin drives them into cells.
+? M Calcium is 15 with confusion from metastatic breast cancer. What comes first?
++ IV normal saline
+- Furosemide
+- Zoledronic acid
+- Emergency parathyroidectomy
+= Patients are very dry. Add calcitonin and a bisphosphonate, which takes 2 to 4 days.
+? C A malnourished patient starts parenteral nutrition and becomes weak with heart failure on day 3. Which level is lowest?
++ Phosphate
+- Calcium
+- Sodium
+- Chloride
+= Refeeding syndrome. Start at 10 to 20 kcal/kg, replace electrolytes and give thiamine first.
+? S Calcium is 7.6 with an albumin of 2.0. What is the corrected calcium?
++ 9.2
+- 8.4
+- 7.6
+- 10.0
+= Add 0.8 for each gram albumin is below 4. Ionized calcium is better in critical illness.
+## Acid-base
+Step by step: pH, then PaCO2 and bicarbonate, then the gap (sodium minus chloride minus bicarbonate, normal about 12, plus 2.5 for each gram albumin is low), then compensation. Winter formula for metabolic acidosis: expected PaCO2 is 1.5 x bicarbonate + 8, plus or minus 2. Gap acidosis: lactate, ketones, uremia, toxins. Non-gap: diarrhea, pancreatic or small bowel fistula, saline, ureteral diversion into bowel, tubular acidosis. Metabolic alkalosis with urine chloride under 20 responds to saline (vomiting, nasogastric loss); over 20 does not (aldosterone excess). Early sepsis, pain and embolism cause respiratory alkalosis; opioids cause respiratory acidosis.
+? D pH 7.30, PaCO2 34, bicarbonate 16, sodium 138, chloride 112. What is the cause?
++ High-output pancreatic fistula
+- Lactic acidosis
+- Vomiting
+- Diabetic ketoacidosis
+= The gap is 10, so it is a non-gap acidosis from bicarbonate loss. PaCO2 is close to the expected 32.
+? S Bicarbonate is 10 from lactic acidosis. What PaCO2 shows proper compensation?
++ 23
+- 40
+- 30
+- 15
+= 1.5 x 10 + 8 = 23. A higher value means the patient is tiring and may need a ventilator.
+? D A patient with prolonged vomiting has a urine chloride of 5. What fixes the alkalosis?
++ Normal saline with potassium
+- Acetazolamide
+- Spironolactone
+- Hydrochloric acid
+= Chloride-responsive. The dry kidney holds bicarbonate until volume and chloride return.
+## Nutrition assessment and requirements
+Baseline needs: 25 to 30 kcal/kg and 1.2 to 2 g/kg of protein a day, up to 2 to 2.5 in burns or obesity by ideal weight. Energy per gram: fat 9, protein 4, dextrose 3.4. Nitrogen balance is protein divided by 6.25 minus (urine urea nitrogen + 4). Respiratory quotient: fat 0.7, protein 0.8, balanced 0.83, carbohydrate 1.0; over 1 means overfeeding, which raises CO2. Albumin and prealbumin reflect inflammation more than nutrition; weight loss over 10 percent in 6 months is a better sign. Glutamine feeds small bowel, short-chain fatty acids feed colon. After glycogen runs out in about 24 hours, starvation burns fat, while injury burns muscle protein.
+? S A ventilated patient has a respiratory quotient of 1.08. What does this mean?
++ Overfeeding with fat synthesis
+- Starvation using fat
+- Balanced feeding
+- Pure protein use
+= Extra CO2 delays weaning. Cut total calories and dextrose.
+? S What is the preferred fuel of colon cells?
++ Butyrate
+- Glutamine
+- Glucose
+- Ketones
+= Lack of these causes diversion colitis. Glutamine is the small bowel fuel.
+? S A patient gets 100 g of protein a day and loses 10 g of urine urea nitrogen. What is the nitrogen balance?
++ +2
+- -2
+- +6
+- 0
+= 100 / 6.25 = 16, minus 10 plus 4 = 2. The goal is 2 to 4 in recovery.
+? W Which finding best shows malnutrition before surgery?
++ 12 percent weight loss in 4 months
+- Albumin of 3.2 g/dL
+- Prealbumin of 16 mg/dL
+- Low transferrin
+= Severe malnutrition earns 7 to 14 days of nutrition before elective surgery, by gut if possible.
+## Nutrition support and deficiencies
+If the gut works, use it, starting within 24 to 48 hours in critical illness. Enteral feeding lowers infection compared with parenteral. High gastric residuals under 500 mL are not a reason to stop. Start parenteral nutrition after about 7 days in patients who were well nourished, sooner if malnourished. Its problems are line infection, high glucose, refeeding and cholestasis. Deficiencies: zinc (rash around the mouth, poor healing, taste loss), copper (anemia and low white cells, nerve damage), chromium (high glucose), selenium (cardiomyopathy), thiamine (Wernicke), vitamin C (scurvy), vitamin K (bleeding), essential fatty acids (dry scaly skin). Immunonutrition helps major elective cancer surgery.
+? D A patient on long-term parenteral nutrition has a scaly rash around the mouth, hair loss and poor healing. What is low?
++ Zinc
+- Copper
+- Selenium
+- Chromium
+= Losses rise with diarrhea and fistulas. Copper deficiency looks like anemia with low white cells.
+? M A well-nourished patient cannot use the gut after surgery. When should parenteral nutrition usually start?
++ After about 7 days
+- On day 1
+- After 3 weeks
+- Never
+= Starting early raises infections (EPaNIC). Start sooner if malnourished.
+? M An intubated trauma patient has bowel continuity and is on low-dose norepinephrine. When do feeds start?
++ Within 24 to 48 hours
+- After flatus
+- After vasopressors are off for 3 days
+- After 7 days
+= Bowel sounds are not required. Hold feeds for rising vasopressors or uncontrolled shock.

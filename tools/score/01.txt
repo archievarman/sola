@@ -1,0 +1,101 @@
+# General abdomen
+## Acute abdominal pain
+Start with stability and peritonitis, because those two findings decide who skips imaging. Pain that precedes vomiting suggests a surgical cause; pain out of proportion to the exam suggests mesenteric ischemia. Order CBC, chemistry, lipase, lactate, urinalysis and a pregnancy test in women of childbearing age. Ultrasound is first for the right upper quadrant, the pelvis, children and pregnancy; CT with IV contrast answers most other questions. Diffuse peritonitis, free air with sepsis, or instability with a surgical source goes to the operating room after rapid resuscitation and antibiotics. Give opioids early, since analgesia does not hide the diagnosis. Older, immunosuppressed and steroid-treated patients can have a catastrophe with a soft belly and a normal white count.
+? W A 24-year-old woman has acute right lower quadrant pain. Which test must come back before CT?
++ Pregnancy test
+- C-reactive protein
+- Stool guaiac
+- Serum amylase
+= A pregnancy test changes both the differential (ectopic) and the imaging choice (ultrasound, then MRI).
+? M A 70-year-old has a rigid abdomen, BP 82/50 and free air on upright chest film. What is next?
++ Resuscitate, give antibiotics and go to the operating room
+- CT with oral and IV contrast
+- Upper endoscopy to find the ulcer
+- Admit for serial abdominal exams
+= Free air with peritonitis and shock is already an operative diagnosis. CT only adds delay.
+? S Early appendicitis causes vague periumbilical pain. Which fibers carry it?
++ Visceral afferents entering at T10
+- Somatic afferents entering at T10
+- Visceral afferents entering at L1
+- Somatic afferents entering at L1
+= Midgut visceral pain refers to the umbilicus (T10). Pain sharpens and localizes once the parietal peritoneum, which has somatic innervation, is irritated.
+? D Which patient can have perforated bowel with a soft abdomen and normal white count?
++ One taking high-dose prednisone
+- One taking metformin
+- One with prior appendectomy
+- One with lactose intolerance
+= Steroids blunt peritoneal signs. Use CT early in immunosuppressed and older patients.
+## Desmoid tumor
+Desmoids are clonal fibroblastic tumors that never metastasize but invade locally and recur often. Think of a firm, slowly growing abdominal wall mass in a woman after pregnancy, or a mesenteric mass in a patient with familial adenomatous polyposis after colectomy. Sporadic tumors usually carry CTNNB1 (beta-catenin) mutations; the rest are tied to APC. Core needle biopsy makes the diagnosis and MRI defines extent. Active surveillance is now first-line because many tumors stabilize or shrink on their own. Treat progression or symptoms with systemic therapy such as sorafenib or nirogacestat; surgery is for selected abdominal wall tumors. In FAP, mesenteric desmoids are a leading cause of death after colectomy.
+? M A biopsy-proven 5 cm abdominal wall desmoid is asymptomatic. What is the best initial management?
++ Active surveillance with MRI
+- Wide excision with 2 cm margins
+- Preoperative radiation, then excision
+- Doxorubicin-based chemotherapy
+= Many desmoids stabilize or regress. Surgery first is no longer the default because recurrence is common and margins predict it poorly.
+? S A patient with a mesenteric desmoid most likely has a germline mutation in which gene?
++ APC
+- MLH1
+- STK11
+- TP53
+= FAP with desmoids, osteomas and epidermoid cysts is Gardner syndrome. Later APC mutations (beyond codon 1444) carry the highest desmoid risk.
+## Peritoneal neoplasms and pseudomyxoma
+Pseudomyxoma peritonei is mucinous ascites, almost always from a perforated appendiceal mucinous neoplasm. Patients have increasing girth, a new hernia full of mucin, or an ovarian mass. CT shows low-density loculated ascites with scalloping of the liver and spleen. Treatment is cytoreductive surgery with heated intraperitoneal chemotherapy (HIPEC), usually mitomycin C, and the completeness of cytoreduction is the strongest prognostic factor. Peritoneal mesothelioma is linked to asbestos and is treated the same way when resectable. Carcinomatosis from gastric or pancreatic cancer is generally managed with systemic therapy, and staging laparoscopy finds it when CT does not.
+? S Pseudomyxoma peritonei most often starts in which organ?
++ Appendix
+- Ovary
+- Pancreas
+- Stomach
+= Ovarian involvement is usually secondary. Always look for, and remove, the appendix.
+? M What best predicts survival after cytoreduction and HIPEC?
++ Completeness of cytoreduction
+- Temperature of the perfusate
+- Preoperative CA 19-9
+- Choice of perfusion drug
+= HIPEC only penetrates a few millimeters, so residual nodules larger than 2.5 mm defeat it.
+? M An unruptured 3 cm appendiceal mucocele is found on CT. What is the key operative principle?
++ Remove it intact without spilling mucin
+- Drain it percutaneously before surgery
+- Aspirate the contents to confirm mucin
+- Perform routine HIPEC at first operation
+= Rupture seeds the peritoneum. Appendectomy with a negative base is enough for a low-grade neoplasm.
+? S Which exposure is the main risk factor for peritoneal mesothelioma?
++ Asbestos
+- Tobacco
+- Aniline dye
+- Vinyl chloride
+= Fewer cases trace to asbestos than in the pleura. Vinyl chloride causes hepatic angiosarcoma.
+## Rectus sheath hematoma
+This is bleeding into the rectus sheath, classically an older anticoagulated patient with sudden abdominal wall pain and a tender mass after coughing. The usual source is the inferior epigastric artery. A mass that stays palpable and tender when the patient tenses the abdomen (Fothergill and Carnett signs) places it in the abdominal wall. Below the arcuate line there is no posterior sheath, so blood can spread into the preperitoneal space and pelvis and become large. CT confirms it. Most patients need only reversal of anticoagulation, transfusion and rest. Ongoing bleeding or instability calls for angiographic embolization; surgery is a last resort.
+? D An anticoagulated woman has sudden abdominal pain after coughing. The mass stays palpable when she tenses her abdomen. What is it?
++ Rectus sheath hematoma
+- Incarcerated Spigelian hernia
+- Ruptured aortic aneurysm
+- Perforated diverticulitis
+= Tensing the wall hides intraperitoneal masses but not abdominal wall ones (Fothergill sign).
+? M That patient keeps dropping her hemoglobin after anticoagulation is reversed, and CT shows a blush. What is next?
++ Angiographic embolization
+- Open evacuation of the hematoma
+- Percutaneous drainage
+- Recombinant factor VIIa
+= Embolize the inferior epigastric artery. Opening the hematoma releases tamponade.
+## Peritoneal dialysis and ascites infections
+Peritoneal dialysis catheters sit in the pelvis with the cuff in the rectus muscle and are ideally rested about 2 weeks before use. Peritonitis shows cloudy effluent, pain and more than 100 white cells per microliter with over 50 percent neutrophils. Most cases are gram-positive and are treated with intraperitoneal antibiotics while the catheter stays in. Remove the catheter for fungal infection, refractory peritonitis after 5 days, or tunnel infection with peritonitis. In cirrhosis, spontaneous bacterial peritonitis is diagnosed by 250 or more neutrophils per microliter in ascites and treated with a third-generation cephalosporin plus albumin. Polymicrobial fluid with low glucose and high LDH means secondary peritonitis, so look for a perforation.
+? M Peritoneal dialysis fluid grows Candida. What is the treatment?
++ Remove the catheter and give antifungals
+- Intraperitoneal fluconazole with the catheter kept
+- Exchange the catheter over a wire
+- Intraperitoneal vancomycin and ceftazidime
+= Fungal peritonitis almost never clears with the catheter in place.
+? D Ascites in a cirrhotic grows E. coli, Klebsiella and Bacteroides. Glucose is 20. What does this suggest?
++ Bowel perforation
+- Spontaneous bacterial peritonitis
+- Contaminated paracentesis
+- Tuberculous peritonitis
+= SBP is almost always one organism. Several organisms, glucose under 50 and high LDH mean secondary peritonitis: get a CT.
+? W Which ascitic fluid result alone is enough to start treatment for spontaneous bacterial peritonitis?
++ 250 or more neutrophils per microliter
+- 100 or more lymphocytes per microliter
+- Protein above 2.5 g/dL
+- Albumin gradient above 1.1 g/dL
+= Do not wait for the culture. A gradient of 1.1 or more only tells you there is portal hypertension.

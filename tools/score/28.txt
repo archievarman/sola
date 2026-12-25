@@ -1,0 +1,151 @@
+# Evidence, ethics and safety
+## Study design
+From strongest: systematic review of randomized trials, randomized trial, cohort, case-control, case series. Cohort starts from exposure and gives relative risk and incidence. Case-control starts from disease, suits rare diseases and gives an odds ratio. Cross-sectional gives prevalence. Randomization balances known and unknown confounders; blinding cuts observer bias; intention-to-treat keeps randomization intact. Biases: selection, recall (case-control), lead time (screening finds it earlier without longer life), length time (screening finds slow disease). Noninferiority trials ask whether a treatment is not worse by a set margin. A forest plot summarizes a meta-analysis, and a funnel plot looks for publication bias.
+? S You want to study risk factors for a very rare cancer. Which design is most efficient?
++ Case-control
+- Prospective cohort
+- Randomized trial
+- Cross-sectional survey
+= Start with patients who have it and look back. It gives an odds ratio, not incidence.
+? S Screening finds cancer 2 years earlier, but patients die at the same age. What bias is this?
++ Lead time
+- Length time
+- Selection
+- Recall
+= Survival looks longer only because the clock started sooner. Mortality is the honest endpoint.
+? S A trial analyzes all patients in their assigned group, even those who crossed over. Why?
++ To preserve randomization
+- To raise the treatment effect
+- To blind the investigators
+- To shorten follow-up
+= Intention-to-treat gives a conservative, real-world result.
+## Statistics
+Sensitivity is true positives over all diseased (high rules out); specificity is true negatives over all healthy (high rules in). Predictive values change with prevalence. Type I error (alpha) is a false positive finding; type II (beta) is a missed one; power is 1 minus beta and rises with sample size. A p-value under 0.05 says nothing about how large or useful an effect is. A 95 percent confidence interval for a ratio that crosses 1 is not significant. Number needed to treat is 1 over the absolute risk reduction. Tests: t-test for two means, ANOVA for three or more, chi-square for proportions, Fisher for small counts, Mann-Whitney for skewed data, log-rank for survival curves, Cox for adjusted survival.
+? S Infection falls from 10 percent to 6 percent with a new dressing. What is the number needed to treat?
++ 25
+- 4
+- 40
+- 60
+= 1 / 0.04. The relative risk reduction of 40 percent sounds larger but hides the baseline.
+? S Which test compares wound infection rates between two groups?
++ Chi-square
+- Student t-test
+- ANOVA
+- Log-rank
+= Categories use chi-square, means use a t-test and time to event uses log-rank.
+? S A relative risk is 0.80 with a 95 percent confidence interval of 0.60 to 1.10. What does this show?
++ No statistically significant difference
+- A significant 20 percent reduction
+- A type I error
+- Equivalence
+= The interval includes 1. Lack of significance is not proof of no effect; the study may be small.
+? S A disease becomes more common. What happens to a test's positive predictive value?
++ It rises
+- It falls
+- It is unchanged
+- Sensitivity rises instead
+= Sensitivity and specificity belong to the test. Predictive values depend on prevalence.
+? S A small trial finds no difference, but a real one exists. What error is this?
++ Type II
+- Type I
+- Sampling bias
+- Alpha error
+= Too little power. Most trials aim for 80 to 90 percent.
+## Consent and capacity
+Capacity is a bedside judgment for one decision: the patient can understand, appreciate, reason and express a choice. Competence is decided by a court. A patient with capacity may refuse even lifesaving care. Consent covers diagnosis, treatment, risks, benefits, alternatives and doing nothing, given by someone who knows the procedure, with a trained interpreter when needed, not family. In an emergency without a surrogate, consent is implied unless a refusal is known. Surrogate order is usually health care proxy, spouse, adult children, parents, siblings, and they use substituted judgment first, then best interest. Children: parents consent, but a court order or emergency overrides refusal of lifesaving care.
+? M An adult Jehovah's Witness with capacity refuses blood and is bleeding. What do you do?
++ Respect the refusal and use other options
+- Transfuse under implied consent
+- Ask the spouse to consent
+- Get a court order
+= For a minor child of a Witness in danger, transfuse and involve the court.
+? M A patient without capacity has a daughter named as health care proxy and a husband who disagrees. Who decides?
++ The daughter
+- The husband
+- The surgeon
+- The hospital lawyer
+= A named proxy comes before next of kin. She should say what the patient would want.
+? M Which feature shows decision-making capacity?
++ She can explain her options and why she chose one
+- She agrees with the surgeon
+- She is oriented to person and place
+- Her score on a cognitive test is normal
+= It is specific to the decision. Dementia or psychiatric illness does not remove it automatically.
+? M A Spanish-speaking patient needs consent for colectomy. Her bilingual son offers to help. What is best?
++ Use a trained medical interpreter
+- Let the son interpret
+- Use a written English form
+- Have the medical student translate
+= Family members leave out or soften information. Phone or video interpreters are acceptable.
+## End of life and palliative care
+Palliative care fits alongside any treatment at any stage; hospice is for an expected 6 months or less with comfort goals. Break bad news with SPIKES: setting, perception, invitation, knowledge, emotions, strategy. Lead with a plain headline, stop talking, and respond to emotion before giving more facts. Use best case and worst case stories for high-risk surgery. Withholding and withdrawing treatment are ethically the same. Giving opioids for suffering is allowed even if death may come sooner (double effect). A DNR order is not automatically cancelled for surgery: discuss it again before anesthesia. For malignant bowel obstruction, options are octreotide, steroids, a stent or a venting gastrostomy.
+? M A patient with a DNR order needs palliative bowel surgery. What do you do about the order?
++ Review it with the patient before surgery
+- Suspend it automatically
+- Refuse to operate
+- Keep it without discussion
+= Required reconsideration: agree on what may be done, and when the order resumes.
+? M A daughter cries on hearing that her mother will not survive. What is the best next response?
++ Acknowledge the emotion and allow silence
+- Explain the CT findings
+- Offer a second opinion
+- Discuss organ donation
+= People cannot take in facts while overwhelmed. Name the emotion first.
+? M Inoperable malignant small bowel obstruction with constant vomiting. What gives lasting relief at home?
++ Venting gastrostomy
+- Long-term nasogastric tube
+- Parenteral nutrition
+- Diverting ileostomy
+= It lets patients drink for comfort. Octreotide and dexamethasone help too.
+## Safety, quality and communication
+Most sentinel events trace to communication. The surgical safety checklist has sign in (before anesthesia), time out (before incision) and sign out (before leaving). Structured handoffs such as I-PASS cut preventable errors. Root cause analysis looks at systems, not blame; a near miss is studied too. Improvement runs in plan-do-study-act cycles. Disclose errors promptly: say what happened, apologize, explain what comes next and how it will be prevented. NSQIP gives risk-adjusted 30-day outcomes compared as observed to expected. If the sponge count is wrong, recount, search and get an x-ray before closing. The most common error behind bile duct injury is misperception, not skill.
+? M The sponge count is off by one before closure and the patient is stable. What is next?
++ Search the wound and get an x-ray
+- Close and x-ray in recovery
+- Close and tell the family
+- Recount after skin closure
+= Retained items often follow a count reported as correct, so also explore by habit. Emergencies and high BMI raise the risk.
+? M You find that a wrong drug dose harmed your patient. What is best?
++ Tell the patient promptly and apologize
+- Wait for the legal department's review
+- Document it without telling the patient
+- Tell the patient only if asked
+= Early honest disclosure is an ethical duty and lowers lawsuits.
+? S What is the main purpose of a root cause analysis?
++ Find system causes and prevent recurrence
+- Assign individual blame
+- Set the malpractice payout
+- Compare hospitals
+= Finish it within 45 days of a sentinel event, with action items that have owners.
+? S An observed to expected mortality ratio is 0.7. What does this mean?
++ Fewer deaths than predicted
+- More deaths than predicted
+- Death rate of 0.7 percent
+- Data are not risk-adjusted
+= Under 1 is better than expected after adjusting for case mix. Check the confidence interval.
+? M A colleague seems exhausted and says life is not worth living. What do you do?
++ Ask directly about suicide and get help now
+- Wait to see if it passes
+- Report the colleague to the licensing board
+- Suggest a vacation
+= Asking does not plant the idea. Stay with the person and connect to confidential care or 988.
+? S A machine learning model works in training data but fails at a new hospital. What is the term?
++ Overfitting
+- Lead time bias
+- Type I error
+- Blinding failure
+= It learned noise or local quirks. External validation tests whether it generalizes.
+## Radiology and imaging basics
+Free air is best seen on an upright chest film. Pneumatosis with portal venous gas suggests dead bowel, but gas alone in a well patient can be benign. Air in the biliary tree is central; portal venous gas is peripheral. IV contrast allergy: give steroids 13 hours ahead, or switch tests. Gadolinium is avoided in pregnancy, and older agents in severe kidney failure. Metformin is held 48 hours after contrast if GFR is under 30. CT gives about 10 mSv, and a fetus is safe under 50 mGy. If perforation of bowel is possible, use water-soluble contrast rather than barium; if aspiration is possible, avoid Gastrograffin because it causes pneumonitis. MRI is unsafe with some implants and metal in the eye.
+? D CT shows branching gas in the edges of the liver, thick bowel wall gas and high lactate. What is this?
++ Bowel infarction
+- Gallstone ileus
+- Recent ERCP
+- Emphysematous cholecystitis
+= Portal venous gas flows outward to the edges. Biliary gas collects near the hilum.
+? W A patient with suspected esophageal perforation is at high risk of aspiration. Which contrast is safest?
++ Nonionic low-osmolar contrast or thin barium
+- Gastrografin
+- Air contrast barium with effervescent granules
+- Undiluted IV gadolinium
+= Gastrografin in the lungs causes severe pneumonitis. Barium in the chest or abdomen causes inflammation, so weigh the risks.

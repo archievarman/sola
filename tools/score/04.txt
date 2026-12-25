@@ -1,0 +1,115 @@
+# Liver
+## Liver anatomy and resection
+Couinaud divides the liver into eight segments, each with its own portal pedicle and drained between hepatic veins. Cantlie line, from the gallbladder fossa to the vena cava, separates right (V to VIII) from left (II to IV). The portal vein gives about 75 percent of blood flow and half the oxygen. The Pringle maneuver clamps the hepatoduodenal ligament; bleeding that continues comes from the hepatic veins or the retrohepatic cava. A safe remnant is at least 20 percent in a normal liver, 30 percent after chemotherapy and 40 percent in cirrhosis. If the remnant is too small, use portal vein embolization and wait about 4 weeks. Watch for low glucose and phosphate afterward.
+? S Bleeding continues from the liver during a Pringle maneuver. What is the likely source?
++ Hepatic veins or retrohepatic vena cava
+- Portal vein branch in the right lobe
+- Replaced right hepatic artery from the SMA
+- Cystic artery
+= Pringle stops arterial and portal inflow only. Pack the liver and prepare for vascular isolation.
+? S A replaced right hepatic artery most often arises from which vessel?
++ Superior mesenteric artery
+- Left gastric artery
+- Splenic artery
+- Gastroduodenal artery
+= It runs behind the pancreatic head and lateral to the bile duct. A replaced left comes from the left gastric.
+? M A cirrhotic needs a right hepatectomy but the future remnant is 28 percent. What is next?
++ Portal vein embolization
+- Proceed with resection
+- Hepatic artery embolization of the remnant
+- Preoperative TIPS
+= Embolize the side you will remove so the remnant grows. Cirrhotics need at least 40 percent.
+## Benign liver masses
+Hemangioma is the most common benign tumor: peripheral nodular enhancement with gradual fill-in. Leave it alone unless symptomatic; never biopsy it blindly. Focal nodular hyperplasia has a central stellate scar, takes up sulfur colloid (Kupffer cells) and hepatobiliary contrast, and needs no treatment. Hepatic adenoma occurs in women on oral contraceptives and with anabolic steroids or glycogen storage disease; it can bleed and turn malignant. Stop estrogen and lose weight, then resect if it stays over 5 cm, occurs in a man, or has a beta-catenin mutation. A bleeding adenoma is embolized first and resected later. Simple cysts are observed; symptomatic ones are fenestrated laparoscopically.
+? D A liver mass shows peripheral nodular enhancement that fills in slowly. What is it?
++ Hemangioma
+- Focal nodular hyperplasia
+- Adenoma
+- Hepatocellular carcinoma
+= Observe it regardless of size if asymptomatic. Rapid arterial enhancement with washout is hepatocellular carcinoma.
+? M A 30-year-old woman on oral contraceptives has a 6 cm hepatic adenoma. What is the best first step?
++ Stop contraceptives and reimage in 6 months
+- Immediate formal hepatectomy
+- Observation while continuing contraceptives
+- Liver transplantation
+= Many shrink off estrogen. Resect if it is still over 5 cm, and in men at any size.
+? D A liver mass has a central scar and takes up sulfur colloid. What is the management?
++ Reassurance only
+- Resection
+- Embolization
+- Percutaneous ablation
+= This is focal nodular hyperplasia. Contraceptives do not need to stop.
+## Hepatic abscess
+Pyogenic abscess now comes mostly from biliary disease, then diverticulitis or appendicitis through the portal vein. Patients have fever, right upper quadrant pain and raised alkaline phosphatase. CT shows a rim-enhancing lesion, often in the right lobe. Treat with percutaneous drainage plus broad antibiotics and find the source; colonoscopy is wise with Klebsiella and no biliary cause. Amebic abscess is a single right-lobe lesion with anchovy-paste fluid in a man who traveled; confirm with serology and give metronidazole, then a luminal agent such as paromomycin. Do not drain it unless it fails or threatens to rupture. Hydatid (Echinococcus) cysts have daughter cysts and calcified walls: give albendazole first and never spill the contents.
+? M A traveler from Mexico has one right-lobe liver abscess and positive Entamoeba serology. What is the treatment?
++ Metronidazole, then paromomycin
+- Percutaneous drainage
+- Open drainage
+- Albendazole
+= Amebic abscess is a medical disease. The luminal agent clears the colonic cysts.
+? D A liver cyst with daughter cysts and a calcified wall is found in a sheep farmer. What must be avoided?
++ Unprotected aspiration or spillage
+- Albendazole before treatment
+- CT with contrast
+- Serologic testing
+= Spilled Echinococcus can cause anaphylaxis and peritoneal seeding. Pretreat, then use PAIR or careful resection.
+? S What is the most common source of a pyogenic liver abscess in the United States?
++ Biliary tract
+- Appendix
+- Endocarditis
+- Penetrating trauma
+= Obstruction and cholangitis lead. Klebsiella is an increasingly common organism, especially in diabetics.
+## Hepatocellular carcinoma
+HCC grows in cirrhosis from hepatitis B, hepatitis C, alcohol or fatty liver; hepatitis B can cause it without cirrhosis. Screen cirrhotics every 6 months with ultrasound and AFP. In a cirrhotic, arterial enhancement with portal venous washout on CT or MRI is diagnostic, so no biopsy is needed. Resect in Child A patients without portal hypertension. Transplant decompensated or portal hypertensive patients within the Milan criteria: one tumor up to 5 cm, or up to three tumors each up to 3 cm. Ablate small tumors, and use transarterial therapy for intermediate disease. Advanced disease gets immunotherapy such as atezolizumab with bevacizumab. The fibrolamellar type strikes young people without cirrhosis, with a normal AFP.
+? W A cirrhotic has a 3 cm liver mass with arterial enhancement and venous washout. What is needed before treatment?
++ Staging only; no biopsy
+- Percutaneous core biopsy
+- PET scan to confirm cancer
+- Diagnostic laparoscopy with biopsy
+= Classic imaging in a cirrhotic is diagnostic. Biopsy risks bleeding and seeding.
+? M A Child C cirrhotic has one 4 cm hepatocellular carcinoma. What is the best treatment?
++ Liver transplantation
+- Right hepatectomy
+- Sorafenib
+- Whole-liver radiation
+= He meets the Milan criteria. Transplant cures both the cancer and the cirrhosis.
+? D A 24-year-old with a normal liver has a large mass with a central scar and normal AFP. Which cancer is likely?
++ Fibrolamellar carcinoma
+- Cholangiocarcinoma
+- Angiosarcoma
+- Hepatoblastoma
+= Resect it with portal nodes. Its scar can mimic focal nodular hyperplasia but often calcifies.
+## Colorectal liver metastases
+Metastases are the most common malignant liver tumors. Colorectal metastases are worth resecting because about 40 to 50 percent of patients are alive at 5 years. Resectability means every lesion can be removed with negative margins, leaving an adequate remnant with inflow, outflow and biliary drainage; number and size alone do not rule it out. Give perioperative FOLFOX or FOLFIRI in many cases, but limit preoperative cycles because oxaliplatin causes sinusoidal injury and irinotecan causes steatohepatitis. Intraoperative ultrasound is the most sensitive test. For synchronous disease, sequence colon and liver by which is more threatening. Small unresectable lesions can be ablated. Neuroendocrine metastases also benefit from debulking.
+? M A patient has three resectable colorectal liver metastases in both lobes. Which factor rules out resection?
++ Inadequate future liver remnant
+- Bilobar disease
+- More than one lesion
+- Synchronous presentation
+= The question is what stays behind, not how much is removed. Staged resection or ablation can solve bilobar disease.
+? W Which test is most sensitive for finding liver metastases?
++ Intraoperative ultrasound
+- PET-CT
+- Triple-phase CT
+- Serum CEA
+= It changes the operative plan in a meaningful share of cases. MRI is the best preoperative test.
+## Cirrhosis and portal hypertension
+Portal hypertension is a hepatic venous gradient over 5 mmHg; varices form above 10 and bleed above 12. For a variceal bleed, protect the airway, transfuse to a hemoglobin of 7, give octreotide and ceftriaxone, and band within 12 hours. Rebleeding or high-risk patients get TIPS, which can worsen encephalopathy. Child-Pugh uses bilirubin, albumin, INR, ascites and encephalopathy, and estimates mortality after abdominal surgery at about 10, 30 and over 70 percent for A, B and C. MELD uses bilirubin, INR, creatinine and sodium and ranks transplant patients. Isolated gastric varices with a normal liver mean splenic vein thrombosis, usually from pancreatitis, and splenectomy cures them.
+? M A cirrhotic is vomiting blood. Besides resuscitation and octreotide, which drug lowers mortality?
++ Ceftriaxone
+- Propranolol
+- Tranexamic acid
+- Lactulose
+= Antibiotic prophylaxis cuts infection, rebleeding and death. Start beta-blockers only after the bleed is controlled.
+? D A man with chronic pancreatitis bleeds from isolated gastric varices. His liver is normal. What is the cure?
++ Splenectomy
+- TIPS
+- Portacaval shunt
+- Endoscopic banding
+= Splenic vein thrombosis causes left-sided portal hypertension. The spleen drains through short gastrics.
+? S Which value is part of Child-Pugh but not MELD?
++ Encephalopathy
+- Bilirubin
+- INR
+- Creatinine
+= Child-Pugh includes two bedside findings, ascites and encephalopathy. MELD is all labs; version 3.0 adds albumin and sex.

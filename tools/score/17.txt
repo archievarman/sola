@@ -1,0 +1,249 @@
+# Trauma
+## Initial assessment
+Work through xABCDE: stop exsanguinating external bleeding first, then airway with spine motion restriction, breathing, circulation, disability and exposure. Intubate for GCS 8 or less, but resuscitate shock first when you can, because induction and positive pressure cause arrest. Give blood early in a 1:1:1 ratio or as whole blood, limit crystalloid, allow a lower pressure until bleeding is controlled (not with brain injury), and give tranexamic acid within 3 hours. FAST looks at the pericardium, right and left upper quadrants and pelvis. Positive FAST with instability goes to laparotomy. Emergency thoracotomy helps most in penetrating chest wounds that lose signs of life on arrival. Repeat the exam to find missed injuries.
+? M A soldier has pulsatile thigh bleeding and is gurgling. What comes first?
++ Tourniquet
+- Intubation
+- Chest film
+- Two large IVs
+= ATLS 11 puts exsanguinating hemorrhage before airway: xABCDE.
+? M A hypotensive blunt trauma patient has fluid in the right upper quadrant on FAST. What is next?
++ Laparotomy
+- CT of the abdomen
+- Diagnostic peritoneal lavage
+- Repeat FAST in 30 minutes
+= CT is for stable patients. A negative FAST does not clear the retroperitoneum or hollow organs.
+? M Tranexamic acid helps bleeding trauma patients when given within what time?
++ 3 hours
+- 8 hours
+- 12 hours
+- 24 hours
+= After 3 hours it may raise death from bleeding (CRASH-2).
+? M Which patient benefits most from emergency department thoracotomy?
++ Stab to the chest, pulse lost 3 minutes ago
+- Blunt trauma, no pulse for 15 minutes
+- Gunshot to the head, no pulse
+- Blunt trauma, no signs of life at the scene
+= Cardiac stab wounds survive best. The first step is opening the pericardium in front of the phrenic nerve.
+## Damage control surgery
+The lethal diamond is hypothermia, acidosis, coagulopathy and low calcium. Stop when temperature is under 35, pH under 7.2, or bleeding is diffuse. Stage one: control bleeding by packing and vessel ligation or shunts, and contamination by stapling bowel without anastomosis; leave the abdomen open. Stage two: ICU warming, balanced blood products, calcium and correction by viscoelastic testing. Stage three: return at 24 to 48 hours to restore continuity and close. Massive transfusion is commonly 10 units in 24 hours or 4 in an hour. The ABC score predicts it with 2 or more of: penetrating wound, systolic 90 or less, heart rate 120 or more, positive FAST.
+? M During laparotomy the pH is 7.08, temperature 33.8 and raw surfaces ooze. Bowel is injured in 3 places. What is best?
++ Staple off the bowel, pack and go to the ICU
+- Resect with three anastomoses
+- Create a colostomy and close fascia
+- Continue until all repairs are done
+= Physiology comes before anatomy. Reconstruct at 24 to 48 hours.
+? C During massive transfusion the patient stays hypotensive with a long QT. What should you give?
++ Calcium
+- Magnesium
+- Potassium
+- Vitamin K
+= Citrate binds calcium. Low calcium weakens the heart and clotting.
+## Traumatic brain injury
+GCS adds eyes (4), verbal (5) and motor (6): mild 13 to 15, moderate 9 to 12, severe 8 or less. Motor is the best predictor. Prevent second hits: keep systolic over 100 to 110, avoid hypoxia, target CO2 of 35 to 40, and avoid steroids. Epidural hematoma is lens-shaped, from the middle meningeal artery, with a lucid interval. Subdural is crescent-shaped, from bridging veins, with worse outcome. Monitor intracranial pressure in severe injury with an abnormal CT; keep it under 22 and perfusion pressure at 60 to 70. Step up: head up 30 degrees, sedation, CSF drainage, hypertonic saline or mannitol, then craniectomy. Hyperventilate only briefly for herniation. Give seizure prophylaxis for 7 days.
+? D A patient has a brief blackout, wakes up, then becomes comatose with a dilated right pupil. What is the source?
++ Middle meningeal artery
+- Bridging veins
+- Anterior cerebral artery
+- Superior sagittal sinus
+= Epidural hematoma with uncal herniation. The blown pupil is on the same side. Evacuate it.
+? S A patient opens eyes to pain, makes incomprehensible sounds and withdraws. What is the GCS?
++ 8
+- 7
+- 9
+- 10
+= Eyes 2, verbal 2, motor 4. Eight or less usually means intubate.
+? M ICP is 30 and MAP is 80. What is the cerebral perfusion pressure?
++ 50 mmHg, too low
+- 50 mmHg, at goal
+- 110 mmHg, too high
+- 65 mmHg, at goal
+= CPP is MAP minus ICP. The goal is 60 to 70, so lower the ICP first.
+## Spinal cord injury
+Neurogenic shock is loss of sympathetic tone from an injury at T6 or above: low pressure, slow heart and warm skin. Give modest fluid, then norepinephrine. In any trauma patient, assume hemorrhage first. Spinal shock is different: flaccid loss of reflexes that ends when the bulbocavernosus reflex returns. Central cord: arms weaker than legs after hyperextension in an older patient. Anterior cord: loss of motor and pain with preserved position sense. Brown-Sequard: same-side motor and position loss, opposite pain and temperature loss. Steroids are not recommended. Decompress early, within 24 hours, and keep MAP at 85 to 90 for about a week. Clear the neck by NEXUS or Canadian rules.
+? D After a fall, BP is 78/40, heart rate 52, skin is warm and the legs do not move. FAST is negative. What is best after fluids?
++ Norepinephrine
+- Phenylephrine
+- Methylprednisolone
+- Blood transfusion protocol
+= Pure alpha drugs can worsen bradycardia. Injury at T6 or above removes sympathetic drive to the heart and vessels.
+? D An older man has a hyperextension injury and his arms are weaker than his legs. What syndrome?
++ Central cord
+- Anterior cord
+- Brown-Sequard
+- Cauda equina
+= Arm fibers lie centrally in the corticospinal tract. Prognosis is fair, with hands last to recover.
+## Neck trauma
+Zone I runs from the clavicle to the cricoid, II to the angle of the mandible, III to the skull base. Hard signs go straight to surgery in any zone: pulsatile bleeding, expanding hematoma, bruit or thrill, shock, air bubbling from the wound, massive hemoptysis or stroke. Everyone else with platysma penetration gets CT angiography, plus esophagram and endoscopy when the tract is near the esophagus. Repair the carotid if possible, even with a neurologic deficit. Blunt carotid and vertebral injuries are found by CT angiography in high-risk patients (cervical fracture, Le Fort II or III, skull base fracture, hanging) and treated with antiplatelet drugs or heparin.
+? M A stab wound in zone II has penetrated the platysma. The patient is stable without hard signs. What is next?
++ CT angiography of the neck
+- Neck exploration
+- Observation at home
+- Probe the wound
+= Selective management is standard in all zones. Never probe: you can dislodge a clot.
+? M A blunt carotid dissection with 20 percent narrowing (grade I) is found. No bleeding elsewhere. What is the treatment?
++ Antiplatelet or heparin therapy
+- Carotid stent
+- Open repair
+- No treatment, repeat CT in a year
+= This lowers stroke risk. Repeat imaging at 7 to 10 days.
+## Chest trauma
+Six quick killers: airway obstruction, tension pneumothorax, open pneumothorax, massive hemothorax, flail chest and tamponade. Tension pneumothorax is a clinical diagnosis: decompress at the 4th or 5th space at the anterior axillary line, then place a chest tube. Operate for hemothorax of 1,500 mL at once or 200 mL per hour for 2 to 4 hours. Retained hemothorax gets VATS within 3 to 7 days. Flail chest kills through the contusion below: pain control with regional block and selective rib fixation. Blunt aortic injury is usually just past the left subclavian; control heart rate, then place a stent graft. A big persistent air leak suggests a bronchial tear within 2 cm of the carina.
+? M A chest tube drains 1,600 mL of blood right away. What is next?
++ Thoracotomy
+- Second chest tube
+- Clamp the tube
+- CT angiography
+= Autotransfuse if possible. The usual source is an intercostal or lung hilar vessel.
+? M Blunt aortic injury with a pseudoaneurysm (grade III) in a stable patient. What is started first?
++ IV esmolol
+- Norepinephrine
+- Heparin
+- Immediate open repair
+= Lower wall stress (heart rate under 80, systolic under 120), treat other bleeding, then stent graft.
+? D After blunt trauma, a large air leak persists and the lung will not expand with two chest tubes. What test is next?
++ Bronchoscopy
+- Esophagram
+- CT angiography
+- Echocardiogram
+= Tracheobronchial injury, often the right main bronchus. Repair early.
+? W Which screening pair rules out blunt cardiac injury?
++ Normal ECG and normal troponin
+- Normal chest film and normal CK
+- Normal echo alone
+- Normal blood pressure and pulse
+= If either is abnormal, monitor. Echo is for instability or a new arrhythmia.
+? D After a left thoracoabdominal stab, chest film shows a raised left diaphragm. The patient is stable. What finds the injury?
++ Diagnostic laparoscopy
+- Repeat film in a month
+- Barium enema
+- Bronchoscopy
+= CT misses small diaphragm holes. Repair all left-sided ones, since negative chest pressure enlarges them over time.
+## Splenic and liver injury
+Stable patients are managed without surgery, whatever the grade. A contrast blush in a stable patient gets angioembolization. Hypotension that does not respond to blood, or peritonitis, goes to surgery. The spleen is the most commonly injured organ in blunt trauma; splenectomy is the safe choice in an unstable adult, followed by vaccines. For liver, compress and pack, then Pringle, then ligate vessels directly; bleeding despite Pringle means a hepatic vein or retrohepatic cava injury, which is best packed. Later liver problems are biloma, bleeding, abscess and hemobilia (embolize). Failure of nonoperative splenic care rises with age, grade and blush.
+? M A stable patient has a grade III splenic injury with a contrast blush. What is best?
++ Angioembolization
+- Splenectomy
+- Observation on the floor
+- Splenorrhaphy
+= It raises splenic salvage. Instability would send the patient to the operating room.
+? M At laparotomy, dark blood wells up behind the liver despite Pringle. What is the best maneuver?
++ Pack the liver tightly
+- Mobilize the right lobe
+- Ligate the portal vein
+- Right hepatectomy
+= Moving the liver releases a contained venous injury. If packing works, stop there.
+## Hollow organ, pancreas and duodenal injury
+Small bowel: repair if under 50 percent of the circumference, resect if larger or several close together. Free fluid without solid organ injury means bowel or mesenteric injury. Colon: primary repair for under 50 percent; resect and join the bowel in stable patients, divert when in shock with heavy transfusion. Extraperitoneal rectal injury: diversion. Pancreas: duct injury decides treatment; distal to the superior mesenteric vessels gets distal pancreatectomy, and head injuries get wide drainage. Get MRCP or ERCP if the duct is unclear. Duodenum: most are repaired primarily; hematoma is watched with decompression for 2 to 3 weeks. The seat belt sign and Chance fracture raise suspicion for bowel injury.
+? D CT after a crash shows free fluid without solid organ injury and a seat belt mark. What is most likely?
++ Bowel or mesenteric injury
+- Occult liver injury
+- Normal finding
+- Bladder contusion
+= Tenderness with moderate fluid should go to exploration. Delay beyond 8 hours raises mortality.
+? M Pancreatic transection at the body with duct disruption is found. What operation?
++ Distal pancreatectomy
+- Drainage only
+- Pancreaticoduodenectomy
+- Primary duct repair
+= Add splenic preservation only if stable. Without duct injury, drainage is enough.
+? M A stable patient has a gunshot through 60 percent of the left colon wall, no shock and little contamination. What is best?
++ Resection with primary anastomosis
+- Loop colostomy of the injury
+- Hartmann procedure
+- Primary suture repair
+= Trials show equal or fewer complications than colostomy. Divert for shock, more than 6 units or serious illness.
+## Pelvic fracture and urinary injury
+An unstable patient with a pelvic fracture: apply a binder at the greater trochanters, transfuse and do FAST. Positive FAST goes to laparotomy; negative goes to preperitoneal packing or angioembolization. Most bleeding is venous. Blood at the meatus, a high-riding prostate or scrotal hematoma calls for a retrograde urethrogram before a Foley. Gross hematuria with pelvic fracture needs a CT cystogram. Intraperitoneal bladder rupture (contrast outlines bowel) is repaired; extraperitoneal (flame-shaped) gets a Foley for 10 to 14 days. Most renal injuries are watched; explore for instability or an expanding pulsatile hematoma. Ureter: spatulated repair over a stent, reimplant if distal.
+? M Hypotension with an open-book pelvic fracture, negative FAST and a binder on. Blood is running. What is next?
++ Preperitoneal packing or angioembolization
+- Exploratory laparotomy and pelvic exploration
+- CT of the pelvis
+- Remove the binder
+= Choose by what is fastest at your center. REBOA in zone III can bridge.
+? M CT cystogram shows contrast around loops of bowel. What is the treatment?
++ Operative repair
+- Foley for 14 days
+- Suprapubic tube only
+- Observation
+= Intraperitoneal rupture is at the dome. Urine peritonitis follows if it is left open.
+? W A man has a pelvic fracture and blood at the urethral meatus. What is next?
++ Retrograde urethrogram
+- Foley catheter
+- CT cystogram
+- Intravenous pyelogram
+= Blind passage can complete a partial tear. If injured, place a suprapubic tube.
+## Extremity and retroperitoneal vascular injury
+Hard signs (pulsatile bleeding, expanding hematoma, absent pulse, bruit or thrill) go to surgery. Soft signs: measure the arterial pressure index; under 0.9 gets CT angiography. Posterior knee dislocation injures the popliteal artery. Order for combined injuries: shunt, fix bone, repair with reversed vein from the other leg, then fasciotomy. Supracondylar humerus fracture in a child threatens the brachial artery. Retroperitoneal hematoma: zone 1 (central) is explored for any mechanism; zone 2 (flank) and zone 3 (pelvis) are explored for penetrating injury, and left alone in blunt unless expanding. Ligating the infrarenal cava is tolerated; the suprarenal is not.
+? W After reducing a knee dislocation, the pulse is present but the ankle-brachial index is 0.8. What is next?
++ CT angiography
+- Discharge with a brace
+- Immediate exploration
+- Repeat index in 24 hours
+= Under 0.9 needs imaging for popliteal injury, which has a high amputation rate if missed.
+? M A blunt trauma laparotomy finds a stable, nonexpanding zone 2 hematoma. What do you do?
++ Leave it alone
+- Explore it
+- Nephrectomy
+- Ligate the renal artery
+= Opening it often costs the kidney. Zone 1 hematomas are explored in both blunt and penetrating trauma.
+? C A tourniquet has been on a leg for 4 hours. What is expected on release?
++ High potassium and acidosis
+- Low potassium and alkalosis
+- High calcium
+- Low lactate
+= Reperfusion releases potassium and acid. Under 2 hours is safe; note the time it went on.
+## Burns and inhalation injury
+Estimate area by the rule of nines (head 9, arm 9, front and back of trunk 18 each, leg 18) or the palm at 1 percent, counting only second and third degree. Resuscitate adults over 20 percent with lactated Ringer: start near 2 mL/kg per percent burned, half in the first 8 hours from injury, then adjust to urine output of 0.5 mL/kg per hour in adults and 1 in small children. Intubate early for stridor, hoarseness or airway swelling. Carbon monoxide: 100 percent oxygen, pulse oximetry reads falsely normal. Cyanide: hydroxocobalamin. Escharotomy for tight circumferential burns. Excise and graft early. Silver sulfadiazine lowers white cells; mafenide causes acidosis; silver nitrate lowers sodium.
+? S A man has deep burns of the whole right arm, whole right leg and front of the trunk. What percent is burned?
++ 45
+- 36
+- 54
+- 27
+= Nine plus 18 plus 18. First-degree burns do not count.
+? M What is the best guide to fluid rate in burn resuscitation?
++ Urine output
+- Central venous pressure
+- Heart rate
+- The formula total
+= The formula only sets the starting rate. Too much fluid causes compartment syndromes.
+? C Which topical burn agent penetrates eschar but causes metabolic acidosis?
++ Mafenide acetate
+- Silver sulfadiazine
+- Silver nitrate
+- Bacitracin
+= It blocks carbonic anhydrase and hurts. It is useful on ear cartilage.
+? D A house fire victim has a lactate of 12, normal oxygen saturation and soot in the mouth. Carboxyhemoglobin is 8 percent. What do you give?
++ Hydroxocobalamin
+- Methylene blue
+- Sodium bicarbonate
+- Hyperbaric oxygen only
+= A lactate of 10 or more after an enclosed fire suggests cyanide from burning plastics.
+## Trauma in pregnancy, children and older adults
+Pregnancy: treat the mother first, tilt left after 20 weeks, and expect late signs of shock because blood volume is up. Do needed CT scans. Monitor the fetus at least 4 hours after 20 to 24 weeks; abruption is the most common cause of fetal death after the mother's own death. Give Rh immune globulin to Rh-negative women. Perform resuscitative cesarean by 5 minutes of arrest. Children keep a normal pressure until about 45 percent loss; tachycardia is the early sign. Give 20 mL/kg crystalloid once, then 10 mL/kg blood. Older adults: treat systolic under 110 as shock, reverse anticoagulants early, and scan the head freely. Think abuse when the story does not match.
+? C An Rh-negative woman at 24 weeks has minor abdominal trauma. Besides fetal monitoring, what is needed?
++ Rh immune globulin
+- Betamethasone
+- Immediate delivery
+- Tocolysis
+= Do it within 72 hours. Kleihauer-Betke measures fetal blood to guide extra doses.
+? S What is the earliest sign of hemorrhagic shock in a child?
++ Tachycardia
+- Hypotension
+- Low hemoglobin
+- Bradycardia
+= Hypotension is late and means arrest is near. The minimum systolic is 70 plus twice the age.
+## Hypothermia and frostbite
+Mild hypothermia is 32 to 35 C with shivering, moderate 28 to 32, and severe under 28, with risk of ventricular fibrillation; the ECG shows Osborn (J) waves. Remove wet clothes, warm air and warm fluids for mild cases; use body cavity warming, and extracorporeal warming for cardiac arrest or instability. Handle the patient gently. No one is declared dead until warm (about 32 C) and dead, unless potassium is over 12. For frostbite, rewarm quickly in water at 37 to 39 C only once refreezing is not possible, give ibuprofen, clear blisters selectively, and update tetanus. Give intra-arterial or IV tPA within 24 hours for deep injury with absent flow. Delay amputation for weeks until the line between live and dead tissue is clear.
+? M How should a frostbitten foot be rewarmed?
++ Water bath at 37 to 39 C
+- Dry heat from a heater
+- Rubbing with snow
+- Slow warming at room temperature
+= Fast, moist heat for about 15 to 30 minutes with pain control. Never allow refreezing.
+? M Severe frostbite of the toes 8 hours ago shows no blood flow on scan. What can save tissue?
++ Thrombolysis with tPA
+- Early amputation
+- Fasciotomy in all patients
+- Vasopressors
+= It works best within 24 hours of thawing. Otherwise wait weeks for demarcation.

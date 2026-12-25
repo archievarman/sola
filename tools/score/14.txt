@@ -1,0 +1,191 @@
+# Endocrine
+## Thyroid nodule
+Check TSH first. Low TSH: do an uptake scan, since hot nodules are almost never cancer. Normal or high TSH: ultrasound. Worrying features are hypoechoic, irregular margins, microcalcifications, taller than wide and suspicious nodes. Biopsy high-suspicion nodules at 1 to 1.5 cm and spongiform ones only at about 2 cm. Bethesda guides the next step: I repeat, II follow, III (atypia) repeat or molecular test, IV (follicular neoplasm) molecular test or lobectomy, V and VI surgery. FNA cannot tell follicular adenoma from carcinoma because that needs capsular or vascular invasion. A goiter needs surgery for compression, cancer concern, substernal growth or cosmetic reasons; most substernal goiters come out through the neck.
+? W A patient has a 2 cm thyroid nodule. What is the first lab test?
++ TSH
+- Free T4
+- Thyroglobulin
+- Anti-TPO antibody
+= A low TSH leads to a scan; any other result leads to ultrasound and possibly FNA.
+? M FNA of a 3 cm nodule shows a follicular neoplasm (Bethesda IV). Molecular testing is suspicious. What is next?
++ Diagnostic lobectomy
+- Repeat FNA
+- Radioactive iodine
+- Core biopsy
+= Only whole-capsule histology shows invasion. Hurthle cell (oncocytic) neoplasms are handled the same way.
+? D A nodule is hot on scan with a low TSH. What is the cancer risk?
++ Very low; FNA is not needed
+- About 15 percent; FNA is needed
+- About 50 percent; lobectomy is needed
+- Same as a cold nodule
+= Treat the hyperthyroidism with lobectomy, radioactive iodine or drugs.
+## Differentiated thyroid cancer
+Papillary cancer is the most common, spreads through lymphatics and shows psammoma bodies and Orphan Annie nuclei; BRAF V600E is typical. Follicular spreads by blood to bone and lung and tends to be RAS mutated. Choose surgery by risk: lobectomy for tumors of 2 cm or less confined to one lobe, lobectomy or total for 2 to 4 cm, and total thyroidectomy for over 4 cm, gross extrathyroidal spread, or nodal or distant disease. Selected cancers of 1 cm or less can be watched. Do a compartment neck dissection for proven nodes only. Use radioactive iodine selectively for higher-risk disease, with a raised TSH. Follow with thyroglobulin and neck ultrasound. Poor prognosis tracks with age over 55.
+? M A 1.5 cm papillary cancer is confined to one lobe with normal nodes. What operation is preferred?
++ Thyroid lobectomy
+- Total thyroidectomy
+- Total thyroidectomy with central neck dissection
+- Subtotal thyroidectomy
+= The 2025 ATA guideline recommends lobectomy for low-risk cancers up to 2 cm. It avoids lifelong hormone and hypocalcemia.
+? M Papillary cancer has a biopsy-proven lateral neck node. What operation is right?
++ Total thyroidectomy with central and lateral neck dissection
+- Lobectomy with node plucking
+- Total thyroidectomy, then radioactive iodine only
+- Radical neck dissection with lobectomy
+= Clear whole compartments (II to V laterally). Berry picking raises recurrence.
+? S How does follicular thyroid cancer usually spread?
++ Through the bloodstream to bone and lung
+- Through lymphatics to the lateral neck
+- By direct invasion of the trachea
+- By seeding along biopsy tracts
+= Bone lesions can pulsate. Total thyroidectomy allows radioactive iodine to treat them.
+## Medullary and anaplastic thyroid cancer
+Medullary cancer comes from parafollicular C cells, makes calcitonin and CEA, shows amyloid, and does not take up iodine. About 25 percent carry a germline RET mutation, so test everyone. Rule out pheochromocytoma and hyperparathyroidism first. Operate with total thyroidectomy and central neck dissection, adding lateral dissection for involved nodes. Follow with calcitonin and CEA; selpercatinib treats advanced RET disease. Prophylactic thyroidectomy: within the first year for MEN 2B (M918T), by age 5 for high-risk codon 634. Anaplastic cancer is a fast-growing neck mass in an older patient, stage IV at diagnosis. Secure the airway, test for BRAF, and use dabrafenib with trametinib when mutated.
+? M A child inherits the RET M918T mutation (MEN 2B). When is thyroidectomy done?
++ In the first year of life
+- By age 5
+- By age 10
+- When calcitonin rises
+= This is the highest-risk mutation. Codon 634 (MEN 2A) is done by age 5.
+? M What is the minimum operation for a 1.5 cm medullary thyroid cancer with normal neck ultrasound?
++ Total thyroidectomy with central neck dissection
+- Lobectomy
+- Total thyroidectomy alone
+- Total thyroidectomy with radioactive iodine
+= Nodes are involved early, and C cells ignore iodine, so surgery is the chance for cure.
+? D A 78-year-old has a hard neck mass that doubled in 3 weeks with stridor. FNA shows undifferentiated cells. What gene test matters now?
++ BRAF
+- RET
+- APC
+- CDH1
+= Look for V600E. Mutated anaplastic cancer can respond quickly to dabrafenib with trametinib, sometimes enough to allow resection.
+## Hyperthyroidism and thyroiditis
+Graves disease (TSH receptor antibodies, diffuse uptake, eye disease) is treated with methimazole, radioactive iodine or total thyroidectomy. Choose surgery for a large goiter, suspected cancer, severe eye disease, failed drugs or pregnancy soon. Make the patient euthyroid first, add a beta-blocker, and give potassium iodide for 7 to 10 days to reduce blood flow. Use propylthiouracil in the first trimester. Radioactive iodine worsens eye disease and is banned in pregnancy. Thyroid storm: beta-blocker, propylthiouracil, then iodine an hour later, and steroids; avoid aspirin. Hashimoto is the most common cause of hypothyroidism and predisposes to lymphoma. Subacute thyroiditis is painful after a viral illness: NSAIDs.
+? M A Graves patient with severe eye disease and a large goiter needs definitive treatment. What is best?
++ Total thyroidectomy
+- Radioactive iodine
+- Lobectomy
+- Lifelong propylthiouracil
+= Radioactive iodine can worsen orbitopathy. Total beats subtotal, which recurs.
+? D A patient with Hashimoto thyroiditis has a rapidly enlarging thyroid. What cancer do you suspect?
++ Primary thyroid lymphoma
+- Papillary cancer
+- Medullary cancer
+- Metastatic renal cancer
+= Do a core biopsy. Treatment is chemotherapy with or without radiation, not thyroidectomy.
+## Thyroidectomy complications
+Neck hematoma is the emergency: swelling, voice change and stridor within hours. Open the wound at the bedside at once, evacuate clot, then intubate and return to the operating room. Hypocalcemia is the most common problem after total thyroidectomy: tingling, Chvostek and Trousseau signs. A low postoperative PTH predicts it; give calcium and calcitriol, plus IV calcium gluconate if severe, and correct magnesium. One recurrent laryngeal nerve injury gives a hoarse voice; both can block the airway and need a tracheostomy. The external branch of the superior laryngeal nerve gives loss of high pitch. A devascularized parathyroid is minced and implanted in the sternocleidomastoid.
+? C Four hours after thyroidectomy a patient has neck swelling and stridor. What is the first step?
++ Open the incision at the bedside
+- CT of the neck
+- Racemic epinephrine
+- Transport to the operating room for exploration
+= Venous congestion swells the larynx, so intubation gets harder every minute. Release the clot first.
+? S The recurrent laryngeal nerve supplies every intrinsic laryngeal muscle except which?
++ Cricothyroid
+- Posterior cricoarytenoid
+- Lateral cricoarytenoid
+- Thyroarytenoid
+= The external superior laryngeal supplies the cricothyroid. A nonrecurrent right nerve goes with an aberrant right subclavian artery.
+## Primary hyperparathyroidism
+High or high-normal PTH with high calcium makes the diagnosis; check 24-hour urine calcium to exclude familial hypocalciuric hypercalcemia (clearance ratio under 0.01). One adenoma causes about 85 percent. Operate on all symptomatic patients, and on asymptomatic ones with age under 50, calcium over 1 mg/dL above normal, osteoporosis or vertebral fracture, stones, GFR under 60, or high urine calcium. Imaging (sestamibi, ultrasound, 4D CT) only localizes; it does not diagnose. In focused surgery, PTH should fall by 50 percent at 10 minutes. Hyperplasia needs 3.5-gland removal. A missing lower gland is usually in the thymus; a missing upper is in the tracheoesophageal groove.
+? D Calcium is 10.9, PTH is high-normal and 24-hour urine calcium is very low. What is the management?
++ No surgery
+- Parathyroidectomy
+- Cinacalcet for life
+- Thyroid lobectomy
+= Familial hypocalciuric hypercalcemia is a CASR mutation. It is benign and surgery does not fix it.
+? S During bilateral exploration, an inferior parathyroid cannot be found. Where do you look first?
++ Thymus
+- Carotid sheath
+- Tracheoesophageal groove
+- Inside the thyroid
+= Lower glands and thymus both come from the third pouch. Upper glands come from the fourth.
+? M PTH falls from 200 to 160 ten minutes after one adenoma is removed. What is next?
++ Continue exploring for another gland
+- Close; the drop is adequate
+- Remove the thyroid lobe
+- Repeat sestamibi in surgery
+= The Miami criterion is a drop of at least 50 percent from the highest baseline.
+? M Which asymptomatic patient with primary hyperparathyroidism meets criteria for surgery?
++ A 44-year-old with calcium 0.5 above normal
+- A 60-year-old with calcium 0.5 above normal and GFR 80
+- A 70-year-old with normal bone density and no stones
+- A 65-year-old with GFR 75
+= Age under 50 alone is enough.
+## Secondary and tertiary hyperparathyroidism, parathyroid cancer
+Secondary hyperparathyroidism is a response to kidney failure: low or normal calcium, high phosphate and high PTH. Treat with phosphate binders, vitamin D and cinacalcet; operate for bone pain, itching, calciphylaxis or PTH persistently over 800. Tertiary is glands that stay autonomous after a kidney transplant, with high calcium; do 3.5-gland parathyroidectomy. After surgery watch for hungry bone syndrome: low calcium, phosphate and magnesium with high alkaline phosphatase. Parathyroid cancer shows calcium over 14, very high PTH and a palpable neck mass. Remove it en bloc with the thyroid lobe without rupturing the capsule. Hypercalcemic crisis is treated with saline first, then calcitonin and a bisphosphonate.
+? D Calcium is 14.8, PTH is 1,100 and there is a firm neck mass. At surgery the gland is stuck to the thyroid. What do you do?
++ En bloc resection with the thyroid lobe
+- Shave the gland off the thyroid
+- Incisional biopsy and wait
+- Subtotal parathyroidectomy
+= Parathyroid cancer recurs if spilled. Death comes from hypercalcemia, not tumor bulk.
+? D After parathyroidectomy for renal disease, calcium and phosphate are both low. What is the diagnosis?
++ Hungry bone syndrome
+- Permanent hypoparathyroidism
+- Vitamin D toxicity
+- Tumor lysis
+= Phosphate separates them: it is high in hypoparathyroidism because PTH normally wastes it.
+## Adrenal incidentaloma and adrenal cancer
+Two questions: is it functional, and is it cancer? Test everyone with a 1 mg dexamethasone suppression test; add plasma metanephrines if the mass is over 10 Hounsfield units, and aldosterone-renin ratio if there is hypertension or low potassium. A homogeneous mass of 10 HU or less is a benign adenoma. Resect functional tumors and those over 4 cm or suspicious. Do not biopsy unless there is known cancer elsewhere, and only after excluding pheochromocytoma. Adrenocortical cancer is large, irregular and often makes cortisol plus androgens: open en bloc resection, then mitotane. The right adrenal vein is short and drains into the vena cava; the left drains into the left renal vein.
+? W A 3 cm adrenal mass measures 25 HU. What must be done before anything else?
++ Plasma free metanephrines
+- CT-guided biopsy
+- Laparoscopic adrenalectomy
+- PET scan
+= Biopsy or surgery on an unprepared pheochromocytoma can be fatal.
+? M A 9 cm irregular adrenal mass makes cortisol and testosterone. What is the operation?
++ Open en bloc adrenalectomy
+- Laparoscopic adrenalectomy
+- Partial adrenalectomy
+- Biopsy, then chemotherapy
+= Rupture spreads adrenocortical cancer. Mitotane follows for high-risk disease.
+## Functional adrenal tumors
+Pheochromocytoma: headache, sweating and palpitations with hypertension. Test plasma metanephrines, image, then alpha-block for 10 to 14 days with salt and fluids, adding a beta-blocker only afterward. Offer genetic testing to all. Primary aldosteronism: resistant hypertension with or without low potassium; aldosterone-renin ratio over 20 to 30, a confirmatory test, then adrenal vein sampling in most patients over 35. One side gets adrenalectomy, both sides get spironolactone. Cushing: screen with late-night salivary cortisol, 24-hour urine cortisol or dexamethasone. Low ACTH means adrenal; high ACTH means pituitary (suppresses with high dose) or ectopic (does not). Give steroids after adrenalectomy for cortisol excess, because the other gland is suppressed.
+? W Primary aldosteronism is confirmed in a 58-year-old. CT shows a 1 cm left nodule. What is next?
++ Adrenal vein sampling
+- Left adrenalectomy
+- Right adrenalectomy
+- Metyrosine
+= CT is wrong in a third or more. Patients under 35 with a clear adenoma can skip sampling.
+? D Cortisol is high and ACTH is low. Where is the source?
++ Adrenal gland
+- Pituitary
+- Small cell lung cancer
+- Bronchial carcinoid
+= Order adrenal CT. High ACTH points to the pituitary, the most common natural cause, or an ectopic tumor.
+? C Hypotension follows removal of a cortisol-secreting adenoma and does not respond to fluids. What do you give?
++ IV hydrocortisone
+- Phentolamine
+- Fludrocortisone only
+- Desmopressin
+= The other adrenal can stay suppressed for a year or more. Give stress doses and taper.
+## Multiple endocrine neoplasia
+MEN 1 (menin gene) is the three Ps: parathyroid hyperplasia, pancreatic or duodenal neuroendocrine tumors, and pituitary adenoma. Hyperparathyroidism is usually first and is treated before gastrinoma, because lowering calcium lowers gastrin. Remove 3.5 glands plus the cervical thymus. Pancreatic tumors are the leading cause of death. MEN 2A (RET) is medullary thyroid cancer, pheochromocytoma and hyperparathyroidism. MEN 2B is medullary cancer, pheochromocytoma, mucosal neuromas and marfanoid build, without hyperparathyroidism. In MEN 2, operate on the pheochromocytoma first. Medullary cancer is present in nearly all and is the main cause of death in MEN 2.
+? M A MEN 1 patient has hyperparathyroidism and gastrinoma. What is treated first?
++ Hyperparathyroidism
+- Gastrinoma
+- Pituitary adenoma
+- Thyroid
+= Normalizing calcium lowers gastrin and acid. In MEN 2, by contrast, the pheochromocytoma goes first.
+? D A tall, thin teenager has bumps on the tongue and a thyroid mass. Which syndrome?
++ MEN 2B
+- MEN 1
+- MEN 2A
+- Cowden syndrome
+= Mucosal neuromas are the clue. These medullary cancers are the most aggressive.
+## Thyroid goiter
+A goiter is an enlarged thyroid, diffuse or with many nodules. Worldwide iodine lack is the main cause; in the US it is multinodular change, Hashimoto or Graves. Ask about trouble lying flat, dysphagia, voice change and fast growth. Check TSH first, then ultrasound, and biopsy nodules by their own features. A large or substernal goiter needs CT without iodinated contrast if the TSH is low, since iodine can trigger hyperthyroidism (Jod-Basedow). Pemberton sign, facial flushing with raised arms, means thoracic inlet obstruction. Watch small, symptom-free goiters. Operate for compression, substernal growth, cancer concern or toxicity: total thyroidectomy for disease on both sides, lobectomy for one. Levothyroxine to shrink a goiter is not recommended.
+? D A woman with a large goiter gets a flushed face and distended neck veins when she raises both arms. What does this mean?
++ Thoracic inlet obstruction from substernal goiter
+- Thyroid storm
+- Carotid sinus hypersensitivity
+- Horner syndrome
+= Pemberton sign. Get a CT and plan thyroidectomy; most come out through the neck without sternotomy.
+? S A substernal goiter usually gets its blood supply from which vessel?
++ Inferior thyroid artery
+- Internal mammary artery
+- Thyroid ima artery from the aorta
+- Bronchial artery
+= It grew down from the neck and brought its neck supply along, so a cervical incision usually works.

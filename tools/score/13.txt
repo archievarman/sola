@@ -1,0 +1,141 @@
+# Breast
+## Breast mass and imaging
+Triple assessment is exam, imaging and core needle biopsy; all three must agree. Use ultrasound first under 30 and diagnostic mammogram plus ultrasound at 30 and over. BI-RADS: 0 needs more imaging, 1 and 2 routine, 3 recheck in 6 months (under 2 percent cancer), 4 and 5 biopsy, 6 known cancer. If imaging is suspicious and the core is benign, the results are discordant: excise. Simple cysts need nothing unless painful; aspirate, and biopsy if bloody or if it does not collapse. Screening for average risk begins at 40. Add yearly MRI for lifetime risk of 20 percent or more, BRCA carriers and chest radiation between ages 10 and 30.
+? W A mammogram is read as BI-RADS 5, but core biopsy shows normal breast tissue. What is next?
++ Excisional biopsy
+- Mammogram in 6 months
+- Reassurance
+- Fine needle aspiration
+= Imaging and pathology do not agree, so sample again. Never accept a discordant benign result.
+? W A 25-year-old has a new palpable breast lump. What is the first imaging test?
++ Ultrasound
+- Mammogram
+- MRI
+- Tomosynthesis
+= Dense tissue limits mammography in young women.
+? M Which woman needs yearly screening breast MRI?
++ Chest radiation at age 16 for lymphoma
+- Mother with breast cancer at 75
+- Dense breasts alone at age 50
+- Fibroadenoma at age 22
+= Start 8 years after radiation, not before 25. The other clear group is BRCA carriers.
+## Benign breast disease
+Fibroadenoma is the most common mass in young women: firm, smooth and mobile. Observe after core biopsy; excise if over about 2 to 3 cm, growing or painful. Phyllodes tumors grow quickly, look leaf-like and need wide excision; malignant ones need 1 cm margins, spread by blood to the lung and need no node surgery. Bloody single-duct discharge is most often an intraductal papilloma; work up with imaging, then excise the duct. Radial scar mimics cancer on mammogram. Fat necrosis follows trauma. Lactational mastitis is Staphylococcus aureus: antibiotics and keep feeding; aspirate abscesses repeatedly before opening them. Mastitis that does not clear needs a biopsy for inflammatory cancer.
+? M A rapidly growing 7 cm breast mass is a borderline phyllodes tumor. What is the treatment?
++ Wide excision without axillary surgery
+- Enucleation
+- Mastectomy with axillary dissection
+- Chemotherapy first
+= Aim for 1 cm margins in borderline and malignant tumors. They behave like sarcoma, so nodes are rarely involved.
+? D What is the most common cause of bloody nipple discharge?
++ Intraductal papilloma
+- Invasive ductal carcinoma
+- Duct ectasia
+- Prolactinoma
+= Cancer accounts for about 5 to 15 percent. Work up spontaneous, single-duct, bloody or clear discharge.
+? M A breastfeeding woman has a 3 cm breast abscess. What is the best treatment?
++ Ultrasound-guided aspiration, antibiotics and continued feeding
+- Incision and drainage and stop feeding
+- Antibiotics alone
+- Duct excision
+= Repeat aspiration as needed. Milk stasis from stopping makes it worse.
+## High-risk lesions
+Atypical ductal hyperplasia raises risk about fourfold and is upgraded to cancer in 10 to 20 percent when found on core biopsy, so excise it. Lobular carcinoma in situ is a marker, not a cancer: risk is about 1 percent a year in either breast, and it lacks E-cadherin. Classic LCIS that matches imaging can be observed; pleomorphic LCIS is excised with clear margins like DCIS. Flat epithelial atypia may be excised or watched. Offer risk reduction: tamoxifen before menopause, raloxifene or an aromatase inhibitor after, which cut hormone receptor-positive cancer by about half. Tamoxifen raises the risk of clots and endometrial cancer. Add yearly mammograms and consider MRI.
+? M Core biopsy of calcifications shows atypical ductal hyperplasia. What is next?
++ Surgical excision
+- Mammogram in 1 year
+- Mastectomy
+- Radiation
+= About 1 in 6 are upgraded to DCIS or invasive cancer. Then discuss tamoxifen.
+? S What does classic LCIS mean for the patient?
++ Higher cancer risk in both breasts
+- Cancer that needs negative margins
+- Cancer that needs radiation
+- Higher risk only at the biopsy site
+= Later cancers are more often ductal and can be on either side. Offer chemoprevention.
+## Ductal carcinoma in situ
+DCIS is cancer cells that have not crossed the basement membrane, usually found as clustered or branching calcifications. High grade and comedonecrosis raise recurrence risk. Treat with breast-conserving surgery and radiation, aiming for a 2 mm margin, or with mastectomy if it is multicentric or too large. Radiation halves local recurrence but does not change survival. Half of recurrences are invasive. Sentinel node biopsy is not needed for lumpectomy, but do it with mastectomy, because the breast will be gone if invasion is found. Endocrine therapy for 5 years lowers recurrence in estrogen receptor-positive disease. No chemotherapy is given.
+? S What margin is recommended after lumpectomy for pure DCIS with radiation?
++ 2 mm
+- No ink on tumor
+- 5 mm
+- 10 mm
+= No ink on tumor is the rule for invasive cancer, including invasive cancer with some DCIS.
+? M A woman is having a mastectomy for extensive DCIS. What about the axilla?
++ Sentinel lymph node biopsy
+- No axillary surgery
+- Axillary dissection
+- Axillary radiation
+= Invasion may be found on final pathology, and mapping is unreliable once the breast is removed.
+## Invasive breast cancer
+Ductal is most common; lobular loses E-cadherin, is often multifocal and hides on mammogram. Check ER, PR and HER2 on every cancer. Lumpectomy with radiation equals mastectomy for survival; the margin is no ink on tumor. Avoid lumpectomy in early pregnancy, prior chest radiation, multicentric disease or positive margins that cannot be cleared. Triple-negative or HER2-positive tumors over 2 cm or node positive get neoadjuvant therapy, which shows response and shrinks the tumor; give trastuzumab with pertuzumab for HER2 and check the heart. A 21-gene recurrence score guides chemotherapy in ER-positive disease. Endocrine therapy is tamoxifen before menopause and an aromatase inhibitor after, for 5 to 10 years.
+? M A 3 cm triple-negative, node-negative breast cancer. What is the best first treatment?
++ Neoadjuvant chemotherapy with pembrolizumab
+- Lumpectomy, then tamoxifen
+- Mastectomy without systemic therapy
+- Aromatase inhibitor
+= Response guides later therapy: residual disease gets capecitabine or more immunotherapy.
+? S What margin is adequate for invasive cancer after lumpectomy with whole-breast radiation?
++ No ink on tumor
+- 1 mm
+- 2 mm
+- 5 mm
+= Wider margins do not lower recurrence. Two mm applies to pure DCIS.
+? C Which heart problem is monitored during trastuzumab?
++ Reduced ejection fraction, usually reversible
+- Restrictive cardiomyopathy, permanent
+- Coronary vasospasm
+- Pericardial constriction
+= Echo before and every 3 months. Doxorubicin damage depends on dose and is permanent.
+? M A woman at 14 weeks of pregnancy has a 3 cm invasive breast cancer. What is safe now?
++ Surgery and chemotherapy
+- Radiation with abdominal shielding
+- Tamoxifen
+- Trastuzumab
+= Chemotherapy is safe after the first trimester. Radiation, endocrine therapy and trastuzumab wait until after birth. Map nodes with technetium, not blue dye.
+? M A new breast implant patient develops late fluid around a textured implant 9 years later. What test is needed?
++ Fluid cytology with CD30
+- Mammogram only
+- Bacterial culture only
+- Core biopsy of the nipple
+= Implant-associated anaplastic large cell lymphoma. Remove the implant and whole capsule.
+## The axilla
+Sentinel node biopsy stages clinically node-negative invasive cancer with less lymphedema than dissection. Selected women may skip it: postmenopausal, 50 or older, with a grade 1 to 2, ER-positive, HER2-negative cancer of 2 cm or less, a negative axillary ultrasound and lumpectomy with radiation. With one or two positive sentinel nodes, T1 to T2 cancer and lumpectomy with whole-breast radiation, no dissection is needed (ACOSOG Z0011). After mastectomy, nodal radiation can replace dissection (AMAROS). Three or more positive nodes, or disease left in nodes after neoadjuvant therapy, generally means dissection of levels I and II. Winging of the scapula is a long thoracic nerve injury; upper inner arm numbness is the intercostobrachial.
+? M A T1 cancer treated by lumpectomy and whole-breast radiation has two positive sentinel nodes. What is next?
++ No further axillary surgery
+- Levels I and II dissection
+- Levels I to III dissection
+- Repeat sentinel node biopsy
+= ACOSOG Z0011 found equal survival and recurrence at 10 years without dissection.
+? C After axillary dissection, weak arm adduction and internal rotation suggests injury to which nerve?
++ Thoracodorsal
+- Long thoracic
+- Intercostobrachial
+- Medial pectoral
+= It supplies latissimus dorsi. The long thoracic supplies serratus anterior and causes a winged scapula.
+? S Level II axillary nodes lie where?
++ Behind the pectoralis minor
+- Lateral to the pectoralis minor
+- Medial to the pectoralis minor
+- Between the pectoralis muscles
+= Level I is lateral, III is medial, and Rotter nodes lie between the pectorals.
+## Inflammatory, Paget, male and hereditary breast cancer
+Inflammatory cancer is rapid redness, warmth and peau d'orange over a third or more of the breast, from tumor in dermal lymphatics. Biopsy, stage, then give chemotherapy, modified radical mastectomy and radiation, in that order; no sentinel node, lumpectomy or immediate reconstruction. Paget disease is an eczema-like nipple rash with large pale cells in the epidermis; over 85 percent have underlying cancer, so do a punch biopsy and mammogram. Male breast cancer is usually ER positive and tied to BRCA2; treat with mastectomy, sentinel node and tamoxifen. BRCA1 gives triple-negative cancers and more ovarian cancer. Remove ovaries at 35 to 40 for BRCA1 and 40 to 45 for BRCA2.
+? M Biopsy confirms inflammatory breast cancer without metastases. What is the first treatment?
++ Systemic chemotherapy
+- Modified radical mastectomy
+- Radiation
+- Lumpectomy with sentinel node biopsy
+= Then modified radical mastectomy and radiation. It is T4d, so stage III at least.
+? D A woman has a scaly nipple rash that does not clear with steroid cream. What is next?
++ Punch biopsy and mammogram
+- Oral antifungal
+- Stronger steroid cream
+- Ductography
+= Paget disease starts on the nipple and spreads to the areola; eczema does the reverse.
+? S A male patient with breast cancer most likely carries a mutation in which gene?
++ BRCA2
+- BRCA1
+- TP53
+- PTEN
+= All men with breast cancer should have genetic testing. BRCA2 also raises prostate and pancreatic risk.

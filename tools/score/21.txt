@@ -1,0 +1,89 @@
+# Pediatric surgery
+## Vomiting in infancy
+Color and age sort it. Bilious vomiting in a newborn is malrotation with volvulus until proven otherwise: urgent upper GI series if stable, straight to surgery if sick. Ladd procedure: untwist counterclockwise, divide bands, widen the mesentery, remove the appendix, and place small bowel right and colon left. Duodenal atresia shows a double bubble, is tied to trisomy 21 and is repaired by duodenoduodenostomy. Nonbilious projectile vomiting at 3 to 6 weeks is pyloric stenosis: muscle over 3 to 4 mm thick and 15 to 17 mm long on ultrasound. Correct the hypochloremic alkalosis first (chloride at least 100, bicarbonate under 30), then do a pyloromyotomy.
+? M A 5-week-old with pyloric stenosis has chloride 84 and bicarbonate 36. What is next?
++ IV fluids to correct electrolytes
+- Laparoscopic pyloromyotomy today
+- Atropine and feeding
+- Upper GI series
+= Alkalosis causes apnea after anesthesia. This is a medical emergency, not a surgical one.
+? W A 4-day-old has bilious vomiting, a soft abdomen and stable vital signs. What test is first?
++ Upper GI contrast series
+- Abdominal ultrasound for pylorus
+- Contrast enema
+- CT
+= Look for the ligament of Treitz to the left of the spine. A corkscrew duodenum means volvulus.
+? D A newborn with Down syndrome has a double bubble and no distal gas. What is the diagnosis?
++ Duodenal atresia
+- Jejunal atresia
+- Malrotation
+- Meconium ileus
+= Check the heart before repair. Distal gas would raise concern for malrotation.
+## Neonatal bowel disease
+Necrotizing enterocolitis: a premature infant after starting feeds with distension and bloody stool; pneumatosis is diagnostic. Treat with bowel rest, antibiotics and serial films; free air or decline means surgery or a drain. Hirschsprung disease: no meconium by 48 hours, a tight rectum with explosive stool, and absent ganglion cells on suction rectal biopsy; do a pull-through. Enterocolitis is its most dangerous complication: washouts and antibiotics. Meconium ileus means cystic fibrosis: water-soluble enema first. Jejunoileal atresia is a vascular accident. Imperforate anus: look for VACTERL; a low lesion gets anoplasty and a high one gets a colostomy.
+? M A premature infant with necrotizing enterocolitis now has free air on film. What is next?
++ Laparotomy or peritoneal drain
+- Repeat film in 6 hours
+- Contrast enema
+- Continue antibiotics alone
+= Free air is the absolute indication. Drains are often used under 1,000 g.
+? W A newborn has not passed meconium in 48 hours. Which test confirms Hirschsprung disease?
++ Suction rectal biopsy
+- Contrast enema
+- Anorectal manometry
+- Colonoscopy
+= Look for no ganglion cells, thick nerves and absent calretinin. The enema shows the transition zone.
+## Congenital anomalies of chest and abdominal wall
+Tracheoesophageal fistula: type C (proximal atresia, distal fistula) is about 85 percent; the feeding tube coils and gas fills the stomach. Do an echo first, then right thoracotomy or scope repair. Congenital diaphragmatic hernia: usually left posterolateral (Bochdalek), with a scaphoid abdomen; intubate, avoid bag-mask, ventilate gently, treat pulmonary hypertension, and repair when stable, not urgently. Gastroschisis is to the right of the cord with no sac, few anomalies and cold fluid loss. Omphalocele is midline with a sac and frequent heart or chromosome defects. Thyroglossal duct cyst moves with the tongue: Sistrunk removes the central hyoid. Second branchial cleft cysts are the most common.
+? D A newborn has bowel protruding to the right of the cord without a covering sac. What is true?
++ Associated anomalies are uncommon except intestinal atresia
+- Cardiac defects are present in half
+- Trisomy 18 is likely
+- The liver is usually outside
+= Gastroschisis: cover, keep warm and reduce, with a silo if tight. Omphalocele has the other anomalies.
+? M A newborn with congenital diaphragmatic hernia has severe hypoxia. What is the priority?
++ Gentle ventilation
+- Emergency repair within 1 hour
+- Chest tube on the affected side
+- Bag-mask ventilation
+= Lung hypoplasia and pulmonary hypertension kill, not the bowel. Treat the pulmonary hypertension and use ECMO if this fails.
+? D A midline neck mass in a child rises with tongue protrusion. What operation prevents recurrence?
++ Excision with the central hyoid bone (Sistrunk)
+- Simple cyst excision through a small incision
+- Incision and drainage
+- Thyroid isthmusectomy
+= Confirm a normal thyroid by ultrasound first, since the cyst may hold the only thyroid tissue.
+## Childhood abdominal problems
+Intussusception: 6 months to 3 years, colicky pain, currant jelly stool, target sign on ultrasound. If there is no peritonitis, reduce with air or contrast enema; operate for failure, perforation or a lead point (Meckel is the most common). Inguinal hernia in infants is a patent processus vaginalis: repair soon by high ligation without mesh. Hydroceles are watched to age 1 to 2, and umbilical hernias to age 4 to 5. Undescended testis: orchiopexy at 6 to 18 months. Biliary atresia: conjugated jaundice after 2 weeks, HIDA without excretion; Kasai before 60 days. It is the leading reason for pediatric liver transplant. Swallowed button batteries in the esophagus come out at once.
+? M An 11-month-old has intussusception without peritonitis. What is the treatment?
++ Air or contrast enema reduction
+- Laparoscopic reduction
+- Bowel resection
+- Observation
+= About 85 percent succeed, and 10 percent recur, which can be reduced again. In adults, resect because a tumor is likely.
+? M A 5-week-old has conjugated hyperbilirubinemia and a HIDA scan without excretion. When should Kasai be done?
++ Before 60 days of age
+- At 6 months
+- After 1 year
+- Only if transplant fails
+= Drainage succeeds in most infants before 60 days and few after 90.
+## Pediatric tumors
+Neuroblastoma: usually adrenal, crosses the midline, irregular with calcification in a sick toddler; raised urine catecholamine products; raccoon eyes and opsoclonus. N-myc amplification and age over 18 months are bad signs. Wilms tumor: a well child with a smooth flank mass that rarely crosses the midline, linked to WAGR and Beckwith-Wiedemann; remove the kidney with nodes, avoid rupture, then give chemotherapy. Do not biopsy a resectable one, as spill raises the stage. Hepatoblastoma: under age 3 with high AFP; chemotherapy and resection. Rhabdomyosarcoma is the most common soft tissue sarcoma. Sacrococcygeal teratoma: remove with the coccyx.
+? D A sick 2-year-old has a calcified mass that crosses the midline and bruising around the eyes. What is it?
++ Neuroblastoma
+- Wilms tumor
+- Hepatoblastoma
+- Lymphoma
+= Send urine VMA and HVA and an MIBG scan. Wilms children look well and have a smooth mass.
+? M A 3-year-old has a resectable unilateral Wilms tumor. What should be avoided?
++ Preoperative biopsy
+- Radical nephrectomy
+- Lymph node sampling
+- Chest CT
+= Biopsy or spill makes it stage III, which adds radiation. Bilateral tumors get chemotherapy first.
+? S What is the most common solid abdominal tumor under age 2?
++ Neuroblastoma
+- Wilms tumor
+- Hepatoblastoma
+- Rhabdomyosarcoma
+= Wilms leads after age 2. Young infants with stage MS neuroblastoma can regress on their own.

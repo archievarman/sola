@@ -1,0 +1,123 @@
+# Biliary
+## Gallstones and cholecystitis
+Biliary colic is transient cystic duct obstruction: postprandial right upper quadrant pain that resolves within hours with normal labs. Acute cholecystitis is persistent obstruction, with fever, Murphy sign and leukocytosis. Ultrasound is first (stones, wall over 4 mm, pericholecystic fluid, sonographic Murphy sign); HIDA is the most sensitive test when ultrasound is unclear. Treat with laparoscopic cholecystectomy during the same admission, ideally within 72 hours, with a short course of antibiotics that stops after source control. Patients too sick for surgery get percutaneous or endoscopic drainage. Asymptomatic stones are left alone unless there is a porcelain gallbladder with mucosal calcification, sickle cell disease at other surgery, or a very large stone.
+? M A healthy 45-year-old has acute cholecystitis for 24 hours. What is the best treatment?
++ Laparoscopic cholecystectomy this admission
+- Antibiotics, then surgery in 6 weeks
+- Percutaneous cholecystostomy
+- ERCP with sphincterotomy
+= Early surgery has the same bile duct injury rate, shorter stay and fewer readmissions than delayed surgery.
+? W Ultrasound is unclear in suspected acute cholecystitis. Which test is most sensitive?
++ HIDA scan
+- MRCP
+- CT with contrast
+- Endoscopic ultrasound
+= Nonfilling of the gallbladder at 4 hours, or 30 minutes after morphine, means cystic duct obstruction.
+? S What are the three parts of the critical view of safety?
++ Hepatocystic triangle cleared, lower gallbladder off the liver, only two structures entering
+- Common duct seen, cystic duct clipped, cystic artery divided
+- Cystic duct seen, cholangiogram done, common hepatic duct exposed
+- Gallbladder retracted, portal vein seen, right hepatic artery exposed
+= If you cannot get this view, bail out: subtotal cholecystectomy, cholangiogram, or call for help.
+? D An ICU patient on day 10 of parenteral nutrition has fever and a thick gallbladder without stones. What is the treatment if unstable?
++ Percutaneous cholecystostomy
+- Ursodeoxycholic acid
+- Cholecystokinin infusion
+- Open cholecystectomy at bedside
+= This is acalculous cholecystitis, from stasis and ischemia. It gangrenes and perforates more often than stone disease.
+## Choledocholithiasis and cholangitis
+Common duct stones cause jaundice, dark urine and a cholestatic pattern. Predict them: a stone seen on ultrasound, cholangitis, or bilirubin over 4 with a dilated duct makes the risk high, so go to ERCP. Intermediate risk gets MRCP, EUS or an intraoperative cholangiogram. Low risk goes straight to cholecystectomy. Cholangitis is infection behind the obstruction: Charcot triad (fever, jaundice, right upper quadrant pain), plus hypotension and confusion for Reynolds pentad. Treat with fluids, antibiotics and ERCP drainage, urgently if severe. If ERCP fails, use percutaneous transhepatic drainage. Take the gallbladder out during the same admission. After Roux-en-Y bypass, standard ERCP cannot reach the ampulla; use laparoscopic duct exploration or laparoscopy-assisted ERCP.
+? W A patient with gallstones has bilirubin 2.2 and a 7 mm common duct. No duct stone is seen. What is next?
++ MRCP or intraoperative cholangiogram
+- ERCP with sphincterotomy
+- Percutaneous cholangiogram
+- HIDA scan
+= Intermediate risk needs a low-risk imaging test. Save ERCP, with its pancreatitis risk, for likely stones.
+? S What is the most common organism in cholangitis?
++ Escherichia coli
+- Enterococcus faecalis
+- Bacteroides fragilis
+- Pseudomonas aeruginosa
+= E. coli, then Klebsiella. Add enterococcal and anaerobic cover when there is a biliary-enteric anastomosis or stent.
+? M A duct stone is found on cholangiogram during cholecystectomy in a patient with prior gastric bypass. What is best?
++ Laparoscopic common duct exploration now
+- Finish and send for standard ERCP
+- Leave the stone and observe
+- Convert to hepaticojejunostomy
+= The long Roux limb blocks a standard scope. A transcystic approach suits small distal stones; choledochotomy suits larger ones in a duct over 7 to 8 mm.
+## Bile duct injury
+The classic mistake is taking the common duct for the cystic duct during laparoscopic cholecystectomy. If recognized in the operating room, stop, drain and call or transfer to a hepatobiliary surgeon. Small sharp partial injuries can be repaired over a T-tube; transections need a Roux-en-Y hepaticojejunostomy. Later presentation is pain, fever, bile in a drain or rising bilirubin in the first week. Order ultrasound or CT for a biloma, drain it, then do ERCP to define and stent the leak; use PTC if the duct is transected. CT angiography looks for right hepatic artery injury. Repair is early (within 72 hours) or delayed to 6 to 8 weeks once sepsis settles.
+? D Five days after laparoscopic cholecystectomy a patient has fever and a right upper quadrant fluid collection. After draining bile, what is next?
++ ERCP with stent
+- Immediate hepaticojejunostomy
+- Repeat laparoscopy with clips
+- HIDA scan in 2 weeks
+= A cystic duct stump leak is the most common source. A stent lowers duct pressure, and most leaks close.
+? M You transect the common bile duct and have no hepatobiliary experience. What do you do?
++ Place a drain and transfer
+- Primary end-to-end repair
+- Ligate the duct and close
+- Choledochoduodenostomy
+= The first repair by an experienced surgeon has the best result. Failed repairs make strictures and cirrhosis more likely.
+## Choledochal cyst
+These are congenital bile duct dilations tied to an abnormal pancreaticobiliary junction that lets pancreatic juice reflux into the duct. The triad of pain, jaundice and a mass is uncommon; adults usually have cholangitis or pancreatitis. MRCP is the best test. Type I (fusiform extrahepatic) is the most common. Because of cholangiocarcinoma risk, types I and IV are treated by complete cyst excision, cholecystectomy and Roux-en-Y hepaticojejunostomy; draining the cyst into bowel is wrong because the cancer risk remains. Type II is a diverticulum and is simply excised. Type III (choledochocele) gets endoscopic sphincterotomy. Type V is Caroli disease, treated with resection if localized or liver transplant if diffuse.
+? M What is the treatment of a type I choledochal cyst?
++ Cyst excision with Roux-en-Y hepaticojejunostomy
+- Cyst drainage into the duodenum with cholecystectomy
+- Endoscopic sphincterotomy
+- Annual MRCP surveillance
+= Leave no cyst wall behind, because retained mucosa can become cholangiocarcinoma.
+? S Choledochal cysts are most strongly linked to which anatomy?
++ Long common pancreaticobiliary channel
+- Pancreas divisum
+- Replaced right hepatic artery
+- Annular pancreas
+= Reflux of pancreatic enzymes injures the duct wall, causing both dilation and cancer.
+## Gallbladder polyps and cancer
+Gallbladder cancer is usually adenocarcinoma in an older woman with stones, and it is often found by accident after cholecystectomy. Risks are large stones over 3 cm, polyps over 1 cm, selective mucosal calcification, primary sclerosing cholangitis and an abnormal pancreaticobiliary junction. Depth decides treatment. T1a (lamina propria) is cured by simple cholecystectomy with a negative cystic duct margin. T1b (muscularis) and deeper need re-resection: liver segments IVb and V plus portal lymph nodes, after staging. Do not resect the bile duct unless the cystic duct margin is positive. If cancer is suspected before surgery, do an open or carefully planned extended resection without spilling bile.
+? M Pathology after cholecystectomy shows cancer invading the muscularis (T1b). What is next?
++ Resect segments IVb and V with portal nodes
+- Observation
+- Resect the common bile duct only
+- Radiation alone
+= Simple cholecystectomy cures only T1a. T1b and up needs an extended cholecystectomy.
+? M A 12 mm gallbladder polyp is found on ultrasound. What do you recommend?
++ Cholecystectomy
+- Repeat ultrasound in 1 year
+- Endoscopic ultrasound biopsy
+- No follow-up
+= Remove polyps of 10 mm or more, symptomatic polyps, and smaller ones in primary sclerosing cholangitis.
+## Cholangiocarcinoma and PSC
+Cholangiocarcinoma causes painless jaundice when perihilar (Klatskin, the most common site) or distal, and a liver mass when intrahepatic. Risks are primary sclerosing cholangitis, choledochal cysts and liver flukes. Get MRCP or CT before stenting, then ERCP brushings and CA 19-9. Distal tumors need a pancreaticoduodenectomy; perihilar tumors need bile duct resection with hepatectomy and usually the caudate lobe. Unresectable early perihilar disease, especially with PSC, may be treated with chemoradiation and liver transplant at selected centers. PSC itself shows a beaded duct on MRCP, is tied to ulcerative colitis, and is treated by stenting dominant strictures and finally by transplant. Give PSC patients with colitis yearly colonoscopy.
+? D A man with ulcerative colitis has pruritus and beaded bile ducts on MRCP. What is the only definitive treatment?
++ Liver transplantation
+- Total proctocolectomy
+- Ursodeoxycholic acid
+- Hepaticojejunostomy
+= Colectomy does not change the course of PSC. A new dominant stricture is cholangiocarcinoma until proven otherwise.
+? M What operation treats a resectable distal cholangiocarcinoma?
++ Pancreaticoduodenectomy
+- Bile duct excision alone
+- Right hepatectomy
+- Total pancreatectomy
+= Treat it like a periampullary cancer. Hilar tumors need liver resection instead.
+? M A CT shows a possible hilar cholangiocarcinoma with jaundice. What should happen before ERCP stenting?
++ High-quality MRCP or CT to define extent
+- Diagnostic laparoscopy
+- Percutaneous biopsy of the hilum
+- Trial of chemotherapy
+= Stents cause inflammation that hides the tumor margin. Transperitoneal biopsy can seed and rules out transplant.
+## Biliary dyskinesia and gallstone ileus
+Biliary dyskinesia is typical biliary pain with a normal ultrasound, labs and endoscopy, and a gallbladder ejection fraction under 35 to 40 percent on CCK-HIDA; cholecystectomy helps selected patients with classic pain. Gallstone ileus is a mechanical obstruction from a stone that eroded into the duodenum. Rigler triad is bowel obstruction, pneumobilia and an ectopic stone, and the usual patient is an older woman with intermittent obstruction. Operate: enterolithotomy through a proximal enterotomy, and run the bowel for other stones. Leave the fistula alone in frail patients; most close or never cause trouble. Sphincter of Oddi dysfunction with abnormal labs and a dilated duct responds to sphincterotomy.
+? M A frail 82-year-old has gallstone ileus. What is the best operation?
++ Enterolithotomy alone
+- Enterolithotomy, cholecystectomy and fistula closure
+- Bowel resection with ileostomy
+- ERCP with stone extraction
+= The one-stage procedure has higher mortality and is kept for fit, stable patients.
+? W Classic biliary pain with a normal ultrasound, labs and endoscopy. Which test is next?
++ HIDA with cholecystokinin
+- MRCP with secretin
+- CT with contrast
+- ERCP with manometry
+= An ejection fraction below 35 to 40 percent supports cholecystectomy.

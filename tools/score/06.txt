@@ -1,0 +1,43 @@
+# Spleen
+## Blood disorders and splenectomy
+Immune thrombocytopenia is a diagnosis of exclusion. Treat adults with platelets under 30,000 or bleeding with steroids first, adding IVIG when speed matters. Second-line choices are thrombopoietin agonists, rituximab or splenectomy, ideally after 12 months; a good steroid response and younger age predict success. Hereditary spherocytosis (spectrin or ankyrin defect) is the most common congenital hemolytic anemia treated by splenectomy; wait until about age 6 and check for gallstones. TTP is treated with plasma exchange, not platelets. Failure after splenectomy suggests an accessory spleen, most often at the hilum: no Howell-Jolly bodies on the smear is the clue. Postoperatively watch for portal vein thrombosis and pancreatic tail leak.
+? M Platelets are 12,000 on the day of splenectomy for immune thrombocytopenia. When should platelets be given?
++ After the splenic artery is clamped
+- The night before surgery
+- At skin incision
+- Never during surgery
+= Platelets given earlier are destroyed in the spleen.
+? D Immune thrombocytopenia recurs 2 years after splenectomy. The smear has no Howell-Jolly bodies. What is the cause?
++ Accessory spleen
+- Aplastic anemia
+- Steroid resistance
+- Laboratory clumping
+= Splenic tissue is still filtering red cells. Find it with a heat-damaged red cell scan.
+? D Fever, confusion, low platelets, hemolysis and kidney injury. What is the first treatment?
++ Plasma exchange
+- Platelet transfusion
+- Splenectomy
+- Heparin
+= TTP is caused by low ADAMTS13. Platelets can feed the microthrombi.
+## Overwhelming postsplenectomy infection
+Loss of splenic marginal zone B cells, IgM and opsonins leaves patients open to encapsulated bacteria, chiefly Streptococcus pneumoniae, then Haemophilus influenzae type b and Neisseria meningitidis. The risk is lifelong but highest in children, in the first 2 to 3 years, and after splenectomy for blood disorders rather than trauma. It begins like flu and can kill within a day, so any fever needs immediate antibiotics (ceftriaxone, plus vancomycin). Vaccinate against all three at least 2 weeks before elective splenectomy, or about 2 weeks after emergency splenectomy (or before discharge if follow-up is doubtful). Young children get daily penicillin. Also warn about dog bites (Capnocytophaga) and Babesia.
+? M When should vaccines be given for an elective splenectomy?
++ At least 2 weeks before surgery
+- On the day of surgery
+- 3 months after surgery
+- Only if infection occurs
+= The spleen helps build the response. After emergency splenectomy, wait about 2 weeks or give before discharge.
+? S Which organism most often causes overwhelming postsplenectomy infection?
++ Streptococcus pneumoniae
+- Neisseria meningitidis
+- Haemophilus influenzae
+- Staphylococcus aureus
+= The spleen clears opsonized encapsulated bacteria. Pneumococcus causes over half of cases.
+## Splenic cysts, abscess and aneurysm
+Splenic abscess presents with fever and left upper quadrant pain, usually from endocarditis or another bloodstream source. A single, unilocular abscess can be drained percutaneously; multiple or complex abscesses need splenectomy. Pseudocysts follow trauma and lack an epithelial lining; treat only if symptomatic. Splenic artery aneurysm is the most common visceral aneurysm, seen in women, pregnancy and portal hypertension. Treat it when 3 cm or larger, symptomatic, or at any size in pregnancy or women who may become pregnant, because rupture in pregnancy kills most mothers and fetuses. Coil embolization is the usual treatment. Rupture can pause in the lesser sac before free bleeding, the double rupture sign.
+? M A 28-year-old woman who wants children has a 1.8 cm splenic artery aneurysm. What do you advise?
++ Treat it now
+- Repeat CT in 1 year
+- Treat only at 3 cm
+- Splenectomy alone after delivery
+= Pregnancy changes the threshold: rupture carries very high maternal and fetal mortality.

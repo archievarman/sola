@@ -1,0 +1,143 @@
+# Vascular
+## Abdominal aortic aneurysm
+An aorta over 3 cm is an aneurysm; smoking is the strongest risk factor, and diabetes is protective. Screen men aged 65 to 75 who have ever smoked with one ultrasound. Repair at 5.5 cm in men and 5.0 cm in women, for growth over 0.5 cm in 6 months, or for symptoms. EVAR has lower early mortality but more later procedures; it needs a neck about 10 to 15 mm long and lifelong imaging. Endoleaks: I (seal zone) and III (graft defect) need treatment, II (lumbar or inferior mesenteric) is watched unless the sac grows. Rupture: pain, hypotension and a pulsatile mass; allow a low pressure and go to endovascular repair when possible. Later GI bleeding is an aortoenteric fistula.
+? M A 68-year-old man has a 5.7 cm asymptomatic infrarenal aneurysm. What do you recommend?
++ Elective repair
+- Ultrasound every 6 months
+- CT in 1 year
+- Beta-blocker therapy alone
+= Small aneurysm trials showed no benefit to repair under 5.5 cm in men. Women rupture at smaller sizes, so use 5.0.
+? D After EVAR, contrast fills the sac from the proximal attachment site. What is it and what do you do?
++ Type I endoleak; treat it now
+- Type II endoleak; observe
+- Type III endoleak; observe
+- Type IV endoleak; treat it now
+= High pressure enters the sac, so rupture risk stays. Extend with a cuff.
+? D A man had an open aortic graft 6 years ago and now has a small upper GI bleed. What is most urgent?
++ CT angiography for aortoenteric fistula
+- Outpatient colonoscopy
+- H. pylori testing
+- Capsule endoscopy
+= The small herald bleed comes before a massive one. The usual site is the third or fourth part of the duodenum.
+## Aortic dissection
+Tearing chest or back pain with pulse or pressure differences suggests dissection; hypertension is the main risk, then Marfan and bicuspid valve. CT angiography is the test, or transesophageal echo if unstable. Start IV esmolol for a heart rate under 60 before any vasodilator, then lower systolic pressure to 100 to 120. Stanford A involves the ascending aorta and goes to emergency surgery because of tamponade, coronary occlusion and aortic regurgitation. Stanford B is treated medically unless complicated by rupture, malperfusion, uncontrolled pain or pressure, or rapid growth; then place an endograft over the entry tear (TEVAR). Uncomplicated type B with high-risk features may benefit from delayed TEVAR.
+? M A type B dissection causes a cold leg and abdominal pain with rising lactate. What is best?
++ TEVAR covering the entry tear
+- Esmolol only
+- Open ascending repair
+- Heparin
+= Malperfusion makes it complicated. Closing the entry tear reopens the true lumen.
+? M Which drug is given first for aortic dissection?
++ Esmolol
+- Nitroprusside
+- Hydralazine
+- Nicardipine
+= Vasodilators alone cause reflex tachycardia and raise wall stress.
+## Carotid disease
+Carotid plaque causes contralateral weakness and ipsilateral vision loss (amaurosis fugax). Duplex is first; a peak systolic velocity over 230 cm/s suggests 70 percent or more. Everyone gets an antiplatelet drug, a statin and pressure control. Operate for symptomatic stenosis of 50 percent or more (greatest benefit at 70 to 99), ideally within 2 weeks of a TIA or small stroke, and for selected asymptomatic stenosis of 70 percent or more with a surgical risk under 3 percent. Endarterectomy has fewer strokes in patients over 70; stenting suits a hostile neck or high heart risk. Do not operate on a fully occluded artery. A new deficit after surgery means thrombosis until duplex or reexploration shows otherwise.
+? M A woman had a small stroke 4 days ago with 80 percent ipsilateral stenosis. When should endarterectomy be done?
++ Within 2 weeks
+- After 6 weeks
+- After 3 months
+- Only if it recurs
+= The risk of another stroke is highest early. Wait only for large strokes or hemorrhage.
+? C After endarterectomy the tongue deviates toward the side of surgery. Which nerve is injured?
++ Hypoglossal
+- Vagus
+- Marginal mandibular
+- Glossopharyngeal
+= The vagus is the most commonly injured overall and causes hoarseness.
+? C Four days after endarterectomy a patient has severe headache, high blood pressure and a seizure. What is this?
++ Cerebral hyperperfusion syndrome
+- Carotid thrombosis
+- Migraine
+- Baroreceptor failure with hypotension
+= Lost autoregulation in a previously underfilled brain. Lower the pressure to prevent hemorrhage.
+## Acute limb ischemia
+Six Ps: pain, pallor, no pulse, paresthesia, paralysis, cold. Embolus (atrial fibrillation) is sudden with normal opposite pulses; thrombosis occurs on chronic disease. Give heparin at once. Rutherford I is viable: image and plan. IIa (minimal sensory loss) is threatened: urgent. IIb (sensory loss beyond the toes with weakness) needs revascularization immediately. III (fixed paralysis, no venous signal) is irreversible: amputate. The common femoral bifurcation is the most frequent embolic site. Use embolectomy for emboli and catheter thrombolysis for recent thrombosis in viable limbs. Add fasciotomy after about 6 hours of ischemia. Watch for high potassium, acidosis and myoglobin when flow returns.
+? M A man in atrial fibrillation has a cold leg with numbness to the ankle and mild weakness. What is next after heparin?
++ Emergency embolectomy
+- Catheter thrombolysis over 24 hours
+- Outpatient angiogram
+- Primary amputation
+= Rutherford IIb: weakness means minutes to hours. Lysis is too slow.
+? D After revascularization the calf is tense and pain rises with passive toe movement. What is next?
++ Four-compartment fasciotomy
+- Leg elevation and ice
+- Duplex ultrasound
+- Repeat angiogram
+= Pulses can stay normal. Measure if unclear: a delta pressure under 30 mmHg is diagnostic.
+? S Compartment syndrome with numbness in the first web space affects which compartment?
++ Anterior
+- Lateral
+- Superficial posterior
+- Deep posterior
+= The deep peroneal nerve runs there. The anterior compartment is the most often involved.
+## Peripheral artery disease
+Ankle-brachial index: normal 1.0 to 1.4, claudication 0.4 to 0.9, rest pain under 0.4. Over 1.4 means calcified vessels (diabetes, kidney failure), so use toe pressures. Claudication is pain one joint below the lesion: treat with smoking cessation, statin, antiplatelet, supervised walking and cilostazol (not in heart failure). It rarely leads to amputation. Rest pain, ulcers or gangrene is chronic limb-threatening ischemia and needs revascularization. A single good segment of great saphenous vein gives the best bypass below the knee. Leriche syndrome: buttock claudication, impotence and no femoral pulses. Endovascular suits short lesions; common femoral disease gets endarterectomy.
+? M A smoker has calf pain after three blocks and an index of 0.7. What is first-line treatment?
++ Supervised exercise and medical therapy
+- Femoral-popliteal bypass
+- Superficial femoral stent
+- Warfarin
+= Exercise can double walking distance. Most claudicants never lose a limb.
+? S Which conduit has the best patency for a below-knee bypass?
++ Autologous great saphenous vein
+- PTFE graft
+- Cryopreserved vein
+- Dacron graft
+= BEST-CLI supports vein bypass first in limb-threatening ischemia when a good vein is available.
+? C A vein bypass fails 9 months after surgery. What is the likely cause?
++ Intimal hyperplasia
+- Technical error
+- New atherosclerosis
+- Graft infection
+= Under 30 days is technical, 1 month to 2 years is intimal hyperplasia, later is atherosclerosis.
+## Peripheral and visceral aneurysms and other arterial disease
+Popliteal aneurysm is the most common peripheral aneurysm; half are bilateral and about a third to half have an aortic aneurysm, so look. They clot and embolize more than they rupture. Repair at 2 cm, or smaller with thrombus or symptoms, using vein bypass with exclusion. A femoral pseudoaneurysm after catheterization is treated with ultrasound-guided thrombin; operate for infection, skin compromise or rapid growth. Fibromuscular dysplasia shows a string of beads in the renal artery of a young woman: angioplasty without a stent. Buerger disease strikes young smokers: stop tobacco. Takayasu causes arm claudication in young women. Subclavian steal is reversed vertebral flow with arm exercise.
+? W A man has a 2.5 cm popliteal aneurysm. What else must be checked?
++ The other leg and the abdominal aorta
+- The carotid and vertebral arteries
+- The renal arteries
+- The brain
+= Half are bilateral. Thrombosis, not rupture, is the threat.
+? M A 30-year-old woman has resistant hypertension and a beaded renal artery. What is the treatment?
++ Balloon angioplasty alone
+- Angioplasty with stent
+- Aortorenal bypass
+- Nephrectomy
+= Fibromuscular dysplasia responds very well to angioplasty. Atherosclerotic lesions are at the origin and get medical care first.
+? M A stable 3 cm femoral pseudoaneurysm follows cardiac catheterization. What is the first choice?
++ Ultrasound-guided thrombin injection
+- Open repair
+- Covered stent
+- Observation with heparin
+= It works in over 95 percent when the neck is narrow. Those under 2 cm often clot on their own.
+## Venous disease and thromboembolism
+Virchow triad drives clots: stasis, injury and hypercoagulability. Duplex confirms DVT. Treat with a direct oral anticoagulant for 3 months if provoked and longer if unprovoked or with cancer; use heparin in pregnancy and warfarin in antiphospholipid syndrome. Factor V Leiden is the most common inherited cause. Use a filter only when anticoagulation is contraindicated or has failed. Phlegmasia cerulea dolens threatens the limb: heparin plus catheter thrombectomy. May-Thurner compresses the left iliac vein. Varicose veins with reflux over 0.5 seconds get endovenous ablation. Venous ulcers sit over the medial ankle: compression heals them. Superficial clot of 5 cm or more gets 45 days of fondaparinux.
+? M A patient has a proximal DVT 1 day after a craniotomy for hemorrhage. What is best?
++ Retrievable vena cava filter
+- Apixaban
+- Aspirin
+- Observation with repeat duplex
+= Absolute contraindication to anticoagulation is the clear indication. Remove it once anticoagulation is safe.
+? M A shallow ulcer above the medial malleolus with brown skin and normal pulses. What heals it?
++ Compression therapy
+- Antibiotics
+- Skin graft first
+- Arterial bypass
+= Check the ankle-brachial index first; avoid full compression under 0.5. Ablate refluxing veins to prevent recurrence.
+## Dialysis access and thoracic outlet
+Fistula first: use the nondominant arm, start distal (radiocephalic), then brachiocephalic, then transposed brachiobasilic, then graft. The rule of 6s for maturity: flow 600 mL per minute, diameter 6 mm, depth under 6 mm at 6 weeks. The usual cause of failure is venous outflow stenosis from intimal hyperplasia, treated with angioplasty. Steal gives a cold painful hand relieved by compressing the fistula: DRIL preserves access. Avoid subclavian catheters. Thoracic outlet syndrome is neurogenic in over 90 percent (ulnar symptoms, start with therapy). Venous type is effort thrombosis (Paget-Schroetter): thrombolysis, then first rib resection. Arterial type goes with a cervical rib.
+? D A hand is painful, cold and numb after a brachiocephalic fistula, better when the fistula is compressed. What is this?
++ Steal syndrome
+- Venous hypertension
+- Carpal tunnel syndrome
+- Ischemic monomelic neuropathy
+= Monomelic neuropathy starts right after surgery with nerve loss and a warm hand, and needs immediate ligation.
+? M A swimmer has sudden arm swelling from subclavian vein thrombosis. What is the best treatment?
++ Thrombolysis, then first rib resection
+- Anticoagulation alone for life
+- Venous stent
+- Vein ligation
+= Paget-Schroetter is compression at the first rib. Stents crush there unless the rib is removed.

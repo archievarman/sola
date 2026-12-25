@@ -1,0 +1,141 @@
+# Large intestine
+## Appendicitis
+Obstruction of the lumen leads to vague periumbilical pain that moves to the right lower quadrant, with anorexia and low fever. Use ultrasound first in children and pregnancy (then MRI) and CT in other adults. Uncomplicated appendicitis is treated by laparoscopic appendectomy within 24 hours. Antibiotics alone are a reasonable choice, but about 30 to 40 percent need appendectomy within a few years, and an appendicolith makes failure more likely. Perforation with a contained abscess gets antibiotics and percutaneous drainage; interval appendectomy and colonoscopy are considered in patients over 40 because of cancer risk. Diffuse peritonitis needs surgery. If the appendix is normal, look for other causes and usually remove it.
+? M A pregnant woman at 20 weeks has right lower quadrant pain and an unclear ultrasound. What is next?
++ MRI without gadolinium
+- CT with contrast
+- Observation until delivery
+- Diagnostic colonoscopy
+= Fetal loss rises sharply with perforation, so diagnose fast and operate laparoscopically in any trimester.
+? M A stable patient has 7 days of pain and a 5 cm periappendiceal abscess. What is the best treatment?
++ Percutaneous drainage and antibiotics
+- Immediate right colectomy
+- Immediate appendectomy
+- Antibiotics for 6 weeks without drainage
+= Operating into a phlegmon risks a larger resection. Adults over 40 then need a colonoscopy.
+? M Which finding makes antibiotics alone most likely to fail in appendicitis?
++ Appendicolith
+- White count of 14,000
+- Age under 30
+- Appendix 8 mm wide
+= In the CODA trial, an appendicolith raised both complications and early appendectomy.
+## Diverticulitis
+Most disease is in the sigmoid. CT with contrast stages it by Hinchey: I pericolic abscess, II pelvic abscess, III purulent peritonitis, IV fecal peritonitis. Selected healthy patients with uncomplicated disease can be managed without antibiotics. Drain abscesses over about 3 to 4 cm percutaneously. Peritonitis needs surgery: sigmoid resection with primary anastomosis, with or without a diverting ileostomy, in stable patients, and Hartmann in unstable ones. Resect down to the upper rectum where the taeniae join. Offer elective resection for fistula, stricture, after an abscess, or for repeated attacks that harm quality of life, not by counting episodes. Do a colonoscopy 6 to 8 weeks later if it is not up to date.
+? M A stable patient has diverticulitis with a 5 cm pelvic abscess. What is the treatment?
++ Percutaneous drainage and antibiotics
+- Hartmann procedure
+- Laparoscopic lavage
+- Outpatient oral antibiotics
+= Hinchey II. Drainage turns an emergency operation into an elective one.
+? S What is the correct distal margin in a sigmoid resection for diverticulitis?
++ Upper rectum, where the taeniae coalesce
+- Distal sigmoid above the inflammation
+- 2 cm below the last diverticulum
+- Peritoneal reflection
+= Leaving distal sigmoid is the main cause of recurrence. The proximal margin is soft, normal colon.
+? D Recurrent urinary infections and air in the urine in a man with diverticulitis. Which test is best?
++ CT of the abdomen and pelvis
+- Cystoscopy
+- Barium enema
+- Voiding cystourethrogram
+= Colovesical fistula: CT shows air in the bladder. Colonoscopy then excludes cancer.
+## Colon cancer
+Right-sided cancers bleed and cause anemia; left-sided ones obstruct. Average-risk screening starts at 45. Workup is full colonoscopy with biopsy, CEA, CT of the chest, abdomen and pelvis, and mismatch repair testing on every tumor. Resect with 5 cm margins and at least 12 nodes, tying the feeding vessel at its origin. Stage III (any positive node) gets adjuvant FOLFOX or CAPOX for 3 to 6 months. Stage II gets it only for high-risk features (T4, perforation, obstruction, few nodes); mismatch repair deficient stage II does not benefit from fluorouracil. Immunotherapy works very well in deficient tumors. For obstructing left cancer, resect or stent as a bridge. Follow with CEA, CT and colonoscopy at 1 year.
+? M Colectomy pathology shows T3N1 colon cancer. What is next?
++ Adjuvant FOLFOX or CAPOX
+- Observation with CEA
+- Pelvic radiation
+- Cetuximab alone
+= Any positive node is stage III. Low-risk disease (T1-3N1) can stop at 3 months of CAPOX.
+? S How many lymph nodes are needed to stage colon cancer properly?
++ 12
+- 8
+- 16
+- 20
+= Fewer than 12 nodes is itself a high-risk feature in stage II.
+? M A cancer sits in the cecum. Which vessels are ligated in a right hemicolectomy?
++ Ileocolic, right colic and right branch of the middle colic
+- Ileocolic and inferior mesenteric
+- Middle colic trunk and left colic
+- Right colic and sigmoid
+= An extended right colectomy takes the whole middle colic, for hepatic flexure and transverse tumors.
+? S A stage II colon cancer is mismatch repair deficient. What does this mean for treatment?
++ Fluorouracil alone gives no benefit
+- FOLFOX is mandatory
+- Radiation is needed
+- Cetuximab is preferred
+= These tumors have a good prognosis at stage II. In advanced disease they respond to immunotherapy.
+? C CEA rises 18 months after colectomy for stage III colon cancer. What is next?
++ CT scan and colonoscopy
+- Restart FOLFOX
+- Exploratory laparotomy
+- Repeat CEA in 1 year
+= Isolated liver or lung recurrence can be cured by resection. Confirm the rise first, and use PET if CT is negative.
+## Polyps and hereditary syndromes
+Villous features, size over 1 cm and high-grade dysplasia raise cancer risk. A malignant polyp is cured by polypectomy if the margin is at least 1 mm, it is well or moderately differentiated, and there is no lymphovascular invasion or deep submucosal (sm3) spread; otherwise resect. Repeat colonoscopy in 3 years for an adenoma of 10 mm or larger, villous features, high-grade dysplasia or 5 to 10 adenomas; 7 to 10 years for 1 to 2 small ones. FAP (APC) needs colectomy by the late teens or early 20s and duodenal surveillance. Lynch (MLH1, MSH2, MSH6, PMS2) needs colonoscopy every 1 to 2 years from age 20 to 25, and endometrial and ovarian risk reduction. Peutz-Jeghers is STK11.
+? M A pedunculated polyp contains well-differentiated cancer in the head with a 3 mm margin and no lymphovascular invasion. What is next?
++ Surveillance colonoscopy
+- Segmental colectomy
+- Adjuvant chemotherapy
+- Total colectomy
+= Clear margin, good grade and no vessel invasion make node risk under 1 percent.
+? D Which cancer is the most common outside the colon in Lynch syndrome?
++ Endometrial
+- Gastric
+- Pancreatic
+- Breast
+= Offer hysterectomy with oophorectomy after childbearing. After colectomy in FAP, by contrast, duodenal cancer is a leading killer.
+? D A patient has pigmented lips, hamartomatous polyps and intussusception. Which gene is involved?
++ STK11
+- PTEN
+- SMAD4
+- APC
+= Peutz-Jeghers carries high breast, pancreas and GI cancer risk. SMAD4 causes juvenile polyposis.
+## Ulcerative colitis
+Inflammation starts in the rectum and spreads up without gaps, limited to the mucosa, with bloody diarrhea and crypt abscesses. Colectomy cures the colon disease. Flares are treated with mesalamine, steroids and then biologics. In acute severe colitis, exclude C. difficile and CMV, give IV steroids for 3 days, then infliximab or cyclosporine, and operate if that fails. Emergency surgery for toxic megacolon, perforation or bleeding is total abdominal colectomy with end ileostomy, leaving the rectum. Elective surgery is proctocolectomy with ileal pouch-anal anastomosis. Start surveillance colonoscopy 8 years after onset. Pouchitis is the most common late problem and responds to ciprofloxacin or metronidazole.
+? M A patient with ulcerative colitis has toxic megacolon that worsens after 48 hours of steroids. What operation?
++ Total abdominal colectomy with end ileostomy
+- Proctocolectomy with ileal pouch
+- Diverting loop ileostomy
+- Left hemicolectomy
+= Do not dissect the pelvis or build a pouch in a sick patient. The pouch comes later.
+? C A patient with an ileal pouch has cramps, urgency and more frequent stools. What is first-line treatment?
++ Ciprofloxacin or metronidazole
+- Pouch excision
+- Infliximab
+- Oral vancomycin for life
+= Pouchitis affects up to half of patients. Confirm with pouchoscopy and biopsy if it does not respond.
+## Colonic volvulus and pseudo-obstruction
+Sigmoid volvulus affects older, institutionalized or constipated patients; film shows a bent inner tube pointing to the right upper quadrant. Without peritonitis, detorse with a scope, leave a rectal tube, then resect the sigmoid during the same admission. Cecal volvulus affects younger patients with a mobile cecum; do not try the scope, do a right colectomy. Peritonitis or gangrene means immediate resection without untwisting. Acute colonic pseudo-obstruction (Ogilvie) follows surgery, trauma or illness. Exclude mechanical obstruction with CT, correct electrolytes and stop opioids. If the cecum exceeds 12 cm or 48 to 72 hours pass, give neostigmine with cardiac monitoring, then colonoscopic decompression. Bradycardia is treated with atropine.
+? M Ogilvie syndrome persists for 3 days with a 12 cm cecum and no peritonitis. What is next?
++ Neostigmine
+- Right hemicolectomy
+- Cecostomy tube
+- Metoclopramide
+= Monitor the heart. It works in about 85 percent. Avoid it with heart block, bronchospasm or obstruction, and keep atropine nearby.
+? M A sigmoid volvulus is found with fever and peritonitis. What is the treatment?
++ Emergency sigmoid resection
+- Endoscopic detorsion
+- Rectal tube
+- Operative detorsion and pexy
+= Do not untwist dead bowel; reperfusion releases toxins and bacteria.
+## Ischemic colitis, C. difficile and lower GI bleeding
+Ischemic colitis causes cramping and bloody stool after low flow, typically at the splenic flexure (Griffiths point) and the rectosigmoid (Sudeck point). Most improve with fluids, bowel rest and antibiotics; right-sided or full-thickness disease does worse and may need resection. C. difficile is treated with fidaxomicin (preferred) or oral vancomycin. Fulminant disease gets oral vancomycin 500 mg plus IV metronidazole, and surgery for shock or perforation: total colectomy, or loop ileostomy with lavage. For lower GI bleeding, resuscitate and rule out an upper source in unstable patients. CT angiography localizes brisk bleeding for embolization; colonoscopy suits the rest. Diverticulosis is the most common cause.
+? D Two days after open aortic repair a patient has bloody diarrhea. What is the next step?
++ Flexible sigmoidoscopy
+- CT angiography
+- Barium enema
+- Tagged red cell scan
+= Suspect ischemia from loss of the inferior mesenteric artery. Full-thickness necrosis needs resection.
+? M A patient with C. difficile is hypotensive with a lactate of 6 and rising pressor needs. What is the treatment?
++ Total abdominal colectomy
+- Fidaxomicin alone
+- Fecal transplant alone
+- Segmental colectomy of the worst area
+= Operate before multiple organs fail. Take the whole colon even if it looks normal outside.
+? W A patient has massive hematochezia and is hypotensive despite blood. What is the best localizing test?
++ CT angiography
+- Colonoscopy after a full prep
+- Tagged red cell scan
+- Capsule endoscopy
+= It detects about 0.3 to 0.5 mL per minute, takes minutes and guides embolization. Exclude a brisk upper bleed.

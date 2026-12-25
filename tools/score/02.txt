@@ -1,0 +1,95 @@
+# Hernia
+## Inguinal hernia
+Indirect hernias leave through the internal ring lateral to the inferior epigastric vessels and follow the cord; they are the most common type in both sexes. Direct hernias push through Hesselbach triangle, medial to those vessels, from a weak transversalis fascia. Diagnosis is by exam; ultrasound helps when the exam is unclear. Men with minimal symptoms can safely choose watchful waiting, though most eventually have repair. Repair symptomatic hernias with mesh, either open (Lichtenstein) or laparoscopic; laparoscopic is preferred for bilateral hernias and for recurrence after open repair. Women should have a laparoscopic look at the femoral space. Chronic pain is the most common long-term problem, more so than recurrence.
+? M A 55-year-old man has a reducible inguinal hernia that causes no symptoms. What is acceptable?
++ Watchful waiting
+- A truss until he has pain
+- Mandatory repair within 3 months
+- CT to assess bowel content
+= Acute incarceration is rare, under 1 percent a year. Waiting is not appropriate for femoral hernias.
+? M An inguinal hernia recurs after open Lichtenstein repair. What is the preferred approach?
++ Laparoscopic preperitoneal repair
+- Repeat open anterior mesh repair
+- Bassini repair without mesh
+- Watchful waiting only
+= Go through the plane that has not been touched: posterior after anterior failure, anterior after posterior failure.
+? C After laparoscopic hernia repair a patient has burning pain on the lateral thigh. Which nerve is affected?
++ Lateral femoral cutaneous
+- Ilioinguinal
+- Obturator
+- Genital branch of the genitofemoral
+= Tacks placed below the iliopubic tract and lateral to the vessels (the triangle of pain) injure this nerve.
+? S Which vessels lie in the triangle of doom?
++ External iliac artery and vein
+- Inferior epigastric artery and vein
+- Obturator artery and vein
+- Deep circumflex iliac artery and vein
+= The triangle lies between the vas deferens and the gonadal vessels. Never place tacks there.
+? C After laparoscopic groin hernia repair a man cannot reduce a tender bulge and vomits. CT shows bowel in a port site. What is best?
++ Prompt operative reduction and fascial closure
+- Nasogastric tube for 5 days
+- Abdominal binder
+- Water-soluble contrast challenge
+= Early obstruction after laparoscopy is a port site hernia until excluded. Close fascia at ports of 10 mm or more.
+## Femoral hernia
+A femoral hernia passes below the inguinal ligament, medial to the femoral vein and lateral to the lacunar ligament. Think of a thin older woman with a small groin lump and a bowel obstruction. Inguinal hernias are still more common in women overall, but femoral hernias are far more common in women than men. The neck is rigid and narrow, so strangulation is frequent and repair is recommended even without symptoms. Elective repair is usually laparoscopic with mesh. The open option is a McVay (Cooper ligament) repair, which is the only classic tissue repair that closes the femoral space. In an emergency, check bowel viability and avoid permanent mesh in gross contamination.
+? M An older woman has an asymptomatic femoral hernia. What do you recommend?
++ Elective repair
+- Watchful waiting
+- Truss support
+- Repair only if it enlarges
+= A tight, fixed ring gives femoral hernias a high strangulation risk.
+? S Which tissue repair also closes the femoral space?
++ McVay
+- Bassini
+- Shouldice
+- Marcy
+= McVay sews the conjoined tendon to Cooper ligament. It needs a relaxing incision.
+## Umbilical and epigastric hernias
+Adult umbilical hernias are acquired and reflect raised abdominal pressure: obesity, pregnancy or ascites. Repair symptomatic ones; mesh lowers recurrence and is advised for defects over about 1 cm. In cirrhosis with ascites, control the ascites first with sodium restriction, diuretics or TIPS, then repair electively. A leaking or ulcerated hernia in a cirrhotic is an emergency because of peritonitis risk. Epigastric hernias are midline defects above the umbilicus that usually hold preperitoneal fat and can hurt out of proportion to their size; look for more than one. In children, umbilical hernias mostly close on their own by age 4 to 5.
+? M A cirrhotic with tense ascites has a reducible umbilical hernia and intact skin. What comes first?
++ Medical control of the ascites
+- Immediate mesh repair
+- Peritoneovenous shunt with repair
+- Abdominal binder and no follow-up
+= Uncontrolled ascites causes leak and recurrence. Optimize first, then repair electively.
+## Ventral and incisional hernia
+Incisional hernias follow up to 10 to 20 percent of laparotomies, with wound infection the strongest risk factor, along with obesity, smoking and diabetes. CT defines the defect, the muscle and lost domain. Before elective repair, stop smoking for at least 4 weeks, bring the HbA1c below about 8 and lose weight. Primary fascial closure with mesh overlap of about 5 cm is the standard, and retromuscular (sublay) placement has the lowest recurrence and infection rates. Large defects need component separation: external oblique release, or transversus abdominis release, which avoids skin flaps. Prevent hernias with small-bite running closure: 5 mm bites, 5 mm apart, and a suture to wound length ratio of at least 4 to 1.
+? M Which mesh position has the lowest recurrence and infection rates in open ventral hernia repair?
++ Retromuscular (sublay)
+- Onlay
+- Inlay bridging the defect
+- Subcutaneous
+= Mesh between the rectus and posterior sheath is vascularized and held in place by abdominal pressure. Inlay is the worst.
+? S In an anterior component separation, which layer is divided?
++ External oblique aponeurosis lateral to the semilunar line
+- Transversus abdominis medial to the semilunar line
+- Internal oblique at the costal margin
+- Anterior rectus sheath in the midline
+= Posterior separation (TAR) divides the transversus abdominis and spares the skin perforators.
+? S Which closure best prevents incisional hernia after elective midline laparotomy?
++ Small bites every 5 mm with slowly absorbable suture
+- Large bites every 2 cm with rapidly absorbable suture
+- Interrupted silk figure of eights
+- Skin closure only
+= The STITCH trial: 13 percent hernias at 1 year against 21 percent with large bites.
+## Unusual hernias
+Match the name to its anatomy. Spigelian: through the Spigelian fascia at the lateral rectus border near the arcuate line; it lies between muscles, so CT or ultrasound finds it, and it is always repaired. Obturator: a thin elderly woman with bowel obstruction and medial thigh pain on internal rotation of the hip (Howship-Romberg sign). Richter: only one wall of bowel is trapped, so it can strangulate without obstruction. Littre: contains a Meckel diverticulum. Amyand: contains the appendix. Petit is the inferior lumbar triangle and Grynfeltt the superior. Sliding: an organ, often colon or bladder, forms part of the sac wall. After gastric bypass, think of an internal hernia.
+? D A frail 85-year-old woman has a bowel obstruction and pain down the inner thigh. What is the hernia?
++ Obturator
+- Femoral
+- Spigelian
+- Sciatic
+= The hernia compresses the obturator nerve in its canal (Howship-Romberg sign). Mortality is high because diagnosis is late.
+? D Bowel in a hernia is strangulated, but the patient has no obstruction. Which hernia is this?
++ Richter
+- Littre
+- Amyand
+- Pantaloon
+= Only the antimesenteric wall is caught, so the lumen stays open while the wall dies.
+? S What is a sliding hernia?
++ One with a retroperitoneal organ forming part of the sac wall
+- One that reduces when the patient lies down
+- One with both direct and indirect components
+- One that holds two loops of bowel in the sac
+= Do not excise the whole sac: you can injure the colon, bladder or their blood supply.

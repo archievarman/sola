@@ -1,0 +1,101 @@
+# Oncology and wounds
+## Tumor biology and markers
+Oncogenes gain function with one hit (RAS, HER2, RET, KIT); tumor suppressors need both copies lost (TP53, RB, APC). TP53 is the most commonly mutated gene in cancer and underlies Li-Fraumeni (sarcoma, breast, brain, adrenal). Colon cancer steps: APC, then KRAS, then TP53. Markers follow treatment more than they diagnose: CEA colon, CA 19-9 pancreas, CA-125 ovary, AFP liver and germ cell, beta-hCG, calcitonin, chromogranin A. Colon cancer with a KRAS or NRAS mutation does not respond to cetuximab. PD-1 inhibitors take the brakes off T cells and work best in mismatch repair deficient tumors, melanoma and lung; side effects are colitis, pneumonitis and gland failure.
+? S Metastatic colon cancer has a KRAS mutation. Which drug will not work?
++ Cetuximab
+- Oxaliplatin
+- Bevacizumab
+- Irinotecan
+= KRAS signals below the EGFR receptor, so blocking the receptor does nothing.
+? D A family has sarcoma, early breast cancer, brain and adrenal tumors. Which gene is mutated?
++ TP53
+- BRCA1
+- RB1
+- PTEN
+= Li-Fraumeni. Avoid radiation where possible because it triggers new cancers.
+? C A patient on pembrolizumab has 8 watery stools a day. Infection tests are negative. What is the treatment?
++ High-dose steroids
+- Loperamide alone
+- Metronidazole
+- Colectomy
+= Hold the drug. Use infliximab or vedolizumab if there is no response in a few days.
+## Chemotherapy and radiation
+Learn the signature toxicity. Doxorubicin: heart failure by total dose. Bleomycin: lung fibrosis. Cisplatin: kidney, ear and nerve. Oxaliplatin: cold-triggered neuropathy. Vincristine: neuropathy and ileus. Cyclophosphamide: hemorrhagic cystitis, prevented with mesna. Fluorouracil: diarrhea and mouth sores, severe with DPD deficiency. Irinotecan: diarrhea. Bevacizumab: bleeding, perforation and poor healing, so stop 4 to 6 weeks before surgery. Methotrexate is rescued with leucovorin. Radiation makes free radicals and double-strand breaks; cells are most sensitive in M and G2 and with oxygen. Doses are split to spare normal tissue. Tumor lysis raises potassium, phosphate and uric acid and lowers calcium.
+? C Which drug should stop at least 4 to 6 weeks before elective surgery because of poor healing?
++ Bevacizumab
+- Fluorouracil
+- Leucovorin
+- Tamoxifen
+= It blocks VEGF. It can also perforate bowel on its own.
+? C Which chemotherapy drug causes dose-related pulmonary fibrosis?
++ Bleomycin
+- Doxorubicin
+- Cisplatin
+- Vincristine
+= Keep inspired oxygen low during later anesthesia.
+? S In which phase of the cell cycle are cells most sensitive to radiation?
++ M
+- S
+- G1
+- G0
+= G2 and M are most sensitive, late S least. Hypoxic tumors resist.
+## Wound healing
+Hemostasis, inflammation (days 1 to 6: neutrophils peak at 24 to 48 hours, then macrophages, the essential cell), proliferation (day 4 to 3 weeks: fibroblasts, type III collagen, new vessels) and remodeling (3 weeks to a year: type III replaced by type I). Strength reaches about 50 percent at 6 weeks and tops out at 80 percent. Vitamin C is needed for hydroxylation of proline. Steroids impair healing, and vitamin A partly reverses this. Smoking, diabetes, radiation, poor nutrition and infection over 100,000 bacteria per gram delay it. Submucosa gives bowel its strength; anastomoses are weakest on days 3 to 5. Keloids grow beyond the wound; hypertrophic scars do not. Epithelium comes from edges and hair follicles.
+? S What is the most important cell in wound healing?
++ Macrophage
+- Neutrophil
+- Fibroblast
+- Lymphocyte
+= It cleans the wound and releases growth factors. Healing can proceed without neutrophils.
+? S What is the greatest strength a healed wound regains?
++ 80 percent
+- 50 percent
+- 95 percent
+- 100 percent
+= Reached at about 8 to 12 weeks and later. It never returns to normal.
+? M A patient on chronic prednisone has a slow-healing wound. Which vitamin helps?
++ Vitamin A
+- Vitamin E
+- Vitamin B12
+- Vitamin D
+= It restores inflammation that steroids block. Vitamin C fixes scurvy.
+? S Which layer holds the strength of a bowel anastomosis?
++ Submucosa
+- Serosa
+- Mucosa
+- Muscularis
+= Every stitch must catch it. The esophagus and low rectum lack serosa and leak more.
+## Grafts, flaps and reconstruction
+Skin graft survival: imbibition (days 1 to 2), inosculation (day 3), then new vessel growth (after day 4 to 5). Split-thickness takes better but shrinks more later; full-thickness shrinks less later but more at once, and is best for face and hands. Loss is most often from seroma or hematoma, then infection and shear. Grafts need a vascular bed, not bare bone, tendon or radiated tissue; those need a flap. The ladder: secondary, primary, graft, local flap, free flap. Flap failure is usually venous: blue, swollen, quick refill, dark blood; arterial is pale and cool. TRAM uses the superior epigastric, DIEP the deep inferior epigastric. Radiation after implants raises capsular contracture. Large cell lymphoma is linked to textured implants.
+? C What most often causes a skin graft to fail?
++ Fluid under the graft
+- Infection
+- Shear
+- Poor donor thickness
+= Blood or seroma lifts it off its bed. Mesh the graft and bolster it.
+? D Eight hours after free flap surgery the flap is purple, swollen and refills in under 1 second. What is wrong?
++ Venous thrombosis
+- Arterial thrombosis
+- Normal swelling
+- Infection
+= Go back to surgery now; salvage falls quickly with time.
+? S How does a skin graft survive in the first 24 hours?
++ Imbibition
+- Inosculation
+- Neovascularization
+- Angiogenesis from the edge
+= It absorbs plasma from the bed. Vessels line up around day 3.
+## Hand and nerve injuries
+Median: thumb opposition and feeling in the first three and a half fingers. Ulnar: finger spread and grip, small finger feeling. Radial: wrist extension and feeling on the back of the first web space. Flexor tenosynovitis has Kanavel signs: finger held flexed, sausage swelling, tenderness along the sheath, and pain with passive extension (earliest); wash out in surgery. A felon is a fingertip pulp abscess: drain it. Replant thumbs, multiple fingers and any in a child. Keep amputated parts in moist gauze in a bag on ice, never directly on ice. High-pressure injection looks minor but needs urgent debridement. Erb palsy is C5 to C6, and Klumpke is C8 to T1.
+? D A finger is held flexed, swollen along its length and hurts with passive extension. What is next?
++ Operative sheath irrigation and antibiotics
+- Splint and oral antibiotics
+- Steroid injection
+- Pulp drainage
+= Flexor tenosynovitis destroys the tendon within a day or two.
+? M How is an amputated thumb transported?
++ Moist gauze in a sealed bag placed on ice water
+- Directly on ice
+- In a cup of saline at room temperature
+- In dry gauze
+= Direct ice causes frostbite. Fingers tolerate about 12 hours warm and 24 hours cold.

@@ -1,0 +1,169 @@
+# Surgical critical care
+## Shock
+Read shock from its hemodynamics. Hypovolemic: low filling pressure, low output, high resistance. Cardiogenic: high wedge, low output, high resistance. Septic: low resistance, usually high output and high venous saturation. Neurogenic: low resistance with bradycardia. Obstructive (tamponade, tension pneumothorax, massive embolism): low output with high central pressure. Hemorrhage class I is under 15 percent blood loss with normal signs; II 15 to 30 percent, tachycardia and narrow pulse pressure; III 31 to 40 percent, hypotension; IV over 40 percent. Bedside echo sorts most cases quickly. Lactate and base deficit track oxygen debt. Fix the cause while you resuscitate, and choose blood for bleeding.
+? D CVP is low, cardiac index is low and systemic vascular resistance is high. What type of shock?
++ Hypovolemic
+- Septic
+- Cardiogenic
+- Neurogenic
+= High wedge with the same pattern would be cardiogenic. Low resistance points to septic or neurogenic.
+? S Which vital sign changes first in class II hemorrhage?
++ Narrowed pulse pressure with tachycardia
+- Systolic hypotension
+- Bradycardia
+- Low urine output under 15 mL per hour
+= Systolic pressure holds until about 30 percent of volume is lost.
+? D Two days after a motor vehicle crash a patient is hypotensive with JVD and clear lungs. Echo shows diastolic collapse of the right ventricle. What is this?
++ Cardiac tamponade
+- Massive pulmonary embolism
+- Tension pneumothorax
+- Right heart infarct
+= Pulsus paradoxus over 10 mmHg supports it. Drain it; avoid positive pressure before release if possible.
+? D Central venous saturation is 45 percent in a hypotensive patient. What does this suggest?
++ Inadequate oxygen delivery
+- Septic vasodilation
+- Cyanide poisoning
+- Left-to-right shunt
+= Normal is about 70. Look for bleeding, anemia or low cardiac output. High values occur in sepsis and cyanide.
+## Sepsis and septic shock
+Sepsis is infection with organ dysfunction. Septic shock needs vasopressors to keep MAP at 65 with a lactate over 2 despite fluids. Draw cultures and give broad antibiotics immediately in shock, ideally within 1 hour. Give at least 30 mL/kg of balanced crystalloid in the first 3 hours and reassess with dynamic measures and lactate. Norepinephrine is first, can start through a peripheral line, then add vasopressin, then epinephrine. Target MAP 65; 60 to 65 is suggested at age 65 or over. Add hydrocortisone for ongoing vasopressor need. Control the source early, ideally within 6 hours. Keep glucose under 180 and transfuse at a hemoglobin of 7.
+? M MAP is 58 after 30 mL/kg of fluid in septic shock. What is the first vasopressor?
++ Norepinephrine
+- Dopamine
+- Phenylephrine
+- Vasopressin
+= Dopamine causes more arrhythmias. Vasopressin is the usual second drug.
+? M Septic shock needs rising norepinephrine and vasopressin. Which drug is suggested next besides epinephrine?
++ IV hydrocortisone
+- IV vitamin C
+- Drotrecogin alfa
+- Sodium bicarbonate
+= About 200 mg a day speeds shock reversal. No stimulation test is needed.
+? M A septic patient with a perforated colon has had fluids and antibiotics. When is source control done?
++ As soon as possible, within about 6 hours
+- After 24 hours of vasopressor support
+- Once lactate is normal
+- After cultures return
+= Do not wait for normal numbers. Without source control, resuscitation fails.
+## Acute respiratory failure and ARDS
+ARDS is bilateral infiltrates within a week of an insult, not explained by heart failure, with a PaO2 to FiO2 ratio of 300 or less (mild over 200, moderate over 100, severe 100 or less). Ventilate at 6 mL/kg of predicted body weight, plateau pressure under 30, and accept a high CO2. Use higher PEEP for worse disease. When the ratio is under 150, prone for at least 16 hours a day, which lowers mortality; add paralysis if out of sync, then consider venovenous ECMO. Keep fluids restrictive once out of shock. High peak with normal plateau pressure is airway resistance (mucus, bronchospasm, kink); both high is poor compliance (pneumothorax, edema).
+? M Which intervention lowers mortality in ARDS with a PaO2 to FiO2 ratio of 110?
++ Prone positioning 16 hours a day
+- Inhaled nitric oxide
+- High-frequency oscillation
+- Tidal volume of 10 mL/kg
+= The PROSEVA trial. Nitric oxide improves oxygen numbers only.
+? S Tidal volume in ARDS is set by which weight?
++ Predicted body weight
+- Actual body weight
+- Adjusted body weight
+- Lean mass by scan
+= Lung size follows height. Using actual weight overinflates the lungs of obese patients.
+? D Peak airway pressure rises to 48 while plateau stays at 20. What is the cause?
++ Mucus plug or bronchospasm
+- Tension pneumothorax
+- Pulmonary edema
+- Abdominal compartment syndrome
+= A normal plateau means the lungs are fine and the airway is narrow. Suction, then give a bronchodilator.
+? W Which test best predicts readiness for extubation?
++ Rapid shallow breathing index under 105 in a spontaneous trial
+- PaO2 over 100 on 60 percent oxygen
+- Normal chest film and a normal white blood cell count
+- Negative inspiratory force of 10
+= Rate divided by tidal volume in liters. The patient also needs a cough and mental status to protect the airway.
+? C A ventilated patient suddenly has hypotension, high peak and plateau pressures and no left breath sounds. What do you do?
++ Decompress the left chest
+- Get a chest film
+- Suction the tube
+- Increase PEEP
+= Tension pneumothorax from barotrauma. Treat before imaging.
+## Pulmonary embolism and pneumonia
+PE causes sudden dyspnea, tachycardia and hypoxia; the most common ECG finding is sinus tachycardia. CT pulmonary angiography is the test, but give heparin first when suspicion is high. High-risk PE (hypotension) gets systemic thrombolysis, or surgical or catheter embolectomy if thrombolysis is contraindicated, such as after recent surgery. Intermediate-risk PE has right heart strain with normal pressure: heparin and monitoring. Provoked clots are treated for 3 months. Ventilator pneumonia starts 48 hours or more after intubation; prevent it with head elevation, sedation breaks and early extubation, sample the airway, and treat 7 days. Early cover includes Pseudomonas and Staphylococcus aureus.
+? M A patient is hypotensive from a massive PE 2 days after a Whipple. What is best?
++ Catheter or surgical embolectomy
+- Systemic alteplase
+- Heparin alone
+- Inferior vena cava filter alone
+= Recent major surgery makes systemic thrombolysis too dangerous. ECMO can bridge.
+? M How long is ventilator-associated pneumonia treated?
++ 7 days
+- 3 days
+- 14 days
+- 21 days
+= Seven days gives equal cure with less resistance. Narrow when cultures return.
+## Abdominal compartment syndrome
+This is a sustained bladder pressure over 20 mmHg with new organ failure; intra-abdominal hypertension starts at 12. Causes are massive resuscitation, trauma, ruptured aneurysm, pancreatitis and burns. Look for a tense abdomen, low urine output, high airway pressures and falling output with a high CVP. Abdominal perfusion pressure is MAP minus bladder pressure, with a goal of 60 or more. First-line steps are sedation, paralysis, gastric and rectal decompression, draining ascites and stopping fluid. If organ failure persists, do a decompressive laparotomy and leave the abdomen open with negative pressure. Try to close fascia within about 7 days to avoid fistula and hernia.
+? D After 14 L of crystalloid a patient has oliguria, high airway pressures and a tense abdomen. What test confirms it?
++ Bladder pressure
+- CT of the abdomen
+- Central venous pressure
+- Renal ultrasound
+= Measure at end expiration, supine, with 25 mL of saline in the bladder.
+? M Bladder pressure is 28 with worsening kidney and lung failure despite paralysis and decompression. What is next?
++ Decompressive laparotomy
+- Fluid bolus
+- Renal replacement therapy
+- Higher PEEP
+= More fluid worsens edema. Surgical decompression restores output, lungs and urine within hours.
+## Cardiac problems in the ICU
+Postoperative atrial fibrillation peaks on days 2 to 4: correct potassium and magnesium, control rate with a beta-blocker or diltiazem, use amiodarone if pressure is soft, and shock if unstable. Wide-complex tachycardia is ventricular until proven otherwise; pulseless gets defibrillation. For shockable arrest, defibrillate, do CPR, give epinephrine every 3 to 5 minutes and amiodarone. For pulseless electrical activity, hunt the Hs and Ts. Torsades gets magnesium. Cardiogenic shock after infarction needs early revascularization; norepinephrine is the usual vasopressor and dobutamine the inotrope. Most perioperative infarcts are silent and occur within 48 to 72 hours. After arrest, prevent fever.
+? M New atrial fibrillation at 160 with BP 70/40 on postoperative day 2. What is next?
++ Synchronized cardioversion
+- IV diltiazem bolus and infusion
+- IV metoprolol
+- Digoxin
+= Instability means electricity. Then look for hypovolemia, embolism, leak and electrolytes.
+? D A patient on ondansetron and haloperidol has polymorphic ventricular tachycardia with a pulse. What do you give?
++ IV magnesium
+- Procainamide
+- Adenosine
+- Sotalol
+= Torsades comes from a long QT. Drugs that prolong QT further make it worse. Defibrillate if pulseless.
+## Acute kidney injury
+Sort prerenal, intrinsic and postrenal. Prerenal: BUN to creatinine over 20, urine sodium under 20, FENa under 1 percent, concentrated urine. Acute tubular necrosis: FENa over 2 percent with muddy brown casts. With diuretics, use fractional excretion of urea (under 35 percent is prerenal). Flush the Foley first and get an ultrasound for hydronephrosis. Dialyze for AEIOU: acidosis, electrolytes (potassium), intoxication, overload and uremia. Contrast risk is lowered with isotonic fluid and less contrast. Rhabdomyolysis shows CK over 5,000 and dipstick blood without red cells: give aggressive fluids for urine output of 200 to 300 mL per hour.
+? D Oliguria after surgery: urine sodium 8 and FENa 0.3 percent. What is the cause?
++ Hypovolemia
+- Acute tubular necrosis
+- Acute interstitial nephritis
+- Contrast injury
+= The tubules still work and are holding sodium. Give volume and look for bleeding.
+? D After a crush injury the urine dipstick is positive for blood but no red cells are seen. What is the treatment?
++ Aggressive isotonic fluid
+- Furosemide infusion
+- Bladder irrigation
+- Transfusion
+= That is myoglobin. Watch potassium, which kills early.
+## Endocrine and liver emergencies
+Adrenal crisis: hypotension that ignores fluids and vasopressors, low sodium, high potassium and low glucose, often after stopping chronic steroids. Give hydrocortisone 100 mg IV at once. Diabetes insipidus after head injury: large volumes of dilute urine and rising sodium; give desmopressin. SIADH: low sodium, concentrated urine, normal volume; restrict fluid. Myxedema coma: IV levothyroxine plus hydrocortisone. Acute liver failure is coagulopathy (INR 1.5 or more) with encephalopathy in under 26 weeks without prior cirrhosis; acetaminophen is the leading US cause. Give N-acetylcysteine, watch for brain swelling and refer to a transplant center by King's College criteria. Do not correct INR unless bleeding.
+? D A patient on chronic prednisone is hypotensive after surgery with sodium 126 and potassium 5.8. What do you give?
++ Hydrocortisone 100 mg IV
+- Norepinephrine alone
+- Hypertonic saline
+- Fludrocortisone alone
+= Treat before the cortisol result. Dexamethasone does not interfere with testing if you must test.
+? D After head injury, urine output is 600 mL per hour with low osmolality and sodium is 154. What is the treatment?
++ Desmopressin
+- Fluid restriction
+- Hypertonic saline
+- Furosemide
+= Central diabetes insipidus. Replace free water carefully too.
+? M What is the leading cause of acute liver failure in the US, and its antidote?
++ Acetaminophen; N-acetylcysteine
+- Hepatitis B; tenofovir
+- Amanita mushroom; penicillin
+- Wilson disease; penicillamine
+= N-acetylcysteine restores glutathione and also helps early nonacetaminophen failure.
+## Airway and vascular access
+Confirm intubation with continuous end-tidal CO2. If you cannot intubate and cannot oxygenate, do a cricothyroidotomy through the cricothyroid membrane; under about age 8 to 12, use a needle technique. Do a tracheostomy at the second to third ring; one placed too low risks tracheoinnominate fistula. A sentinel bleed days to weeks later is that fistula: overinflate the cuff, press the artery against the sternum with a finger, and go to surgery. Use ultrasound for central lines. The subclavian has the lowest infection risk and highest pneumothorax risk; avoid it in dialysis patients. For air embolism, place the patient left side down with the head low and aspirate.
+? C Two weeks after tracheostomy, bright red bleeding pours from the site. What is the first maneuver?
++ Overinflate the cuff
+- Remove the tube and pack
+- Bronchoscopy in the ICU
+- CT angiography
+= It works in most cases. Next is finger pressure through the stoma, then sternotomy and ligation of the innominate.
+? S Which central line site has the lowest infection risk?
++ Subclavian
+- Internal jugular
+- Femoral
+- All are equal
+= It has the most pneumothorax and is hard to compress. Avoid it before dialysis access because of stenosis.

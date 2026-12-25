@@ -1,0 +1,87 @@
+# Urology, gynecology, head and neck
+## Scrotum and testis
+Testicular torsion: sudden pain, high-riding transverse testis, absent cremasteric reflex. Go to surgery without waiting for ultrasound; salvage is over 90 percent within 6 hours; fix both sides. Epididymitis builds slowly with relief on elevation: treat for gonorrhea and chlamydia under 35, E. coli over 35. A solid testicular mass is cancer until proven otherwise: ultrasound, AFP, beta-hCG and LDH, then radical inguinal orchiectomy, never through the scrotum. Seminoma is radiosensitive and never raises AFP. A new right varicocele, or one that stays full when lying down, needs a look for a retroperitoneal mass. Fournier gangrene needs immediate debridement; the testes are usually spared.
+? M A 14-year-old has 3 hours of testicular pain and no cremasteric reflex. What is next?
++ Immediate scrotal exploration
+- Doppler ultrasound
+- Antibiotics
+- Ice and recheck in 6 hours
+= Fix both testes. Manual detorsion, turning outward, is only a bridge.
+? M A 28-year-old has a solid intratesticular mass. How is it removed?
++ Radical orchiectomy through the groin
+- Transscrotal biopsy
+- Transscrotal orchiectomy
+- Percutaneous needle biopsy
+= Scrotal incision opens a new lymphatic path to the groin. The testis drains to retroperitoneal nodes.
+## Kidney, ureter and bladder
+Renal cell carcinoma is found by chance or with hematuria, and causes high red cells, high calcium or raised liver enzymes. It grows into the renal vein. Clear cell is most common and linked to VHL. Treat with partial nephrectomy when 7 cm or less and radical nephrectomy when larger; no biopsy is needed for typical masses. Painless gross hematuria needs CT urography and cystoscopy for bladder cancer (smoking); muscle invasion gets chemotherapy and cystectomy. Stones under 5 mm pass; infection with obstruction is an emergency that needs a stent or nephrostomy. Ureter injury: upper or middle third gets spatulated repair over a stent, lower third gets reimplantation, with a psoas hitch if short.
+? M A patient has a ureteral stone, fever and hypotension. What is the priority?
++ Urgent stent or nephrostomy
+- Shock wave lithotripsy
+- Ureteroscopic stone removal
+- Tamsulosin
+= Drain first, remove the stone later. Pressure behind the stone drives bacteria into blood.
+? M The ureter is transected 3 cm above the bladder during low anterior resection. What is the best repair?
++ Reimplantation into the bladder
+- End-to-end repair
+- Ligation and nephrostomy
+- Transureteroureterostomy
+= The lower third has a fragile blood supply. A psoas hitch or Boari flap adds length.
+? S Where is the ureter most often injured in pelvic surgery?
++ Where the uterine artery crosses over it
+- At the ureteropelvic junction
+- At the aortic bifurcation
+- At the renal hilum
+= Water runs under the bridge. In colectomy, risk is highest when tying the inferior mesenteric artery and at the pelvic brim.
+## Gynecology for the surgeon
+Ectopic pregnancy: pain, bleeding and a positive hCG with no intrauterine pregnancy once hCG passes about 3,500. If ruptured or unstable, operate; if small and stable, methotrexate. Ovarian torsion: sudden pain with a mass over 5 cm; untwist and save the ovary even if dusky. Ovarian cancer: CA-125 and CT, then cytoreduction to no visible disease with carboplatin and paclitaxel; most is found at stage III. Krukenberg is a metastasis with signet ring cells, usually gastric. Endometrial cancer causes postmenopausal bleeding: biopsy. Operate on pregnant patients in any trimester when needed; the second is best for elective cases. Pelvic inflammatory disease is treated as an outpatient unless severe.
+? M An ovary looks dusky after detorsion in a 23-year-old. What is best?
++ Leave it in place
+- Oophorectomy
+- Salpingo-oophorectomy
+- Second look in 24 hours with removal
+= Color predicts viability poorly. Most recover function.
+? D A woman has bilateral ovarian masses with signet ring cells. Where do you look for the primary?
++ Stomach
+- Breast
+- Appendix
+- Pancreas
+= Krukenberg tumor. Do an upper endoscopy.
+? M A stable woman at 24 weeks has symptomatic gallstones with repeated admissions. What is best?
++ Laparoscopic cholecystectomy now
+- Wait until after delivery
+- Ursodeoxycholic acid
+- Open cholecystectomy at 36 weeks
+= Relapse is common and pancreatitis risks the fetus. Tilt left and keep pressure at 10 to 15 mmHg.
+? D A woman has pelvic pain, hCG of 6,000 and no intrauterine pregnancy on transvaginal ultrasound. BP is 80/50. What is next?
++ Emergency surgery
+- Methotrexate
+- Repeat hCG in 48 hours
+- MRI of the pelvis
+= Ruptured ectopic pregnancy. Methotrexate is only for stable patients with small ectopics.
+## Head and neck
+An adult neck mass that lasts over 2 weeks is cancer until proven otherwise. Do a full exam, FNA and contrast CT; avoid open biopsy first. If FNA shows squamous cancer without a primary, do endoscopy with directed biopsies and tonsillectomy, and PET. HPV-positive oropharyngeal cancer occurs in younger nonsmokers and does better. Oral cancer is treated with surgery, with neck dissection for depth over about 4 mm. Most salivary tumors are in the parotid and benign, but smaller glands are more often malignant. Pleomorphic adenoma is most common: superficial parotidectomy sparing the facial nerve. Mucoepidermoid is the most common malignancy. Modified radical neck dissection spares nerve XI, the jugular or the muscle.
+? W A 60-year-old smoker has a 3 cm lateral neck node. What is the first diagnostic step after exam?
++ Fine needle aspiration
+- Excisional node biopsy
+- Antibiotics for 6 weeks
+- Neck dissection
+= Open biopsy raises wound problems and local recurrence. Follow with CT and a search for the primary.
+? M FNA of a 2 cm parotid mass shows pleomorphic adenoma. What is the treatment?
++ Superficial parotidectomy with facial nerve preservation
+- Enucleation
+- Observation
+- Total parotidectomy with nerve resection
+= Enucleation leaves pseudopods and recurs. Cancer can develop over time.
+? C After parotidectomy a patient sweats over the cheek while eating. What is this?
++ Frey syndrome
+- Salivary fistula
+- Facial nerve palsy
+- Horner syndrome
+= Parasympathetic fibers from the auriculotemporal nerve grow into sweat glands. Treat with botulinum toxin.
+? S Which nerve is most at risk in a posterior triangle lymph node biopsy?
++ Spinal accessory
+- Marginal mandibular
+- Hypoglossal
+- Phrenic
+= Injury causes shoulder droop and trouble lifting the arm over 90 degrees.
