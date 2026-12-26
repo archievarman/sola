@@ -1,243 +1,1111 @@
 # Abdomen, hernia and biliary
-3 C | Common bile duct diameter that is too wide at age 50, gallbladder in place | 4 mm; *over 6 mm; over 10 mm; over 15 mm | Add about 1 mm per decade after 60; up to 10 mm after cholecystectomy.
-3 C | Gallbladder wall thickness that suggests cholecystitis | 2 mm; *over 3 to 4 mm; over 6 mm; over 8 mm | Also look for stones, fluid and a sonographic Murphy sign.
-3 C | Gallbladder polyp size that needs cholecystectomy | 3 mm; 5 mm; 7 mm; *10 mm | Smaller if symptomatic or with primary sclerosing cholangitis.
+3 C | Common bile duct diameter that is too wide at age 50, gallbladder in place | 4 mm; *over 6 mm; over 10 mm; over 15 mm | Add about 1 mm per decade after 60; up to 10 mm after cholecystectomy. | Bile duct and gallbladder sizes 1
+3 C | Gallbladder wall thickness that suggests cholecystitis | 2 mm; *over 3 to 4 mm; over 6 mm; over 8 mm | Also look for stones, fluid and a sonographic Murphy sign. | Bile duct and gallbladder sizes 4
+3 C | Gallbladder polyp size that needs cholecystectomy | 3 mm; 5 mm; 7 mm; *10 mm | Smaller if symptomatic or with primary sclerosing cholangitis. | Bile duct and gallbladder sizes 5
 2 C | Gallbladder ejection fraction that suggests biliary dyskinesia | under 10 percent; under 20 percent; *under 35 to 40 percent; under 60 percent | CCK-HIDA with a normal ultrasound.
-3 C | Bilirubin that, with a dilated duct, sends a patient straight to ERCP | over 1.8; *over 4; over 8; over 12 | Lower values with a dilated duct get MRCP or EUS.
-2 T | Best window for cholecystectomy in acute cholecystitis | *within 72 hours; 7 to 10 days; 2 to 3 weeks; after 6 weeks | Early surgery has no more duct injuries than delayed.
-2 E | Mesh overlap past the defect in ventral hernia repair | 1 cm; 3 cm; *5 cm; 10 cm | Less overlap means more recurrence.
-2 E | Suture length to wound length ratio for closing a midline incision | 1 to 1; 2 to 1; *at least 4 to 1; 8 to 1 | 5 mm bites, 5 mm apart.
-2 A | Age when most childhood umbilical hernias have closed | 1; 2; *4 to 5; 10 | Repair sooner if symptomatic or incarcerated.
-2 C | HbA1c to be under before elective ventral hernia repair | 6; 6.5; 7; *8 | Also stop smoking for at least 4 weeks.
-2 C | White cells in peritoneal dialysis fluid that suggest peritonitis | *over 100 per microliter; over 250; over 500; over 1,000 | With more than 50 percent neutrophils.
+3 C | Bilirubin that, with a dilated duct, sends a patient straight to ERCP | over 1.8; *over 4; over 8; over 12 | Lower values with a dilated duct get MRCP or EUS. | Risk of a common duct stone 1
+2 T | Best window for cholecystectomy in acute cholecystitis | *within 72 hours; 7 to 10 days; 2 to 3 weeks; after 6 weeks | Early surgery has no more duct injuries than delayed. | Timing of gallbladder surgery 1
+2 E | Mesh overlap past the defect in ventral hernia repair | 1 cm; 3 cm; *5 cm; 10 cm | Less overlap means more recurrence. | Hernia repair numbers 1
+2 E | Suture length to wound length ratio for closing a midline incision | 1 to 1; 2 to 1; *at least 4 to 1; 8 to 1 | 5 mm bites, 5 mm apart. | Hernia repair numbers 2
+2 A | Age when most childhood umbilical hernias have closed | 1; 2; *4 to 5; 10 | Repair sooner if symptomatic or incarcerated. | Children's problems: when to repair 2
+2 C | HbA1c to be under before elective ventral hernia repair | 6; 6.5; 7; *8 | Also stop smoking for at least 4 weeks. | Hernia repair numbers 4
+2 C | White cells in peritoneal dialysis fluid that suggest peritonitis | *over 100 per microliter; over 250; over 500; over 1,000 | With more than 50 percent neutrophils. | Cell counts that mean peritonitis 3
 # Liver and spleen
-3 C | Ascites neutrophil count that defines spontaneous bacterial peritonitis | 100; *250; 500; 1,000 | Cefotaxime plus albumin.
-3 C | Milan criteria: largest size for a single tumor | 2 cm; 3 cm; 4 cm; *5 cm | Or up to three tumors, each 3 cm or less.
-3 E | Smallest safe liver remnant in a healthy liver | 10 percent; *20 percent; 30 percent; 40 percent | 30 after chemotherapy, 40 in cirrhosis.
-3 E | Smallest safe liver remnant in cirrhosis | 20 percent; 25 percent; 30 percent; *40 percent | Too small: portal vein embolization, then wait about 4 weeks.
-2 C | Hepatic venous pressure gradient above which varices bleed | 3 mmHg; 5 mmHg; 8 mmHg; *12 mmHg | Over 5 is portal hypertension; varices form above 10.
-2 C | Hepatic adenoma size that needs resection after stopping estrogen | 1 cm; 2 cm; 3 cm; *5 cm | In men, resect at any size.
-2 N | Share of liver blood flow that comes from the portal vein | 10 percent; 25 percent; 50 percent; *75 percent | But only about half of the oxygen.
-2 C | Hemoglobin target in a variceal bleed | *7; 9; 10; 12 | Overtransfusion raises portal pressure and rebleeding.
-3 T | When to vaccinate before elective splenectomy | the day before; 3 days; 7 days; *at least 2 weeks | After emergency splenectomy: about 14 days, or before discharge.
-2 C | Platelet count that calls for treatment in immune thrombocytopenia without bleeding | *under 30,000; under 60,000; under 90,000; under 120,000 | Steroids first.
-2 C | Splenic artery aneurysm size for repair without other risks | 1 cm; 1.5 cm; 2 cm; *3 cm | Any size in pregnancy or women who may become pregnant.
-2 A | Youngest usual age for splenectomy in hereditary spherocytosis | 1; 3; *6; 12 | Lowers the risk of overwhelming infection.
+3 C | Ascites neutrophil count that defines spontaneous bacterial peritonitis | 100; *250; 500; 1,000 | Cefotaxime plus albumin. | Cell counts that mean peritonitis 1
+3 C | Milan criteria: largest size for a single tumor | 2 cm; 3 cm; 4 cm; *5 cm | Or up to three tumors, each 3 cm or less. | Liver cancer by size 1
+3 E | Smallest safe liver remnant in a healthy liver | 10 percent; *20 percent; 30 percent; 40 percent | 30 after chemotherapy, 40 in cirrhosis. | Liver remnant needed 1
+3 E | Smallest safe liver remnant in cirrhosis | 20 percent; 25 percent; 30 percent; *40 percent | Too small: portal vein embolization, then wait about 4 weeks. | Liver remnant needed 3
+2 C | Hepatic venous pressure gradient above which varices bleed | 3 mmHg; 5 mmHg; 8 mmHg; *12 mmHg | Over 5 is portal hypertension; varices form above 10. | Portal pressure gradient 4
+2 C | Hepatic adenoma size that needs resection after stopping estrogen | 1 cm; 2 cm; 3 cm; *5 cm | In men, resect at any size. | Benign liver masses 5
+2 N | Share of liver blood flow that comes from the portal vein | 10 percent; 25 percent; 50 percent; *75 percent | But only about half of the oxygen. | Liver blood supply 1
+2 C | Hemoglobin target in a variceal bleed | *7; 9; 10; 12 | Overtransfusion raises portal pressure and rebleeding. | When to transfuse red cells 2
+3 T | When to vaccinate before elective splenectomy | the day before; 3 days; 7 days; *at least 2 weeks | After emergency splenectomy: about 14 days, or before discharge. | Vaccines around splenectomy 1
+2 C | Platelet count that calls for treatment in immune thrombocytopenia without bleeding | *under 30,000; under 60,000; under 90,000; under 120,000 | Steroids first. | Platelet thresholds 3
+2 C | Splenic artery aneurysm size for repair without other risks | 1 cm; 1.5 cm; 2 cm; *3 cm | Any size in pregnancy or women who may become pregnant. | Aneurysm repair sizes 8
+2 A | Youngest usual age for splenectomy in hereditary spherocytosis | 1; 3; *6; 12 | Lowers the risk of overwhelming infection. | Children's problems: when to repair 8
 # Pancreas
-3 C | Lipase level that supports acute pancreatitis | above normal; *3 times normal; 5 times normal; 10 times normal | Need two of three: pain, lipase, imaging.
-3 T | Organ failure this long makes pancreatitis severe | 6 hours; 12 hours; 24 hours; *over 48 hours | Lipase does not track severity.
-3 T | Age of a collection before it is called a pseudocyst or walled-off necrosis | 3 days; 1 week; 2 weeks; *4 weeks | Wait for a mature wall before draining.
-3 C | Main duct size in IPMN that calls for resection | 4 mm; 6 mm; 8 mm; *10 mm | 5 to 9 mm is worrisome: get EUS.
-2 C | Cyst fluid CEA that suggests a mucinous cyst | over 5; over 50; *over 192; over 1,000 | Low amylase with it means mucinous cystic neoplasm.
-3 C | Artery contact that makes pancreatic cancer locally advanced | over 45 degrees; over 90 degrees; *over 180 degrees; 360 degrees only | Up to 180 of the SMA is borderline.
-2 C | Main duct size that suits a Puestow procedure | 3 mm; *over 6 to 7 mm; over 12 mm; over 15 mm | Small ducts do not drain well.
-2 C | Triglyceride level that causes pancreatitis | over 300; over 500; *over 1,000; over 5,000 | Insulin infusion lowers it.
-2 C | Fasting gastrin that, with acid in the stomach, diagnoses gastrinoma | over 100; over 200; over 500; *over 1,000 | In between: secretin test, with a rise over 120 to 200.
-2 C | Size at which a nonfunctioning pancreatic neuroendocrine tumor is usually resected | 0.3 cm; 0.6 cm; 1 cm; *over 2 cm | Under 1 cm can be watched.
+3 C | Lipase level that supports acute pancreatitis | above normal; *3 times normal; 5 times normal; 10 times normal | Need two of three: pain, lipase, imaging. | Pancreatitis numbers 1
+3 T | Organ failure this long makes pancreatitis severe | 6 hours; 12 hours; 24 hours; *over 48 hours | Lipase does not track severity. | Pancreatitis numbers 4
+3 T | Age of a collection before it is called a pseudocyst or walled-off necrosis | 3 days; 1 week; 2 weeks; *4 weeks | Wait for a mature wall before draining. | Pancreatic collections by age
+3 C | Main duct size in IPMN that calls for resection | 4 mm; 6 mm; 8 mm; *10 mm | 5 to 9 mm is worrisome: get EUS. | Pancreatic cysts 1
+2 C | Cyst fluid CEA that suggests a mucinous cyst | over 5; over 50; *over 192; over 1,000 | Low amylase with it means mucinous cystic neoplasm. | Cyst fluid 3
+3 C | Artery contact that makes pancreatic cancer locally advanced | over 45 degrees; over 90 degrees; *over 180 degrees; 360 degrees only | Up to 180 of the SMA is borderline. | Vessel contact in pancreatic cancer 1
+2 C | Main duct size that suits a Puestow procedure | 3 mm; *over 6 to 7 mm; over 12 mm; over 15 mm | Small ducts do not drain well. | Chronic pancreatitis operations 1
+2 C | Triglyceride level that causes pancreatitis | over 300; over 500; *over 1,000; over 5,000 | Insulin infusion lowers it. | Pancreatitis numbers 5
+2 C | Fasting gastrin that, with acid in the stomach, diagnoses gastrinoma | over 100; over 200; over 500; *over 1,000 | In between: secretin test, with a rise over 120 to 200. | Functional pancreatic tumors 2
+2 C | Size at which a nonfunctioning pancreatic neuroendocrine tumor is usually resected | 0.3 cm; 0.6 cm; 1 cm; *over 2 cm | Under 1 cm can be watched. | Neuroendocrine tumors by size 5
 # Esophagus and stomach
-3 C | DeMeester score that proves abnormal acid reflux | over 5; *over 14.7; over 25; over 50 | Test off medication.
-3 E | Heller myotomy length up the esophagus | 2 cm; 4 cm; *6 cm; 12 cm | And 2 to 3 cm onto the stomach, with a partial wrap.
-3 T | Goal time to repair a free esophageal perforation | 6 hours; *24 hours; 48 hours; 72 hours | Mortality climbs after that.
-2 T | Surveillance interval for Barrett without dysplasia | 6 months; 1 year; *3 to 5 years; 10 years | Dysplasia is treated endoscopically.
-2 E | Length of intra-abdominal esophagus wanted in hiatal hernia repair | 1 cm; *2 to 3 cm; 5 cm; 7 cm | If short: more mobilization, then Collis gastroplasty.
-3 E | Nodes needed to stage gastric cancer | 6; 10; 12; *16 | 12 is for colon.
-3 E | Proximal margin for gastric cancer | *5 cm; 8 cm; 10 cm; 12 cm | Diffuse type needs more, often total gastrectomy.
-2 T | Length of imatinib after resection of a high-risk GIST | 3 months; 6 months; 1 year; *3 years | High risk: large, many mitoses, small bowel or rupture.
-3 C | BMI where bariatric surgery is advised regardless of other disease | 30; *35; 40; 45 | Consider at 30 to 34.9 with metabolic disease.
-3 C | Heart rate after bariatric surgery that means leak until excluded | over 80; over 90; over 100; *over 120 | Often the first and only sign.
-2 E | Roux limb length to prevent bile reflux after gastrectomy | 10 cm; 20 cm; 30 cm; *at least 40 to 60 cm | Shorter limbs let bile reach the stomach.
-3 T | Endoscopy after resuscitation for upper GI bleeding | within 6 hours; *within 24 hours; within 72 hours; within 1 week | Within 12 hours for varices.
-2 T | Length of H. pylori bismuth quadruple therapy | 3 days; 5 days; 7 days; *14 days | Then confirm cure with a breath or stool test.
+3 C | DeMeester score that proves abnormal acid reflux | over 5; *over 14.7; over 25; over 50 | Test off medication. | Reflux and motility tests 1
+3 E | Heller myotomy length up the esophagus | 2 cm; 4 cm; *6 cm; 12 cm | And 2 to 3 cm onto the stomach, with a partial wrap. | Lengths in stomach and esophagus surgery 1
+3 T | Goal time to repair a free esophageal perforation | 6 hours; *24 hours; 48 hours; 72 hours | Mortality climbs after that. | GI bleeding and perforation clocks 5
+2 T | Surveillance interval for Barrett without dysplasia | 6 months; 1 year; *3 to 5 years; 10 years | Dysplasia is treated endoscopically. | Barrett follow-up 1
+2 E | Length of intra-abdominal esophagus wanted in hiatal hernia repair | 1 cm; *2 to 3 cm; 5 cm; 7 cm | If short: more mobilization, then Collis gastroplasty. | Lengths in stomach and esophagus surgery 3
+3 E | Nodes needed to stage gastric cancer | 6; 10; 12; *16 | 12 is for colon. | Nodes and margins by GI cancer 2
+3 E | Proximal margin for gastric cancer | *5 cm; 8 cm; 10 cm; 12 cm | Diffuse type needs more, often total gastrectomy. | Nodes and margins by GI cancer 2
+2 T | Length of imatinib after resection of a high-risk GIST | 3 months; 6 months; 1 year; *3 years | High risk: large, many mitoses, small bowel or rupture. | Sarcoma and GIST 6
+3 C | BMI where bariatric surgery is advised regardless of other disease | 30; *35; 40; 45 | Consider at 30 to 34.9 with metabolic disease. | Bariatric surgery by BMI 1
+3 C | Heart rate after bariatric surgery that means leak until excluded | over 80; over 90; over 100; *over 120 | Often the first and only sign. | Bariatric surgery by BMI 4
+2 E | Roux limb length to prevent bile reflux after gastrectomy | 10 cm; 20 cm; 30 cm; *at least 40 to 60 cm | Shorter limbs let bile reach the stomach. | Lengths in stomach and esophagus surgery 5
+3 T | Endoscopy after resuscitation for upper GI bleeding | within 6 hours; *within 24 hours; within 72 hours; within 1 week | Within 12 hours for varices. | GI bleeding and perforation clocks 1
+2 T | Length of H. pylori bismuth quadruple therapy | 3 days; 5 days; 7 days; *14 days | Then confirm cure with a breath or stool test. | How long to give antibiotics 7
 # Small bowel and colon
-3 T | Contrast in the colon by this time predicts no surgery for adhesive obstruction | 4 hours; 8 hours; *24 hours; 72 hours | Over 95 percent accurate.
-3 T | Limit for nonoperative care of an adhesive obstruction with no progress | 1 day; *3 to 5 days; 10 days; 14 days | Operate at once for closed loop, ischemia or peritonitis.
-3 C | Upper limit of normal diameter: small bowel, colon, cecum | 2, 4, 6 cm; *3, 6, 9 cm; 4, 8, 12 cm; 5, 10, 15 cm | The 3-6-9 rule.
-3 C | Cecal diameter in Ogilvie syndrome that calls for treatment | 5 cm; 7 cm; 9 cm; *12 cm | Or 48 to 72 hours without improvement: neostigmine.
-2 C | Output that makes an enterocutaneous fistula high output | over 50 mL a day; over 100 mL a day; over 200 mL a day; *over 500 mL a day | High output rarely closes on its own.
-2 C | Small bowel length below which short bowel syndrome is likely | *200 cm; 300 cm; 400 cm; 500 cm | The ileocecal valve and colon lower the needs.
-3 E | Nodes needed to stage colon cancer | *12; 16; 20; 25 | Fewer than 12 is a high-risk feature in stage II.
-3 E | Margin for colon cancer resection | *5 cm; 8 cm; 10 cm; 15 cm | Nodes follow the artery, so tie it at its origin.
-3 A | Age to start average-risk colon cancer screening | 40; *45; 50; 55 | Family history: 40, or 10 years before the relative's age.
-3 T | Next colonoscopy after one adenoma of 10 mm or larger | 1 year; *3 years; 5 years; 7 to 10 years | Same for villous features or high-grade dysplasia.
-3 T | Next colonoscopy after one or two small tubular adenomas | 1 year; 3 years; 5 years; *7 to 10 years | Three or four small ones: 3 to 5 years.
-3 E | Margin that makes a malignant polyp low risk | 0.1 mm; *1 mm; 5 mm; 10 mm | Also needs good grade and no vessel invasion.
-2 C | Colon width that defines toxic megacolon | over 4 cm; *over 6 cm; over 9 cm; over 12 cm | With fever, tachycardia and other toxicity.
-2 T | Start of surveillance colonoscopy in ulcerative colitis | at diagnosis; 2 years; 4 years; *8 years | Right away with primary sclerosing cholangitis, then yearly.
-2 C | Diverticular abscess size that gets a drain | *over 3 to 4 cm; over 6 cm; over 8 cm; over 10 cm | Smaller ones: antibiotics.
-3 E | Appendiceal neuroendocrine tumor size that needs right hemicolectomy | over 0.3 cm; over 0.5 cm; over 1 cm; *over 2 cm | Under 1 cm: appendectomy is enough.
-2 T | Length of adjuvant FOLFOX for high-risk stage III colon cancer | *6 months; 9 months; 12 months; 24 months | Low risk (T1-3, N1): 3 months of CAPOX is enough.
-2 A | Age to start colonoscopy in Lynch syndrome with MLH1 or MSH2 | 10 to 12; *20 to 25; 40; 45 | Every 1 to 2 years.
+3 T | Contrast in the colon by this time predicts no surgery for adhesive obstruction | 4 hours; 8 hours; *24 hours; 72 hours | Over 95 percent accurate. | How long to wait before operating on the bowel 1
+3 T | Limit for nonoperative care of an adhesive obstruction with no progress | 1 day; *3 to 5 days; 10 days; 14 days | Operate at once for closed loop, ischemia or peritonitis. | How long to wait before operating on the bowel 2
+3 C | Upper limit of normal diameter: small bowel, colon, cecum | 2, 4, 6 cm; *3, 6, 9 cm; 4, 8, 12 cm; 5, 10, 15 cm | The 3-6-9 rule. | Bowel diameter
+3 C | Cecal diameter in Ogilvie syndrome that calls for treatment | 5 cm; 7 cm; 9 cm; *12 cm | Or 48 to 72 hours without improvement: neostigmine. | Bowel diameter 3
+2 C | Output that makes an enterocutaneous fistula high output | over 50 mL a day; over 100 mL a day; over 200 mL a day; *over 500 mL a day | High output rarely closes on its own. | Fistula output and short bowel 3
+2 C | Small bowel length below which short bowel syndrome is likely | *200 cm; 300 cm; 400 cm; 500 cm | The ileocecal valve and colon lower the needs. | Fistula output and short bowel 4
+3 E | Nodes needed to stage colon cancer | *12; 16; 20; 25 | Fewer than 12 is a high-risk feature in stage II. | Nodes and margins by GI cancer 5
+3 E | Margin for colon cancer resection | *5 cm; 8 cm; 10 cm; 15 cm | Nodes follow the artery, so tie it at its origin. | Nodes and margins by GI cancer 5
+3 A | Age to start average-risk colon cancer screening | 40; *45; 50; 55 | Family history: 40, or 10 years before the relative's age. | When to start colon screening 1
+3 T | Next colonoscopy after one adenoma of 10 mm or larger | 1 year; *3 years; 5 years; 7 to 10 years | Same for villous features or high-grade dysplasia. | Next colonoscopy 4
+3 T | Next colonoscopy after one or two small tubular adenomas | 1 year; 3 years; 5 years; *7 to 10 years | Three or four small ones: 3 to 5 years. | Next colonoscopy 2
+3 E | Margin that makes a malignant polyp low risk | 0.1 mm; *1 mm; 5 mm; 10 mm | Also needs good grade and no vessel invasion. | When local excision is enough 2
+2 C | Colon width that defines toxic megacolon | over 4 cm; *over 6 cm; over 9 cm; over 12 cm | With fever, tachycardia and other toxicity. | Bowel diameter 2
+2 T | Start of surveillance colonoscopy in ulcerative colitis | at diagnosis; 2 years; 4 years; *8 years | Right away with primary sclerosing cholangitis, then yearly. | When to start colon screening 6
+2 C | Diverticular abscess size that gets a drain | *over 3 to 4 cm; over 6 cm; over 8 cm; over 10 cm | Smaller ones: antibiotics. | When to drain an abscess or collection 1
+3 E | Appendiceal neuroendocrine tumor size that needs right hemicolectomy | over 0.3 cm; over 0.5 cm; over 1 cm; *over 2 cm | Under 1 cm: appendectomy is enough. | Neuroendocrine tumors by size 1
+2 T | Length of adjuvant FOLFOX for high-risk stage III colon cancer | *6 months; 9 months; 12 months; 24 months | Low risk (T1-3, N1): 3 months of CAPOX is enough. | Adjuvant chemotherapy in colon cancer 5
+2 A | Age to start colonoscopy in Lynch syndrome with MLH1 or MSH2 | 10 to 12; *20 to 25; 40; 45 | Every 1 to 2 years. | When to start colon screening 3
 # Anorectal
-3 T | Time limit for excising a thrombosed external hemorrhoid | 24 hours; *72 hours; 7 days; 14 days | After that the pain is already fading.
-3 T | How long to wait for anal cancer to respond to chemoradiation | 4 weeks; 8 weeks; 12 weeks; *up to 26 weeks | Do not rush to abdominoperineal resection.
-3 E | Distal margin accepted for a low rectal cancer | *1 cm; 3 cm; 5 cm; 7 cm | 2 cm is the usual goal; upper rectum gets 5 cm of mesorectum.
-3 C | Threatened circumferential margin in rectal cancer | *1 mm or less; 5 mm; 10 mm; 20 mm | Pelvic MRI measures it.
-2 C | Largest rectal cancer suited to transanal excision | 1 cm; *3 cm; 5 cm; 7 cm | T1, well differentiated, under 30 percent of the wall.
-2 C | Share of the sphincter above which fistulotomy is unsafe | *about 30 percent; 50 percent; 70 percent; 90 percent | Even less in women with anterior fistulas.
+3 T | Time limit for excising a thrombosed external hemorrhoid | 24 hours; *72 hours; 7 days; 14 days | After that the pain is already fading. | Anal problems 1
+3 T | How long to wait for anal cancer to respond to chemoradiation | 4 weeks; 8 weeks; 12 weeks; *up to 26 weeks | Do not rush to abdominoperineal resection. | Rectal and anal cancer numbers 5
+3 E | Distal margin accepted for a low rectal cancer | *1 cm; 3 cm; 5 cm; 7 cm | 2 cm is the usual goal; upper rectum gets 5 cm of mesorectum. | Nodes and margins by GI cancer 7
+3 C | Threatened circumferential margin in rectal cancer | *1 mm or less; 5 mm; 10 mm; 20 mm | Pelvic MRI measures it. | Rectal and anal cancer numbers 1
+2 C | Largest rectal cancer suited to transanal excision | 1 cm; *3 cm; 5 cm; 7 cm | T1, well differentiated, under 30 percent of the wall. | When local excision is enough 1
+2 C | Share of the sphincter above which fistulotomy is unsafe | *about 30 percent; 50 percent; 70 percent; 90 percent | Even less in women with anterior fistulas. | Anal problems 2
 # Breast
-3 C | Cancer risk of a BI-RADS 3 lesion | *under 2 percent; 5 percent; 10 percent; 30 percent | Recheck at 6 months.
-3 E | Margin after lumpectomy for pure DCIS with radiation | no ink on tumor; *2 mm; 5 mm; 10 mm | Invasive cancer: no ink on tumor.
-3 C | Positive sentinel nodes allowed without dissection after lumpectomy and radiation | 0; *up to 2; up to 4; up to 6 | ACOSOG Z0011.
-3 A | Age that splits ultrasound first from mammogram for a breast lump | 20; *30; 40; 50 | Under this age, start with ultrasound.
-2 C | Lifetime risk that adds yearly screening MRI | 5 percent; 10 percent; 15 percent; *20 percent | Also BRCA carriers and chest radiation between 10 and 30.
-2 A | Age for removing tubes and ovaries in BRCA1 | 25 to 30; *35 to 40; 45 to 50; 55 to 60 | BRCA2: 40 to 45.
-2 E | Margin for malignant phyllodes tumor | no ink; 1 mm; 2 mm; *1 cm | No axillary surgery.
-2 T | Length of endocrine therapy for breast cancer | 6 months; 1 year; 2 years; *5 to 10 years | Tamoxifen before menopause, aromatase inhibitor after.
-2 N | Yearly risk of breast cancer with lobular carcinoma in situ | 0.1 percent; *about 1 percent; 5 percent; 10 percent | Either breast.
-3 C | Tumor size where HER2-positive or triple-negative cancer gets chemotherapy first | *2 cm; 3 cm; 4 cm; 5 cm | Or any positive node.
+3 C | Cancer risk of a BI-RADS 3 lesion | *under 2 percent; 5 percent; 10 percent; 30 percent | Recheck at 6 months. | BI-RADS 4
+3 E | Margin after lumpectomy for pure DCIS with radiation | no ink on tumor; *2 mm; 5 mm; 10 mm | Invasive cancer: no ink on tumor. | Breast margins 1
+3 C | Positive sentinel nodes allowed without dissection after lumpectomy and radiation | 0; *up to 2; up to 4; up to 6 | ACOSOG Z0011. | Axilla in breast cancer 2
+3 A | Age that splits ultrasound first from mammogram for a breast lump | 20; *30; 40; 50 | Under this age, start with ultrasound. | Breast imaging by age and risk 1
+2 C | Lifetime risk that adds yearly screening MRI | 5 percent; 10 percent; 15 percent; *20 percent | Also BRCA carriers and chest radiation between 10 and 30. | Breast imaging by age and risk 4
+2 A | Age for removing tubes and ovaries in BRCA1 | 25 to 30; *35 to 40; 45 to 50; 55 to 60 | BRCA2: 40 to 45. | BRCA and other breast risks 3
+2 E | Margin for malignant phyllodes tumor | no ink; 1 mm; 2 mm; *1 cm | No axillary surgery. | Breast margins 7
+2 T | Length of endocrine therapy for breast cancer | 6 months; 1 year; 2 years; *5 to 10 years | Tamoxifen before menopause, aromatase inhibitor after. | Drug treatment by breast cancer type 1
+2 N | Yearly risk of breast cancer with lobular carcinoma in situ | 0.1 percent; *about 1 percent; 5 percent; 10 percent | Either breast. | Risk from a benign breast biopsy 4
+3 C | Tumor size where HER2-positive or triple-negative cancer gets chemotherapy first | *2 cm; 3 cm; 4 cm; 5 cm | Or any positive node. | Drug treatment by breast cancer type 5
 # Endocrine
-3 C | Papillary cancer size up to which lobectomy is preferred | 1 cm; *2 cm; 3 cm; 5 cm | 2 to 4 cm: either. Over 4 cm: total.
-3 C | High-suspicion thyroid nodule size for FNA | 0.3 cm; *1 to 1.5 cm; 2.5 cm; 4 cm | Spongiform: about 2 cm.
-3 C | PTH drop at 10 minutes that means success | *50 percent; 65 percent; 80 percent; 95 percent | From the highest baseline (Miami criterion).
-3 A | Age under which asymptomatic hyperparathyroidism is operated on | 40; *50; 60; 70 | Also calcium over 1 above normal, stones, osteoporosis, GFR under 60.
-3 C | Calcium above normal that calls for parathyroidectomy | 0.1 mg/dL; 0.25 mg/dL; 0.5 mg/dL; *1 mg/dL | Even without symptoms.
-2 C | Urine calcium to creatinine clearance ratio in familial hypocalciuric hypercalcemia | *under 0.01; 0.05; 0.1; over 0.2 | Do not operate.
-3 C | Hounsfield units that mark a benign adrenal adenoma | *10 or less; 25; 40; 60 | Over 10: check metanephrines.
-3 C | Adrenal mass size that generally comes out | 1 cm; 2 cm; 3 cm; *over 4 cm | And any functional tumor.
-3 T | Alpha blockade before pheochromocytoma surgery | 1 day; 3 days; 5 days; *10 to 14 days | Add a beta-blocker only afterward.
-2 A | Age for thyroidectomy with RET codon 634 | first year; *by 5; by 12; by 18 | M918T (MEN 2B): first year.
+3 C | Papillary cancer size up to which lobectomy is preferred | 1 cm; *2 cm; 3 cm; 5 cm | 2 to 4 cm: either. Over 4 cm: total. | Thyroid cancer operations 1
+3 C | High-suspicion thyroid nodule size for FNA | 0.3 cm; *1 to 1.5 cm; 2.5 cm; 4 cm | Spongiform: about 2 cm. | Thyroid nodule FNA size 1
+3 C | PTH drop at 10 minutes that means success | *50 percent; 65 percent; 80 percent; 95 percent | From the highest baseline (Miami criterion). | Calcium and PTH clues 5
+3 A | Age under which asymptomatic hyperparathyroidism is operated on | 40; *50; 60; 70 | Also calcium over 1 above normal, stones, osteoporosis, GFR under 60. | When to operate for hyperparathyroidism 1
+3 C | Calcium above normal that calls for parathyroidectomy | 0.1 mg/dL; 0.25 mg/dL; 0.5 mg/dL; *1 mg/dL | Even without symptoms. | When to operate for hyperparathyroidism 2
+2 C | Urine calcium to creatinine clearance ratio in familial hypocalciuric hypercalcemia | *under 0.01; 0.05; 0.1; over 0.2 | Do not operate. | Calcium and PTH clues 1
+3 C | Hounsfield units that mark a benign adrenal adenoma | *10 or less; 25; 40; 60 | Over 10: check metanephrines. | Adrenal mass 1
+3 C | Adrenal mass size that generally comes out | 1 cm; 2 cm; 3 cm; *over 4 cm | And any functional tumor. | Adrenal mass 3
+3 T | Alpha blockade before pheochromocytoma surgery | 1 day; 3 days; 5 days; *10 to 14 days | Add a beta-blocker only afterward. | Adrenal hormone tests 5
+2 A | Age for thyroidectomy with RET codon 634 | first year; *by 5; by 12; by 18 | M918T (MEN 2B): first year. | RET mutation and thyroidectomy 2
 2 D | Starting levothyroxine after total thyroidectomy | 0.5 mcg/kg; *1.6 mcg/kg; 3 mcg/kg; 5 mcg/kg | Check TSH at 6 to 8 weeks.
-2 A | Age where differentiated thyroid cancer staging gets worse | *55; 65; 70; 75 | Under this age, the highest stage is II.
-2 C | Calcium level that suggests parathyroid cancer | over 10.5; over 11; over 12; *over 14 | With very high PTH and a palpable mass.
-2 C | Aldosterone to renin ratio that suggests primary aldosteronism | over 5; *over 20 to 30; over 100; over 500 | Then confirm and sample the veins.
+2 A | Age where differentiated thyroid cancer staging gets worse | *55; 65; 70; 75 | Under this age, the highest stage is II. | Thyroid cancer stage by age
+2 C | Calcium level that suggests parathyroid cancer | over 10.5; over 11; over 12; *over 14 | With very high PTH and a palpable mass. | Calcium and PTH clues 3
+2 C | Aldosterone to renin ratio that suggests primary aldosteronism | over 5; *over 20 to 30; over 100; over 500 | Then confirm and sample the veins. | Adrenal hormone tests 1
 # Skin and soft tissue
-3 E | Margin for melanoma in situ | no ink; *0.5 to 1 cm; 2 cm; 3 cm | No node biopsy.
-3 E | Margin for a melanoma up to 1 mm thick | 0.5 cm; *1 cm; 2 cm; 3 cm | 1 to 2 mm: 1 to 2 cm.
-3 E | Margin for a melanoma over 2 mm thick | *2 cm; 3 cm; 4 cm; 5 cm | Wider does not help.
-3 C | Melanoma thickness where sentinel node biopsy is offered | *0.8 mm; 1.5 mm; 2 mm; 4 mm | Or any ulcerated melanoma.
-2 E | Margin for a low-risk basal cell carcinoma | 1 mm; *4 mm; 1 cm; 2 cm | Low-risk squamous: 4 to 6 mm.
-3 C | Size at which a soft tissue mass needs MRI and biopsy | 1 cm; 2 cm; 3 cm; *5 cm | Or deep, growing or firm at any size.
-2 C | White count that raises suspicion of necrotizing infection | over 8,000; over 10,000; over 12,000; *over 15,000 | Together with sodium under 135.
-2 N | Greatest strength a healed wound regains | 50 percent; 65 percent; *80 percent; 100 percent | Reached after about 8 to 12 weeks.
-2 T | Days when a bowel anastomosis is weakest | *3 to 5; 8 to 10; 12 to 14; 21 to 28 | Collagen breakdown outpaces new collagen.
-2 C | Bacteria per gram of tissue that define wound infection | over 100; over 1,000; *over 100,000; over 10 million | Healing stalls above this.
+3 E | Margin for melanoma in situ | no ink; *0.5 to 1 cm; 2 cm; 3 cm | No node biopsy. | Skin cancer margins 1
+3 E | Margin for a melanoma up to 1 mm thick | 0.5 cm; *1 cm; 2 cm; 3 cm | 1 to 2 mm: 1 to 2 cm. | Skin cancer margins 2
+3 E | Margin for a melanoma over 2 mm thick | *2 cm; 3 cm; 4 cm; 5 cm | Wider does not help. | Skin cancer margins 4
+3 C | Melanoma thickness where sentinel node biopsy is offered | *0.8 mm; 1.5 mm; 2 mm; 4 mm | Or any ulcerated melanoma. | Skin cancer margins 2
+2 E | Margin for a low-risk basal cell carcinoma | 1 mm; *4 mm; 1 cm; 2 cm | Low-risk squamous: 4 to 6 mm. | Skin cancer margins 5
+3 C | Size at which a soft tissue mass needs MRI and biopsy | 1 cm; 2 cm; 3 cm; *5 cm | Or deep, growing or firm at any size. | Sarcoma and GIST 1
+2 C | White count that raises suspicion of necrotizing infection | over 8,000; over 10,000; over 12,000; *over 15,000 | Together with sodium under 135. | Necrotizing infection score (LRINEC) 2
+2 N | Greatest strength a healed wound regains | 50 percent; 65 percent; *80 percent; 100 percent | Reached after about 8 to 12 weeks. | Wound healing 5
+2 T | Days when a bowel anastomosis is weakest | *3 to 5; 8 to 10; 12 to 14; 21 to 28 | Collagen breakdown outpaces new collagen. | Wound healing 2
+2 C | Bacteria per gram of tissue that define wound infection | over 100; over 1,000; *over 100,000; over 10 million | Healing stalls above this. | Wound healing 6
 # Critical care
-3 D | Tidal volume in ARDS | *6 mL/kg; 8 mL/kg; 10 mL/kg; 12 mL/kg | Predicted body weight, from height.
-3 C | Plateau pressure limit | 20; *30; 40; 50 | In cm of water.
-3 C | PaO2 to FiO2 ratio at or below which ARDS is severe | 50; *100; 200; 300 | Mild 201 to 300, moderate 101 to 200.
-3 C | PaO2 to FiO2 ratio under which to prone | *150; 200; 250; 300 | At least 16 hours a day.
-3 C | Rapid shallow breathing index that predicts extubation | under 50; *under 105; under 150; under 200 | Breaths per minute divided by tidal volume in liters.
-3 D | First fluid dose in septic shock | 5 mL/kg; 10 mL/kg; 20 mL/kg; *30 mL/kg | Balanced crystalloid in the first 3 hours.
-3 C | MAP target in septic shock | 55; *65; 75; 85 | 60 to 65 is suggested at age 65 and over.
-3 T | Antibiotics in septic shock | *within 1 hour; within 3 hours; within 6 hours; after cultures return | Draw cultures first if that causes no delay.
-3 C | Bladder pressure that, with organ failure, defines compartment syndrome | over 5; over 10; over 12; *over 20 | Intra-abdominal hypertension starts at 12.
-2 C | Abdominal perfusion pressure goal | 30; 40; 50; *60 | MAP minus bladder pressure.
-3 D | IM epinephrine for anaphylaxis in an adult | 0.1 mg; *0.3 to 0.5 mg; 1 mg; 3 mg | In the thigh. Repeat every 5 to 15 minutes.
-3 D | IV epinephrine in cardiac arrest | *1 mg; 3 mg; 5 mg; 10 mg | Every 3 to 5 minutes.
-3 D | Hydrocortisone for adrenal crisis | 5 mg; 15 mg; 30 mg; *100 mg | IV now, before the cortisol result.
-2 T | Treatment of ventilator-associated pneumonia | 3 days; *7 days; 14 days; 21 days | Narrow by culture.
-2 C | Glucose ceiling in the ICU and around surgery | 110; 130; 150; *180 | Tighter control causes hypoglycemia and deaths.
-2 N | Normal mixed venous oxygen saturation | 40 percent; 55 percent; *about 70 percent; 90 percent | Low means poor delivery; high in sepsis or cyanide.
-3 C | FENa that points to a dry kidney | *under 1 percent; 2 to 3 percent; over 3 percent; over 5 percent | Over 2 percent is tubular necrosis.
-2 C | CK that raises concern for kidney injury in rhabdomyolysis | over 200; over 500; over 1,000; *over 5,000 | Fluids to a urine output of 200 to 300 mL per hour.
-2 A | Head-of-bed angle to prevent ventilator pneumonia | 10 degrees; *30 to 45 degrees; 60 degrees; 90 degrees | Plus daily sedation breaks.
+3 D | Tidal volume in ARDS | *6 mL/kg; 8 mL/kg; 10 mL/kg; 12 mL/kg | Predicted body weight, from height. | Ventilator targets 1
+3 C | Plateau pressure limit | 20; *30; 40; 50 | In cm of water. | Ventilator targets 3
+3 C | PaO2 to FiO2 ratio at or below which ARDS is severe | 50; *100; 200; 300 | Mild 201 to 300, moderate 101 to 200. | ARDS 3
+3 C | PaO2 to FiO2 ratio under which to prone | *150; 200; 250; 300 | At least 16 hours a day. | ARDS 4
+3 C | Rapid shallow breathing index that predicts extubation | under 50; *under 105; under 150; under 200 | Breaths per minute divided by tidal volume in liters. | Ventilator targets 5
+3 D | First fluid dose in septic shock | 5 mL/kg; 10 mL/kg; 20 mL/kg; *30 mL/kg | Balanced crystalloid in the first 3 hours. | Septic shock 2
+3 C | MAP target in septic shock | 55; *65; 75; 85 | 60 to 65 is suggested at age 65 and over. | Blood pressure and heart rate goals 2
+3 T | Antibiotics in septic shock | *within 1 hour; within 3 hours; within 6 hours; after cultures return | Draw cultures first if that causes no delay. | Septic shock 1
+3 C | Bladder pressure that, with organ failure, defines compartment syndrome | over 5; over 10; over 12; *over 20 | Intra-abdominal hypertension starts at 12. | Tense abdomen grades 5
+2 C | Abdominal perfusion pressure goal | 30; 40; 50; *60 | MAP minus bladder pressure. | Tense abdomen grades 6
+3 D | IM epinephrine for anaphylaxis in an adult | 0.1 mg; *0.3 to 0.5 mg; 1 mg; 3 mg | In the thigh. Repeat every 5 to 15 minutes. | Emergency drug doses 1
+3 D | IV epinephrine in cardiac arrest | *1 mg; 3 mg; 5 mg; 10 mg | Every 3 to 5 minutes. | Emergency drug doses 2
+3 D | Hydrocortisone for adrenal crisis | 5 mg; 15 mg; 30 mg; *100 mg | IV now, before the cortisol result. | Emergency drug doses 3
+2 T | Treatment of ventilator-associated pneumonia | 3 days; *7 days; 14 days; 21 days | Narrow by culture. | How long to give antibiotics 2
+2 C | Glucose ceiling in the ICU and around surgery | 110; 130; 150; *180 | Tighter control causes hypoglycemia and deaths. | Glucose goals 2
+2 N | Normal mixed venous oxygen saturation | 40 percent; 55 percent; *about 70 percent; 90 percent | Low means poor delivery; high in sepsis or cyanide. | Cardiac numbers in shock 5
+3 C | FENa that points to a dry kidney | *under 1 percent; 2 to 3 percent; over 3 percent; over 5 percent | Over 2 percent is tubular necrosis. | Low urine output 1
+2 C | CK that raises concern for kidney injury in rhabdomyolysis | over 200; over 500; over 1,000; *over 5,000 | Fluids to a urine output of 200 to 300 mL per hour. | Urine output goals 6
+2 A | Head-of-bed angle to prevent ventilator pneumonia | 10 degrees; *30 to 45 degrees; 60 degrees; 90 degrees | Plus daily sedation breaks. | Ventilator targets 6
 # Trauma
-3 C | First chest tube output that means thoracotomy | 300 mL; 600 mL; 1,000 mL; *1,500 mL | Or 200 mL per hour for 2 to 4 hours.
-3 C | GCS that means intubate | 5 or less; *8 or less; 10 or less; 12 or less | Motor score is the best predictor.
-3 T | Tranexamic acid must start within | 1 hour; *3 hours; 8 hours; 24 hours | Later dosing may cause harm.
-3 C | Ankle-brachial index that calls for CT angiography after injury | *under 0.9; under 1.0; under 1.1; under 1.2 | Hard signs skip the scan.
-3 C | Intracranial pressure to treat | *over 22; over 30; over 35; over 40 | Monitor in severe injury with an abnormal CT.
-3 C | Cerebral perfusion pressure goal | 40 to 50; *60 to 70; 80 to 90; 100 to 110 | MAP minus ICP.
-2 T | Seizure prophylaxis after severe brain injury | 24 hours; *7 days; 30 days; 6 months | Prevents early seizures only.
-3 C | Compartment delta pressure that means fasciotomy | *under 30; under 45; under 60; under 75 | Diastolic pressure minus compartment pressure.
-3 T | Warm ischemia of a limb before damage becomes permanent | *6 hours; 12 hours; 18 hours; 24 hours | Do fasciotomy with late reperfusion.
-3 N | Body surface of one whole arm in an adult | 4.5 percent; *9 percent; 14 percent; 18 percent | Leg 18, front of trunk 18, back 18, head 9.
-3 D | Starting fluid for adult burns in ATLS | 1 mL/kg per percent; *2 mL/kg per percent; 6 mL/kg per percent; 8 mL/kg per percent | Half in 8 hours from the burn. Pediatric 3, electrical 4.
-3 C | Urine output goal in an adult burn patient | 0.1 mL/kg per hour; *0.5 mL/kg per hour; 2 mL/kg per hour; 4 mL/kg per hour | Small children: 1.
-2 C | Burn size that needs formal fluid resuscitation in adults | *20 percent; 30 percent; 40 percent; 50 percent | Second and third degree only.
-3 N | Blood loss when systolic pressure starts to fall | 10 percent; 15 percent; *about 30 percent; 50 percent | Class III hemorrhage.
-2 N | Blood loss before a child becomes hypotensive | 10 percent; 20 percent; 30 percent; *about 45 percent | Tachycardia comes first.
-2 D | Crystalloid bolus for a child in shock | 5 mL/kg; 10 mL/kg; *20 mL/kg; 40 mL/kg | Then blood at 10 mL/kg.
-2 T | Fetal monitoring after trauma | 1 hour; *at least 4 hours; 12 hours; 48 hours | From 20 to 24 weeks on.
-3 C | Systolic pressure that counts as shock in an older trauma patient | under 80; under 90; *under 110; under 130 | Beta-blockers hide tachycardia.
-2 T | Resuscitative cesarean should deliver by | 1 minute; *5 minutes; 15 minutes; 30 minutes | From the start of maternal arrest.
-2 C | Subdural hematoma that needs evacuation | 5 mm thick; *over 10 mm thick or 5 mm shift; over 20 mm thick; over 15 mm shift | Or a falling GCS.
-2 T | Foley drainage for an extraperitoneal bladder rupture | 3 days; *10 to 14 days; 6 weeks; 3 months | Then cystogram.
+3 C | First chest tube output that means thoracotomy | 300 mL; 600 mL; 1,000 mL; *1,500 mL | Or 200 mL per hour for 2 to 4 hours. | Chest tube numbers 1
+3 C | GCS that means intubate | 5 or less; *8 or less; 10 or less; 12 or less | Motor score is the best predictor. | Severe brain injury 1
+3 T | Tranexamic acid must start within | 1 hour; *3 hours; 8 hours; 24 hours | Later dosing may cause harm. | Trauma clocks 1
+3 C | Ankle-brachial index that calls for CT angiography after injury | *under 0.9; under 1.0; under 1.1; under 1.2 | Hard signs skip the scan. | Ankle-brachial index 6
+3 C | Intracranial pressure to treat | *over 22; over 30; over 35; over 40 | Monitor in severe injury with an abnormal CT. | Severe brain injury 2
+3 C | Cerebral perfusion pressure goal | 40 to 50; *60 to 70; 80 to 90; 100 to 110 | MAP minus ICP. | Severe brain injury 3
+2 T | Seizure prophylaxis after severe brain injury | 24 hours; *7 days; 30 days; 6 months | Prevents early seizures only. | Severe brain injury 5
+3 C | Compartment delta pressure that means fasciotomy | *under 30; under 45; under 60; under 75 | Diastolic pressure minus compartment pressure. | Limb compartment syndrome 1
+3 T | Warm ischemia of a limb before damage becomes permanent | *6 hours; 12 hours; 18 hours; 24 hours | Do fasciotomy with late reperfusion. | Trauma clocks 2
+3 N | Body surface of one whole arm in an adult | 4.5 percent; *9 percent; 14 percent; 18 percent | Leg 18, front of trunk 18, back 18, head 9. | Burn size (rule of nines) 2
+3 D | Starting fluid for adult burns in ATLS | 1 mL/kg per percent; *2 mL/kg per percent; 6 mL/kg per percent; 8 mL/kg per percent | Half in 8 hours from the burn. Pediatric 3, electrical 4. | Burn fluids 1
+3 C | Urine output goal in an adult burn patient | 0.1 mL/kg per hour; *0.5 mL/kg per hour; 2 mL/kg per hour; 4 mL/kg per hour | Small children: 1. | Urine output goals 4
+2 C | Burn size that needs formal fluid resuscitation in adults | *20 percent; 30 percent; 40 percent; 50 percent | Second and third degree only. | Burn fluids 4
+3 N | Blood loss when systolic pressure starts to fall | 10 percent; 15 percent; *about 30 percent; 50 percent | Class III hemorrhage. | Classes of hemorrhage 3
+2 N | Blood loss before a child becomes hypotensive | 10 percent; 20 percent; 30 percent; *about 45 percent | Tachycardia comes first. | Classes of hemorrhage 5
+2 D | Crystalloid bolus for a child in shock | 5 mL/kg; 10 mL/kg; *20 mL/kg; 40 mL/kg | Then blood at 10 mL/kg. | Child resuscitation 1
+2 T | Fetal monitoring after trauma | 1 hour; *at least 4 hours; 12 hours; 48 hours | From 20 to 24 weeks on. | Trauma clocks 6
+3 C | Systolic pressure that counts as shock in an older trauma patient | under 80; under 90; *under 110; under 130 | Beta-blockers hide tachycardia. | Blood pressure and heart rate goals 7
+2 T | Resuscitative cesarean should deliver by | 1 minute; *5 minutes; 15 minutes; 30 minutes | From the start of maternal arrest. | Trauma clocks 5
+2 C | Subdural hematoma that needs evacuation | 5 mm thick; *over 10 mm thick or 5 mm shift; over 20 mm thick; over 15 mm shift | Or a falling GCS. | Severe brain injury 7
+2 T | Foley drainage for an extraperitoneal bladder rupture | 3 days; *10 to 14 days; 6 weeks; 3 months | Then cystogram. | How long to leave drains and catheters 1
 # Vascular
-3 C | Aortic aneurysm repair size in men | 3.5 cm; 4.5 cm; 5.0 cm; *5.5 cm | Or growth over 0.5 cm in 6 months, or symptoms.
-3 C | Aortic aneurysm repair size in women | 4.0 cm; *5.0 cm; 6.0 cm; 6.5 cm | Women rupture at smaller sizes.
-3 A | Age to screen men who ever smoked for aortic aneurysm | 45 to 55; 55 to 65; *65 to 75; 80 to 90 | One ultrasound.
-3 C | Lowest symptomatic carotid stenosis that benefits from surgery | 20 percent or more; *50 percent or more; 90 percent or more; 100 percent | Greatest gain at 70 to 99 percent.
-3 T | Endarterectomy after a TIA or small stroke | *within 2 weeks; 6 weeks; 3 months; 6 months | Stroke risk is highest early.
-2 C | Peak systolic velocity that suggests 70 percent carotid stenosis | *over 230 cm/s; over 300 cm/s; over 400 cm/s; over 500 cm/s | 125 marks about 50 percent.
-2 C | Greatest acceptable stroke and death risk for asymptomatic endarterectomy | 1 percent; *3 percent; 10 percent; 15 percent | 6 percent if symptomatic.
-3 C | Ankle-brachial index in rest pain | *under 0.4; 0.5 to 0.7; 0.8; over 1.4 | 0.4 to 0.9 is claudication.
-2 C | Ankle-brachial index that means calcified vessels | under 0.4; 0.9; 1.0; *over 1.4 | Use toe pressures.
-2 C | Popliteal aneurysm size for repair | 1 cm; *2 cm; 4 cm; 6 cm | Smaller with thrombus or symptoms.
-3 T | Anticoagulation for a provoked DVT | *3 months; 9 months; 18 months; lifelong | Longer if unprovoked or with cancer.
-2 T | Fondaparinux for a long superficial vein clot | 7 days; *45 days; 90 days; 180 days | For clots of 5 cm or more.
-2 C | Venous reflux time that is abnormal in superficial veins | 0.1 seconds; *over 0.5 seconds; over 3 seconds; over 10 seconds | Over 1 second in the femoral and popliteal veins.
-3 N | The number in the rule for a mature dialysis fistula | 3; 4; 5; *6 | 600 mL per minute, 6 mm wide, under 6 mm deep, at 6 weeks.
-3 C | Goal heart rate in aortic dissection | *under 60; under 80; under 100; under 120 | Systolic 100 to 120. Esmolol first.
+3 C | Aortic aneurysm repair size in men | 3.5 cm; 4.5 cm; 5.0 cm; *5.5 cm | Or growth over 0.5 cm in 6 months, or symptoms. | Aneurysm repair sizes 1
+3 C | Aortic aneurysm repair size in women | 4.0 cm; *5.0 cm; 6.0 cm; 6.5 cm | Women rupture at smaller sizes. | Aneurysm repair sizes 2
+3 A | Age to screen men who ever smoked for aortic aneurysm | 45 to 55; 55 to 65; *65 to 75; 80 to 90 | One ultrasound. | Aortic aneurysm follow-up 1
+3 C | Lowest symptomatic carotid stenosis that benefits from surgery | 20 percent or more; *50 percent or more; 90 percent or more; 100 percent | Greatest gain at 70 to 99 percent. | Carotid stenosis 1
+3 T | Endarterectomy after a TIA or small stroke | *within 2 weeks; 6 weeks; 3 months; 6 months | Stroke risk is highest early. | Carotid stenosis 4
+2 C | Peak systolic velocity that suggests 70 percent carotid stenosis | *over 230 cm/s; over 300 cm/s; over 400 cm/s; over 500 cm/s | 125 marks about 50 percent. | Carotid ultrasound velocity 3
+2 C | Greatest acceptable stroke and death risk for asymptomatic endarterectomy | 1 percent; *3 percent; 10 percent; 15 percent | 6 percent if symptomatic. | Carotid stenosis 2
+3 C | Ankle-brachial index in rest pain | *under 0.4; 0.5 to 0.7; 0.8; over 1.4 | 0.4 to 0.9 is claudication. | Ankle-brachial index 5
+2 C | Ankle-brachial index that means calcified vessels | under 0.4; 0.9; 1.0; *over 1.4 | Use toe pressures. | Ankle-brachial index 1
+2 C | Popliteal aneurysm size for repair | 1 cm; *2 cm; 4 cm; 6 cm | Smaller with thrombus or symptoms. | Aneurysm repair sizes 7
+3 T | Anticoagulation for a provoked DVT | *3 months; 9 months; 18 months; lifelong | Longer if unprovoked or with cancer. | Treating a vein clot 1
+2 T | Fondaparinux for a long superficial vein clot | 7 days; *45 days; 90 days; 180 days | For clots of 5 cm or more. | Treating a vein clot 4
+2 C | Venous reflux time that is abnormal in superficial veins | 0.1 seconds; *over 0.5 seconds; over 3 seconds; over 10 seconds | Over 1 second in the femoral and popliteal veins. | Vein reflux time 1
+3 N | The number in the rule for a mature dialysis fistula | 3; 4; 5; *6 | 600 mL per minute, 6 mm wide, under 6 mm deep, at 6 weeks. | Dialysis fistula
+3 C | Goal heart rate in aortic dissection | *under 60; under 80; under 100; under 120 | Systolic 100 to 120. Esmolol first. | Blood pressure and heart rate goals 1
 # Thoracic
-3 A | Ages for yearly low-dose CT lung screening | 40 to 70; *50 to 80; 60 to 75; 65 to 85 | 20 pack-years, still smoking or quit within 15 years.
-3 C | Pleural fluid pH that means drain a parapneumonic effusion | *under 7.2; under 7.3; under 7.4; under 7.5 | Also low glucose, positive stain or pus.
-3 C | Triglycerides that confirm chylothorax | *over 110; over 250; over 500; over 1,000 | In mg/dL.
-3 C | Predicted postoperative FEV1 that is high risk for lung resection | *under 30 percent; under 50 percent; under 70 percent; under 90 percent | Over 60 percent is safe.
-2 C | VO2 max that rules out major lung resection | *under 10; under 15; under 20; under 30 | In mL/kg per minute. Over 20 is safe.
-2 C | Pleural to serum protein ratio of an exudate | over 0.2; *over 0.5; over 0.8; over 1.0 | Or LDH ratio over 0.6.
-2 C | Lung cancer size suited to sublobar resection | *up to 2 cm; up to 4 cm; up to 5 cm; up to 7 cm | Peripheral and node negative.
-2 T | Air leak that calls for VATS in spontaneous pneumothorax | 1 day; 2 days; 3 days; *over 5 days | Also a second episode.
+3 A | Ages for yearly low-dose CT lung screening | 40 to 70; *50 to 80; 60 to 75; 65 to 85 | 20 pack-years, still smoking or quit within 15 years. | Lung cancer and nodules 1
+3 C | Pleural fluid pH that means drain a parapneumonic effusion | *under 7.2; under 7.3; under 7.4; under 7.5 | Also low glucose, positive stain or pus. | Pleural fluid 3
+3 C | Triglycerides that confirm chylothorax | *over 110; over 250; over 500; over 1,000 | In mg/dL. | Pleural fluid 5
+3 C | Predicted postoperative FEV1 that is high risk for lung resection | *under 30 percent; under 50 percent; under 70 percent; under 90 percent | Over 60 percent is safe. | Lung resection fitness 1
+2 C | VO2 max that rules out major lung resection | *under 10; under 15; under 20; under 30 | In mL/kg per minute. Over 20 is safe. | Lung resection fitness 3
+2 C | Pleural to serum protein ratio of an exudate | over 0.2; *over 0.5; over 0.8; over 1.0 | Or LDH ratio over 0.6. | Pleural fluid 1
+2 C | Lung cancer size suited to sublobar resection | *up to 2 cm; up to 4 cm; up to 5 cm; up to 7 cm | Peripheral and node negative. | Lung cancer and nodules 5
+2 T | Air leak that calls for VATS in spontaneous pneumothorax | 1 day; 2 days; 3 days; *over 5 days | Also a second episode. | Chest tube numbers 4
 # Pediatric, urology and gynecology
-3 C | Pyloric muscle thickness in pyloric stenosis | over 1 mm; *over 3 to 4 mm; over 7 mm; over 10 mm | Channel over 15 to 17 mm long.
-2 C | Chloride to reach before pyloromyotomy | 70; 80; 90; *100 | With bicarbonate under 30.
-2 T | Kasai operation works best before | 14 days; 30 days; *60 days; 6 months | For biliary atresia.
-2 T | Orchiopexy age | at birth; *6 to 18 months; 5 years; 10 years | Lowers infertility and cancer risk.
-3 T | Testicular torsion: high salvage within | *6 hours; 24 hours; 36 hours; 48 hours | Do not wait for ultrasound.
-2 T | No meconium by this time suggests Hirschsprung disease | 6 hours; 12 hours; *48 hours; 7 days | Most newborns pass it within 24 hours.
-2 C | Renal cell cancer size up to which partial nephrectomy is preferred | 2 cm; 3 cm; 5 cm; *7 cm | If it is technically possible.
-2 C | hCG above which a normal pregnancy should show on transvaginal ultrasound | 100; 500; 1,000; *about 3,500 | An empty uterus above this suggests ectopic.
-2 C | Pneumoperitoneum pressure in pregnancy | 5 mmHg; *10 to 15 mmHg; 20 mmHg; 25 mmHg | Tilt left after 20 weeks.
+3 C | Pyloric muscle thickness in pyloric stenosis | over 1 mm; *over 3 to 4 mm; over 7 mm; over 10 mm | Channel over 15 to 17 mm long. | Pyloric stenosis 1
+2 C | Chloride to reach before pyloromyotomy | 70; 80; 90; *100 | With bicarbonate under 30. | Pyloric stenosis 4
+2 T | Kasai operation works best before | 14 days; 30 days; *60 days; 6 months | For biliary atresia. | Children's problems: when to repair 4
+2 T | Orchiopexy age | at birth; *6 to 18 months; 5 years; 10 years | Lowers infertility and cancer risk. | Children's problems: when to repair 3
+3 T | Testicular torsion: high salvage within | *6 hours; 24 hours; 36 hours; 48 hours | Do not wait for ultrasound. | Emergencies in children 1
+2 T | No meconium by this time suggests Hirschsprung disease | 6 hours; 12 hours; *48 hours; 7 days | Most newborns pass it within 24 hours. | Emergencies in children 4
+2 C | Renal cell cancer size up to which partial nephrectomy is preferred | 2 cm; 3 cm; 5 cm; *7 cm | If it is technically possible. | Kidney mass and stones 2
+2 C | hCG above which a normal pregnancy should show on transvaginal ultrasound | 100; 500; 1,000; *about 3,500 | An empty uterus above this suggests ectopic. | Ectopic pregnancy 1
+2 C | Pneumoperitoneum pressure in pregnancy | 5 mmHg; *10 to 15 mmHg; 20 mmHg; 25 mmHg | Tilt left after 20 weeks. | Surgery in pregnancy 1
 # Fluids, electrolytes and nutrition
-3 D | Hourly maintenance fluid for a 70 kg adult | 50 mL; 70 mL; 90 mL; *110 mL | 4-2-1 rule: weight plus 40.
-3 N | Sodium in normal saline | *154; 170; 185; 200 | Equal chloride, so it causes acidosis.
-2 N | Sodium in lactated Ringer | 77; 100; *130; 154 | Potassium 4, chloride 109.
-3 C | Largest safe rise in chronic low sodium over 24 hours | 4; *8; 16; 24 | Faster causes osmotic demyelination.
-3 C | Quick sodium rise that stops seizures | 1 to 2; *4 to 6; 10 to 12; 15 to 20 | 3 percent saline, 100 to 150 mL boluses.
-2 D | Fastest usual IV potassium through a central line | *20 mEq per hour; 40 mEq per hour; 60 mEq per hour; 80 mEq per hour | On a monitor. Peripheral: 10.
-2 N | Calcium correction for each 1 g albumin under 4 | 0.2; 0.5; *0.8; 1.5 | Ionized calcium is better.
-2 N | Sodium correction for each 100 of glucose above 100 | 0.4; 0.8; *1.6; 5 | Add it to the measured sodium.
-2 N | Normal anion gap | 4; *12; 20; 28 | Add 2.5 for each gram albumin is low.
-3 N | Expected PaCO2 when bicarbonate is 12 | 18; 22; *26; 34 | Winter: 1.5 x bicarbonate + 8, plus or minus 2.
-3 D | Daily calories for most surgical patients | 10 to 15 kcal/kg; *25 to 30 kcal/kg; 40 to 45 kcal/kg; 55 to 60 kcal/kg | Refeeding risk: start at 10 to 20.
-3 D | Daily protein in critical illness | *1.2 to 2 g/kg; 3 g/kg; 4 g/kg; 5 g/kg | Up to 2 to 2.5 in burns.
-3 N | Calories in 1 g of dextrose | *3.4; 4; 7; 9 | Protein 4, fat 9.
-2 N | Respiratory quotient that means overfeeding | over 0.7; over 0.8; over 0.85; *over 1.0 | Extra CO2 slows weaning.
-2 N | Grams of protein that hold 1 g of nitrogen | 4; *6.25; 9; 12.5 | Balance: protein / 6.25 minus (urine urea nitrogen + 4).
-3 T | When to start parenteral nutrition in a well-nourished patient | day 1; day 2; day 4; *about day 7 | Sooner if malnourished.
-2 C | Weight loss in 6 months that marks malnutrition | 2 percent; 4 percent; 6 percent; *over 10 percent | Better than albumin.
-2 C | Gastric residual that should not stop feeding | under 50 mL; under 100 mL; *under 500 mL; under 2,000 mL | Unless there is vomiting or distension.
+3 D | Hourly maintenance fluid for a 70 kg adult | 50 mL; 70 mL; 90 mL; *110 mL | 4-2-1 rule: weight plus 40. | Maintenance fluid (4-2-1) 4
+3 N | Sodium in normal saline | *154; 170; 185; 200 | Equal chloride, so it causes acidosis. | What is in IV fluids 1
+2 N | Sodium in lactated Ringer | 77; 100; *130; 154 | Potassium 4, chloride 109. | What is in IV fluids 2
+3 C | Largest safe rise in chronic low sodium over 24 hours | 4; *8; 16; 24 | Faster causes osmotic demyelination. | Changing the sodium 2
+3 C | Quick sodium rise that stops seizures | 1 to 2; *4 to 6; 10 to 12; 15 to 20 | 3 percent saline, 100 to 150 mL boluses. | Changing the sodium 1
+2 D | Fastest usual IV potassium through a central line | *20 mEq per hour; 40 mEq per hour; 60 mEq per hour; 80 mEq per hour | On a monitor. Peripheral: 10. | Potassium 2
+2 N | Calcium correction for each 1 g albumin under 4 | 0.2; 0.5; *0.8; 1.5 | Ionized calcium is better. | Lab corrections 1
+2 N | Sodium correction for each 100 of glucose above 100 | 0.4; 0.8; *1.6; 5 | Add it to the measured sodium. | Lab corrections 2
+2 N | Normal anion gap | 4; *12; 20; 28 | Add 2.5 for each gram albumin is low. | Lab corrections 3
+3 N | Expected PaCO2 when bicarbonate is 12 | 18; 22; *26; 34 | Winter: 1.5 x bicarbonate + 8, plus or minus 2. | Expected compensation 1
+3 D | Daily calories for most surgical patients | 10 to 15 kcal/kg; *25 to 30 kcal/kg; 40 to 45 kcal/kg; 55 to 60 kcal/kg | Refeeding risk: start at 10 to 20. | Daily nutrition needs 2
+3 D | Daily protein in critical illness | *1.2 to 2 g/kg; 3 g/kg; 4 g/kg; 5 g/kg | Up to 2 to 2.5 in burns. | Daily nutrition needs 3
+3 N | Calories in 1 g of dextrose | *3.4; 4; 7; 9 | Protein 4, fat 9. | Calories and breathing by fuel 3
+2 N | Respiratory quotient that means overfeeding | over 0.7; over 0.8; over 0.85; *over 1.0 | Extra CO2 slows weaning. | Calories and breathing by fuel 6
+2 N | Grams of protein that hold 1 g of nitrogen | 4; *6.25; 9; 12.5 | Balance: protein / 6.25 minus (urine urea nitrogen + 4). | Feeding numbers 6
+3 T | When to start parenteral nutrition in a well-nourished patient | day 1; day 2; day 4; *about day 7 | Sooner if malnourished. | Feeding numbers 2
+2 C | Weight loss in 6 months that marks malnutrition | 2 percent; 4 percent; 6 percent; *over 10 percent | Better than albumin. | Feeding numbers 5
+2 C | Gastric residual that should not stop feeding | under 50 mL; under 100 mL; *under 500 mL; under 2,000 mL | Unless there is vomiting or distension. | Feeding numbers 4
 # Blood, infection and perioperative care
-3 C | Hemoglobin to transfuse in a stable patient | 6; *7; 9; 10 | 8 with heart disease or before heart or orthopedic surgery.
-3 C | Lowest platelet count accepted for most operations | *50,000; 100,000; 150,000; 200,000 | 100,000 for brain or eye surgery.
-2 C | Platelets to give prophylactically without bleeding | *under 10,000; under 30,000; under 50,000; under 100,000 | Not in TTP or HIT.
-2 C | Fibrinogen that calls for cryoprecipitate in bleeding | under 50; *under 150; under 300; under 400 | In mg/dL.
-2 D | Protamine dose for 100 units of heparin | 0.1 mg; *1 mg; 10 mg; 100 mg | Only partly reverses enoxaparin.
-3 T | Days on heparin when HIT typically appears | 0 to 1; 1 to 2; 3 to 4; *5 to 10 | Sooner with recent exposure. Platelets fall over 50 percent.
-3 T | TRALI starts within | *6 hours; 24 hours; 3 days; 10 days | Delayed hemolysis: 5 to 10 days.
-3 T | Cefazolin before incision | *within 60 minutes; within 2 hours; within 4 hours; the night before | Vancomycin: within 120 minutes.
-3 T | Cefazolin is repeated in surgery every | 1 hour; 2 hours; 3 hours; *4 hours | Or after 1,500 mL of blood loss. 3 g over 120 kg.
-3 T | Antibiotics after good source control of intra-abdominal infection | 1 day; *4 days; 10 days; 14 days | STOP-IT trial.
-2 T | Treatment of candidemia after the first negative culture | 3 days; 5 days; 7 days; *14 days | Remove the line; eye exam.
-3 T | HIV prophylaxis after a needlestick must start within | *72 hours; 5 days; 7 days; 14 days | Best within 2 hours. Three drugs for 28 days.
-2 N | Risk of HIV from a needlestick with infected blood | 0.03 percent; *0.3 percent; 3 percent; 30 percent | Hepatitis C 1 to 2 percent, hepatitis B up to 30.
-2 T | Tetanus booster for a dirty wound if the last was over | 1 year; *5 years; 15 years; 20 years | 10 years for a clean wound.
-3 T | Stop warfarin before elective surgery | 1 day; 2 days; 3 days; *5 days | Bridge only high-risk patients.
-3 T | Stop apixaban before high-bleeding-risk surgery | 12 hours; *2 days; 5 days; 7 days | With normal kidneys. 1 day for low risk.
-2 T | Stop clopidogrel before surgery | 1 day; 2 days; *5 to 7 days; 14 days | Keep aspirin in most patients with stents.
-2 T | Stop SGLT2 inhibitors before surgery | the morning of; 1 day; *3 to 4 days; 14 days | Prevents ketoacidosis with normal glucose.
-3 T | Delay elective surgery after a heart attack | 2 weeks; *60 days; 6 months; 2 years | At least.
-2 T | Ideal delay of elective surgery after a drug-eluting stent | *6 to 12 months; 2 years; 3 years; 5 years | 30 days for bare metal; 3 months if time-sensitive.
-3 C | Exercise capacity that needs no cardiac testing | *4 METs; 7 METs; 10 METs; 12 METs | Climbing two flights of stairs.
-3 T | Enoxaparin after major abdominal or pelvic cancer surgery | 3 days; 7 days; 14 days; *4 weeks | Total length.
-3 D | Maximum lidocaine without epinephrine | *4 to 5 mg/kg; 7 mg/kg; 10 mg/kg; 15 mg/kg | 7 mg/kg with epinephrine.
-2 D | Maximum plain bupivacaine | 0.5 mg/kg; *2.5 mg/kg; 5 mg/kg; 7 mg/kg | 3 mg/kg with epinephrine.
-2 N | Milligrams per mL in a 1 percent solution | 1; *10; 100; 1,000 | So 0.25 percent is 2.5 mg per mL.
-2 D | First dantrolene dose in malignant hyperthermia | 0.25 mg/kg; *2.5 mg/kg; 10 mg/kg; 25 mg/kg | Repeat until it settles.
-3 C | PaCO2 that makes an apnea test positive | *60; 80; 100; 120 | And 20 above baseline, with no breath.
-2 T | Longest usual cold time for a heart transplant | *4 to 6 hours; 12 hours; 24 hours; 36 hours | Liver 12, kidney 24 to 36.
+3 C | Hemoglobin to transfuse in a stable patient | 6; *7; 9; 10 | 8 with heart disease or before heart or orthopedic surgery. | When to transfuse red cells 1
+3 C | Lowest platelet count accepted for most operations | *50,000; 100,000; 150,000; 200,000 | 100,000 for brain or eye surgery. | Platelet thresholds 5
+2 C | Platelets to give prophylactically without bleeding | *under 10,000; under 30,000; under 50,000; under 100,000 | Not in TTP or HIT. | Platelet thresholds 1
+2 C | Fibrinogen that calls for cryoprecipitate in bleeding | under 50; *under 150; under 300; under 400 | In mg/dL. | What to replace in bleeding 2
+2 D | Protamine dose for 100 units of heparin | 0.1 mg; *1 mg; 10 mg; 100 mg | Only partly reverses enoxaparin. | Emergency drug doses 6
+3 T | Days on heparin when HIT typically appears | 0 to 1; 1 to 2; 3 to 4; *5 to 10 | Sooner with recent exposure. Platelets fall over 50 percent. | Suspecting HIT (4Ts) 2
+3 T | TRALI starts within | *6 hours; 24 hours; 3 days; 10 days | Delayed hemolysis: 5 to 10 days. | Transfusion reactions by time 4
+3 T | Cefazolin before incision | *within 60 minutes; within 2 hours; within 4 hours; the night before | Vancomycin: within 120 minutes. | Antibiotics before incision 1
+3 T | Cefazolin is repeated in surgery every | 1 hour; 2 hours; 3 hours; *4 hours | Or after 1,500 mL of blood loss. 3 g over 120 kg. | Antibiotics before incision 1
+3 T | Antibiotics after good source control of intra-abdominal infection | 1 day; *4 days; 10 days; 14 days | STOP-IT trial. | How long to give antibiotics 1
+2 T | Treatment of candidemia after the first negative culture | 3 days; 5 days; 7 days; *14 days | Remove the line; eye exam. | How long to give antibiotics 5
+3 T | HIV prophylaxis after a needlestick must start within | *72 hours; 5 days; 7 days; 14 days | Best within 2 hours. Three drugs for 28 days. | After a needlestick 3
+2 N | Risk of HIV from a needlestick with infected blood | 0.03 percent; *0.3 percent; 3 percent; 30 percent | Hepatitis C 1 to 2 percent, hepatitis B up to 30. | After a needlestick 3
+2 T | Tetanus booster for a dirty wound if the last was over | 1 year; *5 years; 15 years; 20 years | 10 years for a clean wound. | Tetanus 2
+3 T | Stop warfarin before elective surgery | 1 day; 2 days; 3 days; *5 days | Bridge only high-risk patients. | Drugs to stop before surgery 1
+3 T | Stop apixaban before high-bleeding-risk surgery | 12 hours; *2 days; 5 days; 7 days | With normal kidneys. 1 day for low risk. | Drugs to stop before surgery 2
+2 T | Stop clopidogrel before surgery | 1 day; 2 days; *5 to 7 days; 14 days | Keep aspirin in most patients with stents. | Drugs to stop before surgery 4
+2 T | Stop SGLT2 inhibitors before surgery | the morning of; 1 day; *3 to 4 days; 14 days | Prevents ketoacidosis with normal glucose. | Drugs to stop before surgery 9
+3 T | Delay elective surgery after a heart attack | 2 weeks; *60 days; 6 months; 2 years | At least. | Waiting for the heart 1
+2 T | Ideal delay of elective surgery after a drug-eluting stent | *6 to 12 months; 2 years; 3 years; 5 years | 30 days for bare metal; 3 months if time-sensitive. | Waiting for the heart 4
+3 C | Exercise capacity that needs no cardiac testing | *4 METs; 7 METs; 10 METs; 12 METs | Climbing two flights of stairs. | Waiting for the heart 8
+3 T | Enoxaparin after major abdominal or pelvic cancer surgery | 3 days; 7 days; 14 days; *4 weeks | Total length. | Treating a vein clot 6
+3 D | Maximum lidocaine without epinephrine | *4 to 5 mg/kg; 7 mg/kg; 10 mg/kg; 15 mg/kg | 7 mg/kg with epinephrine. | Local anesthetic limits 1
+2 D | Maximum plain bupivacaine | 0.5 mg/kg; *2.5 mg/kg; 5 mg/kg; 7 mg/kg | 3 mg/kg with epinephrine. | Local anesthetic limits 2
+2 N | Milligrams per mL in a 1 percent solution | 1; *10; 100; 1,000 | So 0.25 percent is 2.5 mg per mL. | Local anesthetic limits 4
+2 D | First dantrolene dose in malignant hyperthermia | 0.25 mg/kg; *2.5 mg/kg; 10 mg/kg; 25 mg/kg | Repeat until it settles. | Emergency drug doses 4
+3 C | PaCO2 that makes an apnea test positive | *60; 80; 100; 120 | And 20 above baseline, with no breath. | Brain death apnea test 1
+2 T | Longest usual cold time for a heart transplant | *4 to 6 hours; 12 hours; 24 hours; 36 hours | Liver 12, kidney 24 to 36. | Organ cold times 1
 # Evidence
-3 N | Number needed to treat when events fall from 10 to 5 percent | 2; 5; 10; *20 | 1 divided by the absolute risk reduction.
-2 N | Lowest power most trials accept | 40 percent; 60 percent; *80 percent; 99 percent | Power is 1 minus beta.
-3 N | Value a relative risk interval must not cross to be significant | 0; 0.5; *1; 2 | For a difference in means, that value is 0.
-2 N | Share of a normal distribution within 2 standard deviations | 50 percent; 68 percent; *95 percent; 99.7 percent | One is 68, three is 99.7.
+3 N | Number needed to treat when events fall from 10 to 5 percent | 2; 5; 10; *20 | 1 divided by the absolute risk reduction. | Study numbers 1
+2 N | Lowest power most trials accept | 40 percent; 60 percent; *80 percent; 99 percent | Power is 1 minus beta. | Study numbers 5
+3 N | Value a relative risk interval must not cross to be significant | 0; 0.5; *1; 2 | For a difference in means, that value is 0. | Study numbers 3
+2 N | Share of a normal distribution within 2 standard deviations | 50 percent; 68 percent; *95 percent; 99.7 percent | One is 68, three is 99.7. | Normal distribution 2
+
+## Breast margins
+> Lesion | Margin | Axilla
+- DCIS, lumpectomy | 2 mm | None
+- Invasive cancer, lumpectomy | No ink on tumor | Sentinel node
+- DCIS with invasive cancer | No ink on tumor | Sentinel node
+- Pleomorphic LCIS | Clear margin | None
+- Classic LCIS | None needed | None
+- Phyllodes, benign | Clear margin | None
+- Phyllodes, borderline or malignant | 1 cm | None
+- Paget disease | Clear, with the nipple and areola | Sentinel node if invasive or mastectomy
+## BI-RADS
+> Score | Cancer risk | Do
+- 0 | Unknown | More imaging
+- 1 | 0 | Routine screening
+- 2 | 0 | Routine screening
+- 3 | Under 2 percent | Repeat in 6 months
+- 4A | 2 to 10 percent | Core biopsy
+- 4B | 10 to 50 percent | Core biopsy
+- 4C | 50 to 95 percent | Core biopsy
+- 5 | Over 95 percent | Core biopsy
+- 6 | Proven cancer | Treat
+## Axilla in breast cancer
+> Finding | Do
+- Clinically negative | Sentinel node biopsy
+- 1 to 2 positive, lumpectomy and whole-breast radiation | No dissection (Z0011)
+- 1 to 2 positive, mastectomy | Nodal radiation (AMAROS)
+- 3 or more positive | Dissection
+- Still positive after neoadjuvant chemotherapy | Dissection
+- Inflammatory cancer | Dissection
+## Breast imaging by age and risk
+> Who | Test
+- Lump, under 30 | Ultrasound first
+- Lump, 30 or older | Mammogram and ultrasound
+- Average risk, from 40 | Screening mammogram
+- Lifetime risk 20 percent or more | Add yearly MRI, from 25 to 30
+- BRCA carrier | MRI from 25, mammogram from 30
+- Chest radiation at age 10 to 30 | Add MRI, from 25 or 8 years after
+## BRCA and other breast risks
+> Risk | BRCA1 | BRCA2
+- Breast cancer, lifetime | 60 to 70 percent | 55 to 70 percent
+- Ovarian cancer, lifetime | 40 to 60 percent | 15 to 30 percent
+- Remove tubes and ovaries | 35 to 40 | 40 to 45
+- Usual breast type | Triple negative | ER-positive
+- Male breast cancer | About 1 percent | About 7 percent
+## Risk from a benign breast biopsy
+> Finding | Relative risk | Do
+- Fibroadenoma, cysts | None | Nothing
+- Usual ductal hyperplasia | 1.5 to 2 times | Nothing
+- Atypical hyperplasia (ductal or lobular) | About 4 times | Excise ductal; offer tamoxifen
+- Classic LCIS | 7 to 10 times, about 1 percent a year | Watch; offer tamoxifen
+## Drug treatment by breast cancer type
+> Type | Treatment | Length
+- ER-positive, before menopause | Tamoxifen | 5 to 10 years
+- ER-positive, after menopause | Aromatase inhibitor | 5 to 10 years
+- HER2-positive | Trastuzumab with chemotherapy | 1 year
+- Triple negative | Chemotherapy with pembrolizumab | About 1 year
+- HER2-positive or triple negative, 2 cm or node positive | Chemotherapy before surgery | About 4 to 6 months
+## Skin cancer margins
+> Cancer | Margin | Sentinel node
+- Melanoma in situ | 0.5 to 1 cm | No
+- Melanoma up to 1 mm | 1 cm | If 0.8 mm or ulcerated
+- Melanoma 1 to 2 mm | 1 to 2 cm | Yes
+- Melanoma over 2 mm | 2 cm | Yes
+- Basal cell, low risk | 4 mm | No
+- Squamous cell, low risk | 4 to 6 mm | No
+- Merkel cell | 1 to 2 cm | Yes
+- Dermatofibrosarcoma | 2 to 4 cm, or Mohs | No
+## Sarcoma and GIST
+> Situation | Number
+- Mass needing MRI, then core biopsy | 5 cm, deep or growing
+- Soft tissue sarcoma margin | 1 to 2 cm, or a fascial plane
+- Radiation added | High grade, over 5 cm or deep
+- GIST to resect | 2 cm or more
+- GIST margin | Clear; no nodes
+- Imatinib, high-risk GIST | 3 years
+## Nodes and margins by GI cancer
+> Cancer | Nodes | Margin
+- Esophagus | 15 | 5 cm
+- Stomach | 16 | 5 cm
+- Pancreas | 12 to 15 | 1 mm
+- Gallbladder | 6 | Clear
+- Colon | 12 | 5 cm
+- Upper rectum | 12 | 5 cm of mesorectum
+- Low rectum | 12 | 2 cm, 1 cm accepted
+- Anal margin skin | None | 1 cm
+## When local excision is enough
+> Cancer | Size | Other conditions
+- Rectum, T1 | Under 3 cm | Well differentiated, under 30 percent of the wall, 3 mm margin
+- Malignant colon polyp | Any | 1 mm margin, good grade, no vessel invasion
+- Stomach, T1a | 2 cm or less | Well differentiated, no ulcer
+- Esophagus, T1a | 2 cm or less | Mucosa only, no vessel invasion
+- Anal margin skin | 2 cm or less | Well differentiated, no sphincter
+## Rectal and anal cancer numbers
+> Item | Number
+- Threatened circumferential margin | 1 mm or less
+- Distal margin | 2 cm, 1 cm accepted
+- Upper rectum mesorectal margin | 5 cm
+- Surgery after long-course chemoradiation | About 8 to 12 weeks
+- Anal cancer: judge final response | Up to 26 weeks
+## Neuroendocrine tumors by size
+> Site | Small | Large
+- Appendix | Under 1 cm: appendectomy | Over 2 cm: right colectomy
+- Small bowel | Resect with mesentery | Resect with mesentery
+- Rectum | Under 1 cm: endoscopic | Over 2 cm: formal resection
+- Stomach, types 1 and 2 | Under 1 cm: watch or endoscopic | Over 2 cm: resect
+- Pancreas, nonfunctioning | Under 1 cm: watch | Over 2 cm: resect with nodes
+## Next colonoscopy
+> Finding | Interval
+- Normal | 10 years
+- 1 to 2 tubular adenomas under 10 mm | 7 to 10 years
+- 3 to 4 under 10 mm | 3 to 5 years
+- 5 to 10, or any 10 mm or more | 3 years
+- Villous or high-grade dysplasia | 3 years
+- More than 10 | 1 year
+- Large polyp removed in pieces | 6 months
+- After colon cancer resection | 1 year, then 3, then 5
+## When to start colon screening
+> Who | Start | Repeat
+- Average risk | 45 | 10 years
+- First-degree relative under 60 | 40, or 10 years before the relative | 5 years
+- Lynch, MLH1 or MSH2 | 20 to 25 | 1 to 2 years
+- Lynch, MSH6 or PMS2 | 30 to 35 | 1 to 3 years
+- Familial polyposis | 10 to 12 | 1 year
+- Ulcerative or Crohn colitis | 8 years after onset | 1 to 5 years
+- Colitis with sclerosing cholangitis | At diagnosis | 1 year
+## Barrett follow-up
+> Finding | Do
+- No dysplasia, under 3 cm | Scope in 5 years
+- No dysplasia, 3 cm or longer | Scope in 3 years
+- Low-grade dysplasia | Ablate, or scope every 6 to 12 months
+- High-grade dysplasia | Endoscopic treatment
+- T1a cancer | Endoscopic resection
+- T1b cancer, deep | Esophagectomy
+## Adjuvant chemotherapy in colon cancer
+> Stage | Treatment | Length
+- I | None | -
+- II, low risk or mismatch repair deficient | None | -
+- II, high risk | Consider fluorouracil-based | 3 to 6 months
+- III, low risk (T1-3, N1) | CAPOX, or FOLFOX | 3 months, or 3 to 6
+- III, high risk (T4 or N2) | FOLFOX, or CAPOX | 6 months, or 3 to 6
+## Bowel diameter
+> Segment | Upper normal | Act
+- Small bowel | 3 cm | Look for obstruction
+- Colon | 6 cm | Toxic megacolon if sick
+- Cecum | 9 cm | Ogilvie: treat at 12 cm
+- Appendix | 6 mm | Appendicitis if inflamed
+## How long to wait before operating on the bowel
+> Problem | Limit
+- Adhesive obstruction: contrast in colon | 24 hours
+- Adhesive obstruction: no progress | 3 to 5 days
+- Ogilvie: before neostigmine | 48 to 72 hours
+- Severe ulcerative colitis: steroids | 3 to 5 days
+- Enterocutaneous fistula: repair | 3 to 6 months
+- Closed loop, ischemia, peritonitis | No wait
+## Fistula output and short bowel
+> Item | Number
+- Low output fistula | Under 200 mL a day
+- Moderate output | 200 to 500 mL a day
+- High output | Over 500 mL a day
+- Short bowel | Under 200 cm
+- Likely lifelong IV nutrition, end jejunostomy | Under 100 cm
+- Likely lifelong IV nutrition, with colon | Under 60 cm
+## When to drain an abscess or collection
+> Collection | Drain when
+- Diverticular | Over 3 to 4 cm
+- Appendiceal | Over 3 to 4 cm
+- Liver, pyogenic | Over 3 to 5 cm
+- Liver, amebic | Usually never
+- Pancreatic pseudocyst | Symptoms, after 4 weeks
+- Infected pancreatic necrosis | About 4 weeks if stable
+- Breast | Aspirate by needle first
+## Pancreatic collections by age
+> Type | Under 4 weeks | Over 4 weeks
+- Fluid only | Acute fluid collection | Pseudocyst
+- With necrosis | Acute necrotic collection | Walled-off necrosis
+- Drain | Only if infected and unstable | If symptomatic or infected
+## Pancreatitis numbers
+> Item | Number
+- Lipase for diagnosis | 3 times normal
+- Mild | No organ failure or complication
+- Moderate | Organ failure under 48 hours
+- Severe | Organ failure over 48 hours
+- Triglycerides as the cause | Over 1,000 mg/dL
+- Enteral feeding | Within 24 to 72 hours
+## Pancreatic cysts
+> Finding | Watch | EUS | Resect
+- IPMN main duct | Under 5 mm | 5 to 9 mm | 10 mm or more
+- Branch-duct IPMN size | Under 3 cm | 3 cm or more | With high-risk signs
+- Enhancing nodule | None | Under 5 mm | 5 mm or more
+## Cyst fluid
+> Cyst | CEA | Amylase
+- Pseudocyst | Low | High
+- Serous cystadenoma | Low (under 5) | Low
+- Mucinous cystic neoplasm | High (over 192) | Low
+- IPMN | High (over 192) | High
+## Vessel contact in pancreatic cancer
+> Vessel | Resectable | Borderline | Locally advanced
+- Superior mesenteric artery | None | Up to 180 degrees | Over 180
+- Celiac artery | None | Up to 180 degrees | Over 180
+- Common hepatic artery | None | Short, can be rebuilt | Reaches celiac or beyond
+- Portal or mesenteric vein | Up to 180, smooth | Over 180 or distorted, can be rebuilt | Cannot be rebuilt
+## Chronic pancreatitis operations
+> Anatomy | Operation
+- Duct over 6 to 7 mm, normal head | Puestow
+- Duct wide, enlarged head | Frey
+- Small duct, enlarged head | Beger or Whipple
+- Tail only | Distal pancreatectomy
+## Functional pancreatic tumors
+> Tumor | Key number | Usual site
+- Insulinoma | Glucose under 55, insulin 3 or more, C-peptide 0.6 or more | Anywhere
+- Gastrinoma | Gastrin over 1,000 with acid | Gastrinoma triangle
+- Glucagonoma | Glucagon over 500 | Tail
+- VIPoma | VIP over 200 | Tail
+- Somatostatinoma | Somatostatin over 160 | Head
+## Bile duct and gallbladder sizes
+> Item | Abnormal
+- Common duct, up to age 60 | Over 6 mm
+- Common duct, older | Add 1 mm per decade
+- Common duct after cholecystectomy | Over 10 mm
+- Gallbladder wall | Over 3 to 4 mm
+- Polyp to remove | 10 mm
+- Polyp with sclerosing cholangitis | 8 mm
+- Stone to remove without symptoms | Over 3 cm
+## Risk of a common duct stone
+> Risk | Findings | Do
+- High | Stone seen, cholangitis, or bilirubin over 4 with a dilated duct | ERCP
+- Intermediate | Abnormal liver tests, age over 55, or dilated duct | MRCP or EUS
+- Low | None | Cholecystectomy
+## Timing of gallbladder surgery
+> Problem | When
+- Acute cholecystitis | Within 72 hours
+- Mild gallstone pancreatitis | Same admission
+- Severe, with collections | About 6 weeks
+- After ERCP for a duct stone | Same admission, within 72 hours
+- Pregnancy | Any trimester; second is easiest
+## Hernia repair numbers
+> Item | Number
+- Mesh overlap, ventral | 5 cm
+- Suture to wound length | At least 4 to 1
+- Bites | 5 mm deep, 5 mm apart
+- HbA1c before elective repair | Under 8
+- Stop smoking | At least 4 weeks
+- BMI goal | Under 35 to 40
+## Children's problems: when to repair
+> Problem | Age
+- Inguinal hernia | Soon after diagnosis
+- Umbilical hernia | 4 to 5 years
+- Undescended testis | 6 to 18 months
+- Biliary atresia (Kasai) | Before 60 days
+- Hypospadias | 6 to 18 months
+- Cleft lip | About 3 months
+- Cleft palate | About 9 to 12 months
+- Spherocytosis splenectomy | 6 years or older
+## Cell counts that mean peritonitis
+> Fluid | Count
+- Ascites, spontaneous | 250 neutrophils or more
+- Ascites, secondary | 250 or more, plus glucose under 50, protein over 1
+- Dialysis fluid | Over 100 white cells, over half neutrophils
+- Lavage after blunt trauma | Over 500 white cells or 100,000 red cells
+## Liver cancer by size
+> Treatment | Limit
+- Transplant (Milan), one tumor | 5 cm
+- Transplant (Milan), up to three | 3 cm each
+- Ablation works best | Up to 3 cm
+- Resection | Any size with enough healthy liver
+- Spread or major vessel invasion | Systemic therapy
+## Liver remnant needed
+> Liver | Remnant
+- Healthy | 20 percent
+- After heavy chemotherapy | 30 percent
+- Cirrhosis, Child A | 40 percent
+- Too small | Portal vein embolization, recheck in 4 to 6 weeks
+## Portal pressure gradient
+> Gradient | Meaning
+- 1 to 5 mmHg | Normal
+- Over 5 | Portal hypertension
+- 10 or more | Varices form
+- 12 or more | Varices bleed
+- Under 12 | Goal after TIPS
+## Benign liver masses
+> Mass | Do
+- Hemangioma | Leave unless symptomatic
+- Focal nodular hyperplasia | Leave
+- Adenoma in a man | Resect at any size
+- Adenoma in a woman, under 5 cm | Stop estrogen, follow
+- Adenoma in a woman, still 5 cm or more | Resect
+## Liver blood supply
+> Source | Flow | Oxygen
+- Portal vein | 75 percent | 50 percent
+- Hepatic artery | 25 percent | 50 percent
+## When to transfuse red cells
+> Patient | Hemoglobin
+- Stable, including ICU | 7
+- GI or variceal bleed | 7
+- Heart surgery | 7.5
+- Heart disease or orthopedic surgery | 8
+- Acute heart attack | 8 to 10
+- Active hemorrhage | Do not wait for a number
+## Platelet thresholds
+> Situation | Platelets
+- Prevent spontaneous bleeding | 10,000
+- Central line | 10,000
+- Treat ITP without bleeding | Under 30,000
+- Lumbar puncture | 20,000 (older sources: 50,000)
+- Most operations, active bleeding | 50,000
+- Brain or eye surgery | 100,000
+- TTP or HIT | Avoid platelets
+## What to replace in bleeding
+> Problem | Trigger | Give
+- Factors | INR over 1.5 or long R | Plasma, 15 mL/kg
+- Fibrinogen | Under 150 or low angle | Cryoprecipitate
+- Platelets | Under 50,000 or low amplitude | Platelets
+- Clot breakdown | High LY30 | Tranexamic acid
+- Calcium | Low ionized calcium | Calcium
+## Vaccines around splenectomy
+> Case | When
+- Elective | At least 2 weeks before
+- Emergency | About 14 days after, or before discharge
+- Which | Pneumococcus, meningococcus (ACWY and B), Haemophilus
+- Meningococcal ACWY booster | Every 5 years
+## Aneurysm repair sizes
+> Artery | Repair at
+- Abdominal aorta, men | 5.5 cm
+- Abdominal aorta, women | 5.0 cm
+- Aorta, any | Growth over 0.5 cm in 6 months
+- Descending thoracic aorta | 5.5 cm
+- Ascending aorta | 5.5 cm (5.0 in Marfan)
+- Common iliac | 3.5 cm
+- Popliteal | 2 cm
+- Splenic | 3 cm; any size if pregnancy possible
+- Renal | 3 cm; any size if pregnancy possible
+- Mesenteric branches, pseudoaneurysm | Any size
+## Aortic aneurysm follow-up
+> Size | Ultrasound
+- Screen: men 65 to 75 who ever smoked | Once
+- 3.0 to 3.9 cm | Every 3 years
+- 4.0 to 4.9 cm | Every year
+- 5.0 to 5.4 cm | Every 6 months
+## Carotid stenosis
+> Item | Symptoms | No symptoms
+- Operate at | 50 percent or more; best at 70 to 99 | 70 percent or more, selected
+- Greatest risk accepted | 6 percent | 3 percent
+- Life expectancy | At least 2 years | At least 3 to 5 years
+- When | Within 2 weeks | Elective
+- Fully blocked | No surgery | No surgery
+## Carotid ultrasound velocity
+> Stenosis | Peak systolic velocity
+- Under 50 percent | Under 125 cm/s
+- 50 to 69 percent | 125 to 230 cm/s
+- 70 percent or more | Over 230 cm/s
+- Fully blocked | No flow
+## Ankle-brachial index
+> Index | Meaning
+- Over 1.4 | Calcified: use toe pressure
+- 1.0 to 1.4 | Normal
+- 0.9 to 0.99 | Borderline
+- 0.4 to 0.9 | Claudication
+- Under 0.4 | Rest pain or tissue loss
+- Under 0.9 after injury | CT angiography
+## Treating a vein clot
+> Clot | Treatment | Length
+- DVT, provoked | Anticoagulate | 3 months
+- DVT, unprovoked | Anticoagulate | Over 3 months, often no end date
+- DVT with cancer | Anticoagulate | While cancer is active
+- Superficial, 5 cm or longer | Fondaparinux | 45 days
+- Superficial, within 3 cm of the deep system | Treat as DVT | 3 months
+- Prevention after major cancer surgery | Enoxaparin | 4 weeks
+## Vein reflux time
+> Vein | Abnormal
+- Saphenous and other superficial | Over 0.5 seconds
+- Perforators | Over 0.5 seconds, 3.5 mm wide
+- Femoral and popliteal | Over 1 second
+## Dialysis fistula
+> Item | Rule of 6s
+- Flow | 600 mL per minute
+- Width | 6 mm
+- Depth | Under 6 mm
+- Check at | 6 weeks
+## Blood pressure and heart rate goals
+> Problem | Goal
+- Aortic dissection | Heart rate under 60, then systolic 100 to 120
+- Septic shock | MAP 65
+- Severe brain injury | Systolic at least 100 to 110
+- Spinal cord injury | MAP 85 to 90
+- Ruptured aneurysm, before repair | Systolic 70 to 90
+- Bleeding trauma, no brain injury | Systolic 80 to 90
+- Trauma, age 65 or over | Under 110 counts as shock
+## Reflux and motility tests
+> Test | Abnormal
+- DeMeester score | Over 14.7
+- Acid exposure time | Over 6 percent
+- Lower sphincter length | Under 2 cm
+- Lower sphincter pressure | Under 6 mmHg
+- Achalasia relaxation pressure (IRP) | Over 15 mmHg
+## Lengths in stomach and esophagus surgery
+> Item | Length
+- Heller, on the esophagus | 6 cm
+- Heller, on the stomach | 2 to 3 cm
+- Esophagus in the abdomen | 2 to 3 cm
+- Nissen wrap | 2 cm, over a 50 to 60 French bougie
+- Roux limb after gastrectomy | 40 to 60 cm
+- Roux limb in gastric bypass | 75 to 150 cm
+- Gastric bypass pouch | Under 30 mL
+- Sleeve bougie | 32 to 40 French
+## Bariatric surgery by BMI
+> BMI | Surgery
+- 35 or more | Advised, even with no disease
+- 30 to 34.9 | Consider with metabolic disease
+- 27.5 or more, Asian | Offer
+- Heart rate over 120 after surgery | Leak until excluded
+## GI bleeding and perforation clocks
+> Problem | Time
+- Upper GI bleed: endoscopy | Within 24 hours
+- Varices: endoscopy | Within 12 hours
+- Cholangitis with shock: drain | As soon as resuscitated
+- Cholangitis, stable: drain | 24 to 48 hours
+- Esophageal perforation: repair | Within 24 hours
+- Esophageal button battery | Within 2 hours
+## Thyroid nodule FNA size
+> Ultrasound look | FNA at
+- High suspicion (solid, dark, microcalcifications) | 1 cm
+- Intermediate (solid, dark, smooth) | 1 to 1.5 cm
+- Low (solid, not dark) | 1.5 cm
+- Very low (spongiform) | 2 cm
+- Pure cyst | Never
+- Suspicious lymph node | 8 to 10 mm
+## Thyroid cancer operations
+> Finding | Operation
+- Papillary, up to 2 cm | Lobectomy
+- Papillary, 2 to 4 cm | Lobectomy or total
+- Papillary, over 4 cm or outside the gland | Total
+- Proven nodes | Total with that compartment
+- Medullary | Total with central neck
+- Anaplastic | Resect only if it can all come out
+## Thyroid cancer stage by age
+> Extent | Under 55 | 55 or over
+- No metastases | Stage I | Stages I to IVA
+- Distant metastases | Stage II | Stage IVB
+- Anaplastic, any extent | Stage IV | Stage IV
+## RET mutation and thyroidectomy
+> Mutation | Risk | Operate
+- M918T (MEN 2B) | Highest | First year
+- 634 or 883 (MEN 2A) | High | By age 5
+- Others | Moderate | When calcitonin rises, or in childhood
+## When to operate for hyperparathyroidism
+> No symptoms, but | Number
+- Age | Under 50
+- Calcium above normal | Over 1 mg/dL
+- GFR | Under 60
+- Bone density T score | -2.5 or lower, or a spine fracture
+- Urine calcium | Over 250 (women) or 300 (men) mg a day
+- Kidney stones | Any
+## Calcium and PTH clues
+> Finding | Suggests
+- Clearance ratio under 0.01 | Familial: do not operate
+- Clearance ratio over 0.02 | Primary hyperparathyroidism
+- Calcium over 14, very high PTH, mass | Parathyroid cancer
+- High calcium, low PTH | Cancer elsewhere
+- PTH falls over 50 percent at 10 minutes | Cured: stop
+## Adrenal mass
+> Finding | Do
+- 10 Hounsfield units or less, nonfunctional | Leave
+- Over 10 Hounsfield units | Check metanephrines
+- Over 4 cm, over 20 units or irregular | Usually remove
+- Makes hormones | Remove, any size
+- Washout over 60 percent (absolute) | Suggests adenoma
+## Adrenal hormone tests
+> Problem | Test | Positive
+- Aldosteronism | Aldosterone to renin ratio | Over 20 to 30
+- Cushing | 1 mg dexamethasone, morning cortisol | Over 1.8 mcg/dL
+- Pheo | Plasma metanephrines | Over 3 to 4 times normal
+- Adrenal insufficiency | Cortisol after ACTH stimulation | Under 18 mcg/dL
+- Pheo, before surgery | Alpha blocker | 10 to 14 days
+## Wound healing
+> Time | What happens
+- 0 to 4 days | Inflammation; macrophages lead
+- 3 to 5 days | Bowel anastomosis is weakest
+- 4 days to 3 weeks | Collagen III is laid down
+- 3 weeks on | Collagen I replaces III
+- 8 to 12 weeks | Peak strength, 80 percent
+- Infected wound | Over 100,000 bacteria per gram
+## Necrotizing infection score (LRINEC)
+> Lab | Points for
+- CRP | 150 mg/L or more
+- White count | Over 15,000; more over 25,000
+- Hemoglobin | Under 13.5; more under 11
+- Sodium | Under 135
+- Creatinine | Over 1.6
+- Glucose | Over 180
+- Total 6 or more | Suspicious; a low score does not rule it out
+## ARDS
+> Severity or step | PaO2 to FiO2 ratio
+- Mild | 201 to 300
+- Moderate | 101 to 200
+- Severe | 100 or less
+- Prone, 16 hours a day | Under 150
+- ECMO | Under 80 for 6 hours, or under 50 for 3
+## Ventilator targets
+> Setting | Target
+- Tidal volume, ARDS | 6 mL/kg predicted weight
+- Tidal volume, surgery | 6 to 8 mL/kg predicted weight
+- Plateau pressure | 30 or less
+- Driving pressure | 15 or less
+- Rapid shallow breathing index | Under 105
+- Head of bed | 30 to 45 degrees
+- pH accepted in ARDS | About 7.2
+## Septic shock
+> Step | Number
+- Antibiotics | Within 1 hour
+- Fluid | 30 mL/kg in 3 hours
+- MAP | 65
+- First vasopressor | Norepinephrine
+- Add vasopressin | At about 0.25 mcg/kg per minute
+- Add hydrocortisone | 200 mg a day
+- Lactate | Recheck if over 2
+## Tense abdomen grades
+> Bladder pressure | Grade
+- 12 to 15 | I
+- 16 to 20 | II
+- 21 to 25 | III
+- Over 25 | IV
+- Over 20 with new organ failure | Compartment syndrome
+- Perfusion pressure goal | 60 or more
+## Emergency drug doses
+> Problem | Drug | Dose
+- Anaphylaxis | Epinephrine IM | 0.3 to 0.5 mg
+- Cardiac arrest | Epinephrine IV | 1 mg every 3 to 5 minutes
+- Adrenal crisis | Hydrocortisone IV | 100 mg
+- Malignant hyperthermia | Dantrolene | 2.5 mg/kg
+- Local anesthetic toxicity | Lipid 20 percent | 1.5 mL/kg
+- Heparin reversal | Protamine | 1 mg per 100 units
+- Torsades | Magnesium | 2 g
+- High potassium | Calcium gluconate | 1 to 3 g
+## How long to give antibiotics
+> Infection | Length
+- Abdominal, source controlled | 4 days
+- Pneumonia, hospital or ventilator | 7 days
+- Cholangitis, drained | 4 to 7 days
+- Gram-negative blood infection | 7 days
+- Candida in blood | 14 days after cultures clear
+- Staph aureus in blood | At least 14 days; often 4 to 6 weeks
+- H. pylori, bismuth quadruple | 14 days
+- Clean surgery | Stop at closure
+## Antibiotics before incision
+> Drug | Before incision | Repeat
+- Cefazolin | Within 60 minutes | 4 hours
+- Cefoxitin | Within 60 minutes | 2 hours
+- Clindamycin | Within 60 minutes | 6 hours
+- Vancomycin | Within 120 minutes | No repeat needed
+- Cefazolin over 120 kg | 3 g instead of 2 g | 4 hours
+- Blood loss over 1,500 mL | Any drug above | Repeat then
+## Cardiac numbers in shock
+> Shock | Output | Wedge | SVR | SvO2
+- Hemorrhagic | Low | Low | High | Low
+- Cardiogenic | Low | High | High | Low
+- Septic, early | High | Low | Low | High
+- Neurogenic | Low | Low | Low | Low
+- Normal | 4 to 8 L | 6 to 12 | 800 to 1,200 | 70 percent
+## Low urine output
+> Test | Dry kidney | Tubular necrosis
+- FENa | Under 1 percent | Over 2 percent
+- FEurea (on diuretics) | Under 35 percent | Over 50 percent
+- Urine sodium | Under 20 | Over 40
+- BUN to creatinine | Over 20 | Under 15
+- Urine osmolality | Over 500 | About 300
+- Sediment | Bland | Muddy brown casts
+## Urine output goals
+> Patient | Goal per hour
+- Adult | 0.5 mL/kg
+- Child | 1 mL/kg
+- Infant | 1 to 2 mL/kg
+- Burn, adult | 0.5 mL/kg
+- Electrical burn | 1 to 1.5 mL/kg
+- Rhabdomyolysis (CK over 5,000) | 200 to 300 mL
+## Glucose goals
+> Setting | Glucose
+- ICU and around surgery | 140 to 180
+- Start insulin | Over 180
+- Low | Under 70
+- HbA1c before elective hernia | Under 8
+## Chest tube numbers
+> Finding | Do
+- 1,500 mL at once | Thoracotomy
+- 200 mL per hour for 2 to 4 hours | Thoracotomy
+- Retained blood over 300 to 500 mL | VATS within 3 to 7 days
+- Air leak over 5 days | VATS
+- Remove the tube | No air leak, under 200 to 300 mL a day
+## Severe brain injury
+> Item | Number
+- Intubate | GCS 8 or less
+- Treat ICP | Over 22
+- Perfusion pressure | 60 to 70
+- Systolic pressure | At least 100 to 110
+- Seizure prevention | 7 days
+- Epidural to evacuate | Over 30 mL
+- Subdural to evacuate | Over 10 mm, or shift over 5 mm
+- PaCO2 | 35 to 45
+## Trauma clocks
+> Action | Time
+- Tranexamic acid | Within 3 hours
+- Limb blood flow restored | Within 6 hours
+- Tourniquet, ideal limit | 2 hours
+- Open fracture antibiotics | Within 1 hour
+- Resuscitative cesarean, delivered | 5 minutes
+- Fetal monitoring | At least 4 hours
+- Damage control second look | 24 to 48 hours
+## Limb compartment syndrome
+> Item | Number
+- Delta pressure (diastolic minus compartment) | Under 30: fasciotomy
+- Compartment pressure alone | Over 30 is worrying
+- Normal compartment pressure | Under 10
+- Warm ischemia before release | Over 4 to 6 hours: fasciotomy
+- Lower leg compartments | 4
+- Forearm compartments | 3
+## Burn size (rule of nines)
+> Part | Adult | Infant
+- Head | 9 percent | 18 percent
+- Each arm | 9 percent | 9 percent
+- Front of trunk | 18 percent | 18 percent
+- Back | 18 percent | 18 percent
+- Each leg | 18 percent | 14 percent
+- Genitals | 1 percent | Counted above
+- Patient's palm with fingers | 1 percent | 1 percent
+## Burn fluids
+> Patient | Start (per kg per percent burn) | Urine goal per hour
+- Adult | 2 mL | 0.5 mL/kg
+- Child | 3 mL | 1 mL/kg
+- Electrical | 4 mL | 1 to 1.5 mL/kg
+- Needs formal fluids, adult | 20 percent burn | Half in 8 hours
+- Needs formal fluids, child | 10 to 15 percent burn | Add dextrose if small
+## Classes of hemorrhage
+> Class | Blood loss | Signs
+- I | Under 15 percent | Normal
+- II | 15 to 30 percent | Fast heart, narrow pulse pressure
+- III | 31 to 40 percent | Low pressure, confused
+- IV | Over 40 percent | Very low pressure, lethargic
+- Child | About 45 percent | Pressure falls late
+## Child resuscitation
+> Item | Amount
+- Crystalloid | 20 mL/kg
+- Red cells | 10 mL/kg
+- Lowest normal systolic, age 1 to 10 | 70 + 2 x age
+- Blood volume | 80 mL/kg
+- Maintenance | 4-2-1 rule
+## How long to leave drains and catheters
+> Item | Time
+- Foley, extraperitoneal bladder rupture | 10 to 14 days, then cystogram
+- Foley, after bladder repair | 7 to 14 days
+- Ureteral stent after repair | 4 to 6 weeks
+- Cholecystostomy tube | At least 3 to 6 weeks
+- T-tube | About 3 weeks or more
+## Lung resection fitness
+> Test | Safe | High risk
+- Predicted FEV1 after surgery | Over 60 percent | Under 30 percent
+- Predicted DLCO after surgery | Over 60 percent | Under 30 percent
+- VO2 max, mL/kg per minute | Over 20 | Under 10
+- Stair climb | Over 22 m | Under 12 m
+- In between | Exercise testing | Consider sublobar
+## Lung cancer and nodules
+> Item | Number
+- Screen with yearly CT | Age 50 to 80, 20 pack-years, quit within 15 years
+- Solid nodule under 6 mm | Usually no follow-up if low risk
+- Solid nodule 6 to 8 mm | CT in 6 to 12 months
+- Solid nodule over 8 mm | CT in 3 months, PET or biopsy
+- Cancer up to 2 cm, peripheral | Sublobar resection is accepted
+- Larger, node negative | Lobectomy
+## Pleural fluid
+> Test | Number | Meaning
+- Protein ratio | Over 0.5 | Exudate
+- LDH ratio | Over 0.6 | Exudate
+- pH | Under 7.2 | Drain
+- Glucose | Under 60 | Drain
+- Triglycerides | Over 110 | Chylothorax
+- Hematocrit | Over half of blood | Hemothorax
+## Pyloric stenosis
+> Item | Number
+- Muscle thickness | Over 3 to 4 mm
+- Channel length | Over 15 to 17 mm
+- Usual age | 3 to 8 weeks
+- Chloride before surgery | 100 or more
+- Bicarbonate before surgery | Under 30
+- Urine output before surgery | 1 to 2 mL/kg per hour
+## Kidney mass and stones
+> Item | Do
+- Kidney mass up to 4 cm | Partial, ablation or watch
+- Kidney mass 4 to 7 cm | Partial if possible
+- Kidney mass over 7 cm | Radical nephrectomy
+- Ureter stone under 5 mm | Usually passes
+- Ureter stone up to 10 mm | Tamsulosin for 4 to 6 weeks
+- Ureter stone over 10 mm | Ureteroscopy or shock wave
+- Kidney stone over 2 cm | Percutaneous removal
+## Ectopic pregnancy
+> Item | Number
+- hCG when a normal pregnancy must show | About 3,500
+- hCG for methotrexate | Under 5,000
+- Size for methotrexate | Under 3.5 cm
+- Heartbeat | None, for methotrexate
+- hCG rise over 48 hours, normal | At least 35 to 50 percent
+- hCG drop, day 4 to 7 after methotrexate | At least 15 percent
+## Surgery in pregnancy
+> Item | Number
+- Laparoscopy pressure | 10 to 15 mmHg
+- Tilt left | After 20 weeks
+- Best time if elective | Second trimester
+- CT dose considered safe | Under 50 mGy
+- End-tidal CO2 | 32 to 34
+## What is in IV fluids
+> Fluid | Sodium | Chloride | Potassium
+- Normal saline | 154 | 154 | 0
+- Lactated Ringer | 130 | 109 | 4
+- Plasma-Lyte | 140 | 98 | 5
+- Half-normal saline | 77 | 77 | 0
+- 3 percent saline | 513 | 513 | 0
+## Maintenance fluid (4-2-1)
+> Weight | Rate | Total
+- First 10 kg | 4 mL/kg per hour | 40 mL
+- Next 10 kg | 2 mL/kg per hour | 60 mL
+- Each kg after | 1 mL/kg per hour | 60 + the rest
+- 70 kg adult | Weight + 40 | 110 mL per hour
+## Changing the sodium
+> Goal | Change
+- Seizures from low sodium | Up 4 to 6 quickly
+- Chronic low sodium, 24 hours | Up 8 at most
+- Chronic high sodium, 24 hours | Down 10 to 12 at most
+- Too fast a rise causes | Osmotic demyelination
+- Too fast a fall causes | Brain swelling
+## Lab corrections
+> Item | Rule
+- Calcium | Add 0.8 per 1 g albumin under 4
+- Sodium | Add 1.6 per 100 glucose over 100
+- Anion gap, normal | About 12
+- Anion gap | Add 2.5 per 1 g albumin under 4
+- Free water deficit | 0.6 x weight x (sodium / 140 - 1)
+## Expected compensation
+> Problem | Expect
+- Metabolic acidosis | PaCO2 = 1.5 x bicarbonate + 8, plus or minus 2
+- Metabolic alkalosis | PaCO2 up 0.7 per 1 bicarbonate
+- Acute respiratory acidosis | Bicarbonate up 1 per 10 PaCO2
+- Chronic respiratory acidosis | Bicarbonate up 4 per 10 PaCO2
+- Acute respiratory alkalosis | Bicarbonate down 2 per 10 PaCO2
+- Chronic respiratory alkalosis | Bicarbonate down 4 to 5 per 10 PaCO2
+## Potassium
+> Item | Number
+- IV rate, peripheral | 10 mEq per hour
+- IV rate, central | 20 mEq per hour
+- 10 mEq raises the level by | About 0.1
+- Low magnesium | Correct it first
+- Treat high potassium | ECG changes or over 6.5
+## Daily nutrition needs
+> Patient | Calories, kcal/kg | Protein, g/kg
+- Healthy | 20 to 25 | 0.8 to 1
+- Surgical | 25 to 30 | 1.2 to 1.5
+- Critically ill | 25 to 30 | 1.2 to 2
+- Large burn | 30 to 35 or more | 2 to 2.5
+- Refeeding risk, start | 10 to 20 | 1.2 to 1.5
+## Calories and breathing by fuel
+> Fuel | Calories per gram | Respiratory quotient
+- Fat | 9 | 0.7
+- Protein | 4 | 0.8
+- Dextrose (IV) | 3.4 | 1.0
+- Carbohydrate (food) | 4 | 1.0
+- Mixed, ideal | - | 0.8 to 0.85
+- Overfeeding | - | Over 1.0
+## Feeding numbers
+> Item | Number
+- Start enteral feeding | Within 24 to 48 hours
+- Start IV nutrition, well nourished | About day 7
+- Start IV nutrition, malnourished | As soon as stable
+- Residual that should not stop feeding | Under 500 mL
+- Malnutrition, weight loss in 6 months | Over 10 percent
+- Nitrogen in protein | 1 g per 6.25 g
+- Prealbumin half-life | 2 days
+- Albumin half-life | About 20 days
+## Transfusion reactions by time
+> Reaction | Starts | Clue
+- ABO hemolysis | Minutes | Flank pain, red urine
+- Anaphylaxis | Minutes | Shock, wheeze; IgA deficiency
+- TACO | Within 12 hours | High pressure, high BNP
+- TRALI | Within 6 hours | Low pressure, fever
+- Febrile | Within 4 hours | Up 1 C or more
+- Delayed hemolysis | 5 to 10 days | Jaundice, falling hemoglobin
+## Suspecting HIT (4Ts)
+> Item | 2 points | 1 point
+- Platelet fall | Over 50 percent, nadir 20,000 or more | 30 to 50 percent
+- Timing | Day 5 to 10 | After day 10, or unclear
+- Thrombosis | New clot | Suspected or progressive
+- Other cause | None | Possible
+- Total | 6 to 8: high | 4 to 5: intermediate
+## After a needlestick
+> Virus | Risk if source infected | Treat
+- Hepatitis B, not immune | Up to 30 percent | Immune globulin and vaccine, best in 24 hours
+- Hepatitis C | 1 to 2 percent or less | Test; treat if infected
+- HIV | 0.3 percent | Three drugs, 28 days, start within 72 hours
+## Tetanus
+> Vaccines so far | Clean, minor wound | Dirty wound
+- Under 3 or unknown | Vaccine | Vaccine and immune globulin
+- 3 or more | Vaccine if over 10 years | Vaccine if over 5 years
+## Drugs to stop before surgery
+> Drug | Stop before
+- Warfarin | 5 days
+- Apixaban, rivaroxaban | 2 days (1 if low bleeding risk)
+- Dabigatran | 2 days; 4 if weak kidneys
+- Clopidogrel | 5 to 7 days
+- Ticagrelor | 3 to 5 days
+- Prasugrel | 7 days
+- Enoxaparin, treatment dose | 24 hours
+- Heparin infusion | 4 to 6 hours
+- SGLT2 inhibitor | 3 days (ertugliflozin 4)
+- Aspirin | Continue in most with stents
+- Beta blocker, statin | Continue
+## Waiting for the heart
+> Event | Delay elective surgery
+- Heart attack | At least 60 days
+- Balloon only | 14 days
+- Bare metal stent | 30 days
+- Drug-eluting stent, stable disease | 6 months
+- Drug-eluting stent, after heart attack | 12 months
+- Drug-eluting stent, time-sensitive surgery | 3 months
+- Stroke | At least 3 months
+- 4 METs or more | No testing
+## Local anesthetic limits
+> Drug | Plain | With epinephrine
+- Lidocaine | 4 to 5 mg/kg | 7 mg/kg
+- Bupivacaine | 2.5 mg/kg | 3 mg/kg
+- Ropivacaine | 3 mg/kg | 3 mg/kg
+- 1 percent solution | 10 mg per mL | 10 mg per mL
+- 0.25 percent solution | 2.5 mg per mL | 2.5 mg per mL
+## Organ cold times
+> Organ | Usual limit
+- Heart | 4 to 6 hours
+- Lung | 6 to 8 hours
+- Liver | 12 hours
+- Pancreas | 12 to 18 hours
+- Kidney | 24 to 36 hours
+## Brain death apnea test
+> Item | Needed
+- PaCO2 | 60 or more
+- Rise above baseline | 20 or more
+- Temperature | 36 C or more
+- Systolic pressure | 100 or more
+- Breaths | None
+## Study numbers
+> Item | Formula or value
+- Number needed to treat | 1 / absolute risk reduction
+- Absolute risk reduction | Control rate minus treated rate
+- Relative risk or odds ratio, no effect | 1
+- Difference in means, no effect | 0
+- Power | 1 minus beta, at least 80 percent
+- Alpha (false positive) | 5 percent
+## Normal distribution
+> Range | Share of people
+- 1 standard deviation | 68 percent
+- 2 standard deviations | 95 percent
+- 3 standard deviations | 99.7 percent
+## Anal problems
+> Problem | Number
+- Thrombosed external hemorrhoid: excise | Within 72 hours
+- Fistula: fistulotomy is safe | Under about 30 percent of the sphincter
+- Fissure: medicine before surgery | About 8 weeks
+- Anal cancer: wait for response | Up to 26 weeks
+## Emergencies in children
+> Problem | Time
+- Testicular torsion | Within 6 hours
+- Bilious vomiting | Upper GI now
+- Esophageal button battery | Within 2 hours
+- No meconium | By 48 hours: suspect Hirschsprung
+- Stuck inguinal hernia, reduced | Repair in 24 to 48 hours

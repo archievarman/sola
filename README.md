@@ -67,6 +67,14 @@ Cutoffs, doses, margins and times in `tools/numbers/numbers.txt`, one per line, 
 
 Letters: C cutoff, T timing, D dose, E margin or nodes, N normal value or math, A age or angle. Vary the place of the star.
 
+Related numbers go in a table, shown under the answer. Tables are at the end of the file, and any question can point to one by adding ` | Table title 2`, where 2 is the row to mark (leave it out to mark none):
+
+```
+## Table title
+> Heading | Heading
+- Cell | Cell
+```
+
 Conditions, Next Step and Numbers share one engine, `lib/rapid.js`. It decides what comes next and draws the analytics.
 
 ## Passcode

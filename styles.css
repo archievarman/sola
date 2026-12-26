@@ -181,6 +181,14 @@ summary::after { content: ""; flex: none; width: 8px; height: 8px; margin-right:
 .steps ul { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; line-height: 1.5; }
 .steps li { text-wrap: pretty; }
 .steps strong { font-weight: 600; color: var(--green); }
+.compare { width: 100%; margin-top: 20px; border-collapse: collapse; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.compare caption { margin-bottom: 6px; font-size: 17px; font-weight: 600; text-align: left; }
+.compare th, .compare td { padding: 9px 9px 9px 0; border-top: 1px solid var(--line); font-size: 15px; hyphens: auto; font-weight: 400; text-align: left; vertical-align: top; overflow-wrap: break-word; }
+.compare th:first-child { padding-left: 8px; }
+.compare :is(th, td):last-child { padding-right: 8px; }
+.compare thead th { border-top: 0; padding-block: 4px; font-size: 14px; color: var(--soft); }
+.compare .now { background: var(--mint); }
+.compare .now :is(th, td) { font-weight: 600; color: var(--green); }
 .label { margin-bottom: 4px; color: var(--soft); }
 .quick .pairs { grid-template-columns: 1fr 1fr; }
 .pairs button { min-height: 68px; font-weight: 500; }
