@@ -4,6 +4,9 @@
 - Ultrasound
 - MRI without gadolinium
 - Diagnostic laparoscopy
+= Pick the scan by who the patient is: nonpregnant adults get CT with IV contrast, the most accurate test.
+= Child or pregnant: ultrasound first, to avoid radiation. If it cannot see the appendix, a pregnant patient gets MRI without gadolinium; a child gets MRI or a low-dose CT.
+= Go straight to laparoscopy: only when imaging stays unclear and the exam is worrying or getting worse.
 1 A 50-year-old man has a day of right lower quadrant pain and a fever. | Adults who are not pregnant go to CT.
 2 A 7-year-old boy has a day of right lower quadrant pain. | Children get ultrasound first to avoid radiation.
 3 A woman at 22 weeks has right lower quadrant pain, and ultrasound could not see the appendix. | In pregnancy, ultrasound first, then MRI without gadolinium.
@@ -12,6 +15,9 @@
 - Observe with serial exams
 - Upper endoscopy
 - Percutaneous drain
+= Ask first, is there peritonitis or shock: if yes, resuscitate, give antibiotics and operate. More imaging only delays source control.
+= Well with a soft belly: look for a harmless source. Air after laparoscopy is mostly gone within days; after open surgery it can last a week or more.
+= Harmless source and still well: observe with serial exams. New pain, fever, tachycardia or more air means a leak until proven otherwise.
 1 Free air on chest film, a rigid abdomen and BP 84/50. | Peritonitis with free air needs no more imaging.
 2 A little free air on a film 1 day after laparoscopic cholecystectomy. The patient feels well and has a soft belly. | Air left from surgery can last days (longer after open surgery). Treat the patient, not the film.
 ## 3 O Inguinal hernia
@@ -19,6 +25,9 @@
 - Elective repair
 - Emergency repair
 - Truss
+= Reducible: symptoms decide. A man with few or none can wait safely; pain or limits on activity mean elective mesh repair.
+= Stuck, but no sign of dead bowel: try gentle reduction, then repair during the same admission.
+= Strangulated (fever, red skin, constant pain, obstruction, high white count): do not reduce it. Operate now, because you could push dead bowel back inside.
 1 A 60-year-old man has a small reducible inguinal hernia and no symptoms. | Minimal symptoms in a man: waiting is safe.
 2 A 60-year-old man has a reducible inguinal hernia that hurts when he works. | Symptoms are the reason to repair.
 3 A groin hernia has been stuck for 10 hours with red skin, fever and vomiting. | Signs of strangulation: do not try to reduce it.
@@ -27,6 +36,9 @@
 - Watchful waiting
 - Physical therapy
 - CT in 1 year
+= Find the neck of the hernia: below the inguinal ligament is femoral; above it is inguinal.
+= Femoral: repair every one soon, even without symptoms. The ring is narrow and rigid, so strangulation is common.
+= Inguinal: a man without symptoms can wait. In women, repair, since a femoral hernia is often missed or present too.
 1 A 75-year-old woman has a painless lump below the inguinal ligament. | Femoral hernias strangulate, so repair them all.
 2 A 75-year-old man has a painless direct bulge above the inguinal ligament. | A direct inguinal hernia without symptoms rarely strangulates.
 ## 2 E Recurrent inguinal hernia
@@ -34,6 +46,9 @@
 - Open anterior mesh repair
 - Repeat the same operation
 - Tissue repair without mesh
+= Ask which plane was used before: operate through the one without scar, to protect the cord, nerves and vessels.
+= Failed open anterior repair (Lichtenstein): go posterior with laparoscopic TEP or TAPP.
+= Failed posterior repair (TEP or TAPP): go anterior with open Lichtenstein. If both planes are used, an expert chooses.
 1 The hernia is back after an open Lichtenstein repair. | Use the untouched posterior plane.
 2 The hernia is back after a laparoscopic TEP repair. | Use the untouched anterior plane.
 ## 2 O Umbilical hernia in cirrhosis
@@ -41,6 +56,9 @@
 - Urgent repair
 - Never repair
 - Peritoneovenous shunt
+= Check the skin and the bowel first: a leak, rupture, ulcerated skin or strangulation needs urgent repair, with antibiotics and ascites control.
+= Healthy skin and reducible: control ascites first with salt limits, diuretics, and taps or TIPS. Then repair electively.
+= Why the order matters: tense ascites causes leaks, infection and recurrence. If a transplant is close, repair it at the transplant.
 1 Tense ascites and a reducible hernia with healthy skin. | Uncontrolled ascites makes repair leak and fail.
 2 Ascites is leaking through ulcerated skin over the hernia. | A leak or thin, ulcerated skin risks peritonitis and rupture.
 ## 2 E Bowel in an incarcerated hernia
@@ -48,6 +66,9 @@
 - Bowel resection and repair without permanent mesh
 - Reduce the hernia and leave it unrepaired
 - Bowel resection with permanent intraperitoneal mesh
+= Judge the bowel after release: pink color, peristalsis and a pulse in the mesentery mean it is alive. If unsure, wrap it warm and look again in a few minutes.
+= Alive and clean field: put it back and repair with synthetic mesh.
+= Dead or perforated: resect, then close with tissue or a staged repair. Permanent mesh in gross contamination gets infected.
 1 The trapped bowel is pink and moves after release. The field is clean. | Viable bowel in a clean field allows mesh.
 2 The trapped bowel is black and perforated, with stool in the field. | Gross contamination: avoid permanent synthetic mesh.
 ## 2 O Wound after laparotomy
@@ -55,6 +76,9 @@
 - Open the skin and pack the wound
 - Abdominal binder and delayed repair
 - Oral antibiotics only
+= Ask if the fascia is intact: sudden pink (salmon) fluid means the fascia has opened until proven otherwise.
+= Fascia open: bowel showing means moist gauze and the operating room now. Small, late, stable and covered by skin can heal as a hernia and be repaired months later.
+= Fascia intact with pus: open the skin, drain and pack. Add antibiotics only for spreading redness or systemic illness.
 1 Day 7: loops of bowel are on the abdomen after a cough. | Evisceration: cover with moist gauze and go.
 2 Day 6: the incision is red and drains pus. Fascia is intact. | An infected wound needs drainage; antibiotics only for spreading cellulitis.
 3 Day 14: a frail patient has a small, stable fascial gap with healed skin and no bowel showing. | A late contained dehiscence can be left to become a hernia and fixed later.
@@ -63,6 +87,9 @@
 - Angiographic embolization
 - Operative evacuation
 - Percutaneous drainage
+= Everyone first: stop and reverse the anticoagulant, transfuse as needed and repeat the hemoglobin. The hematoma usually stops itself by pressure.
+= Still bleeding (falling hemoglobin, repeated transfusion or a blush with instability): embolize the inferior epigastric artery.
+= Surgery: only if embolization fails or is not available, or for compartment syndrome. Do not drain it, since that releases the pressure and invites infection.
 1 A stable patient on warfarin has a rectus hematoma. Hemoglobin has held for 12 hours. | Most stop once clotting is corrected.
 2 After reversal and 4 units, hemoglobin still falls and CT shows a blush. | Active bleeding: embolize the inferior epigastric artery.
 # Biliary
@@ -71,6 +98,9 @@
 - MRCP or endoscopic ultrasound
 - Cholecystectomy without duct imaging
 - HIDA scan
+= High risk (stone seen on imaging, cholangitis, or bilirubin over 4 with a dilated duct): go to ERCP. It treats, and another test adds nothing.
+= Intermediate risk (abnormal liver tests, dilated duct alone or age over 55): MRCP or EUS first, or a cholangiogram during surgery. ERCP carries a pancreatitis risk.
+= Low risk (normal tests and duct): cholecystectomy with no duct imaging.
 1 Gallstones, bilirubin 5.2 and a stone seen in the common duct on ultrasound. | High risk: treat, do not image again.
 2 Gallstones, mildly raised liver tests and an 8 mm duct. No duct stone is seen. | Intermediate risk: test before you instrument.
 3 Biliary colic with normal liver tests and a 4 mm duct. | Low risk: straight to surgery.
@@ -79,6 +109,9 @@
 - Laparoscopic cholecystectomy
 - Percutaneous transhepatic drainage
 - MRCP
+= Everyone with cholangitis: fluids and antibiotics first, then drain the duct. Antibiotics alone do not clear a blocked duct.
+= Timing follows severity: organ failure (hypotension, confusion) means drainage as soon as resuscitated; otherwise within 24 to 48 hours.
+= Route: ERCP first. If the scope cannot reach or fails, drain from above through the liver (PTC). Remove the gallbladder later, once well.
 1 Fever, jaundice, BP 82/40 and confusion. Fluids and antibiotics are running. | Severe cholangitis needs urgent decompression.
 3 Severe cholangitis in a patient with a Roux-en-Y gastric bypass. The scope cannot reach the ampulla. | If ERCP is not possible, drain from above.
 ## 3 O Acute cholecystitis
@@ -86,6 +119,9 @@
 - Percutaneous cholecystostomy
 - Antibiotics and surgery in 8 weeks
 - ERCP with stent
+= Ask if the patient can survive surgery: if yes, laparoscopic cholecystectomy this admission, ideally within 72 hours. Waiting only adds repeat attacks.
+= Too sick (vasopressors, recent heart attack, organ failure): antibiotics, then a cholecystostomy tube if not improving. Reconsider surgery after recovery.
+= ERCP: only if there is also a duct stone or cholangitis. It does not treat the gallbladder.
 1 A healthy 45-year-old has had acute cholecystitis for 2 days. | Early surgery beats waiting.
 2 An 84-year-old on two vasopressors after a heart attack has acute cholecystitis that worsens on antibiotics. | Too sick for surgery: drain it.
 ## 2 O Gallstones without symptoms
@@ -93,6 +129,9 @@
 - Cholecystectomy
 - Ursodeoxycholic acid
 - Yearly ultrasound
+= No symptoms: leave them. Only about 1 to 2 percent a year cause trouble.
+= Operate anyway for cancer risk: polyp of 10 mm or more, porcelain gallbladder, stone over 3 cm, or a polyp with primary sclerosing cholangitis.
+= Symptoms begin: biliary colic alone is enough reason for elective cholecystectomy.
 1 Several 1 cm stones are found by chance on CT. | Most never cause trouble.
 2 A gallbladder polyp of 12 mm is found by chance. | Polyps of 10 mm or more may be cancer.
 ## 3 F Trouble after cholecystectomy
@@ -100,6 +139,9 @@
 - Percutaneous transhepatic cholangiogram, then hepaticojejunostomy
 - ERCP with stone extraction
 - Return to surgery to place a clip
+= Start with imaging: ultrasound or CT for a collection, then MRCP or ERCP for the duct. Drain any bile and treat sepsis first.
+= Duct still continuous: ERCP fixes it. A cystic stump leak gets a stent to lower pressure; a retained stone gets extracted.
+= Duct cut or clipped: ERCP cannot cross it. Map and drain from above with PTC, control sepsis, then an expert builds a Roux-en-Y hepaticojejunostomy.
 1 Day 4: fever and a bile collection. Ducts are intact, with a leak from the cystic stump. | Drain and stent; the leak closes.
 2 Day 3: rising bilirubin. ERCP shows the common duct cut off at a clip. | A complete transection needs drainage from above and a Roux repair by an expert.
 3 Week 3: pain and jaundice. MRCP shows a 6 mm duct stone. | A retained stone is removed endoscopically.
@@ -108,6 +150,9 @@
 - Roux-en-Y hepaticojejunostomy
 - Primary repair over a T-tube
 - Close and observe
+= Ask if a biliary surgeon is available: if not, place drains, do not explore further, and transfer. The first repair has the best chance.
+= Expert present, complete transection or loss of tissue: Roux-en-Y hepaticojejunostomy. End-to-end repair strictures from tension and poor blood supply.
+= Expert present, small sharp partial cut: fine absorbable primary repair, with or without a T-tube. A cautery injury is wider than it looks, so do not just suture it.
 1 The common duct is transected and no surgeon on site has done a repair. | The first expert repair has the best result.
 2 The common duct is transected and an experienced biliary surgeon is scrubbed. | Complete transection: hepaticojejunostomy, not end-to-end.
 3 A small clean sharp cut in the side of the common duct, under a third around. | Partial, not cautery-related: repair primarily.
@@ -116,6 +161,9 @@
 - Resect segments IVb and V with portal nodes
 - Whipple procedure
 - Palliative chemotherapy
+= Depth decides: T1a (lamina propria) with a clear cystic duct margin is cured by the cholecystectomy.
+= T1b (muscle) or deeper: stage first, then resect segments IVb and V with portal nodes. Resect the bile duct only if the cystic duct margin is positive.
+= Metastases or peritoneal implants: systemic therapy, no resection. Laparoscopy first can spare a useless laparotomy.
 1 Cancer is limited to the lamina propria (T1a), with a clear cystic duct margin. | T1a is cured by cholecystectomy.
 2 Cancer reaches the muscularis (T1b), with no metastases. | T1b and deeper: re-resect.
 4 Cancer with several peritoneal implants on laparoscopy. | Metastatic disease is not resected.
@@ -124,6 +172,9 @@
 - Bile duct resection with hepatectomy
 - Local bile duct excision only
 - Cholecystectomy only
+= Location decides: distal duct means Whipple; hilum means bile duct plus liver resection; inside the liver means hepatectomy.
+= Hilar (Klatskin): take the duct, the involved side of the liver and usually the caudate, whose ducts drain into the hilum. Check the remnant size first.
+= Not resectable: both sides of the liver involved beyond repair, or metastases. Use chemotherapy and stents; selected hilar tumors can get chemoradiation and transplant.
 1 A resectable tumor in the distal common bile duct. | Distal tumors are treated like pancreatic head cancer.
 2 A resectable tumor at the hepatic duct confluence extending up the left duct. | Hilar tumors need liver, usually with the caudate.
 ## 2 E Choledochal cyst
@@ -131,6 +182,9 @@
 - Endoscopic sphincterotomy
 - Simple excision of the diverticulum
 - Liver transplant
+= Types I and IV (extrahepatic duct dilated): excise the duct and gallbladder, then Roux-en-Y hepaticojejunostomy. Bypass alone leaves the cancer risk.
+= Types II and III: a diverticulum (II) is simply excised; a choledochocele (III) gets endoscopic sphincterotomy, since its cancer risk is low.
+= Type V (Caroli, inside the liver): resect if limited to one part; transplant if diffuse with cirrhosis or repeated cholangitis.
 1 Type I: fusiform dilation of the whole extrahepatic duct. | Remove all of it because of cancer risk.
 2 Type III: a choledochocele inside the duodenal wall. | Low cancer risk: sphincterotomy is enough.
 4 Type V: diffuse intrahepatic cysts with repeated cholangitis and cirrhosis. | Diffuse Caroli disease: transplant.
@@ -140,6 +194,9 @@
 - Liver transplantation
 - Transarterial therapy
 - Systemic therapy
+= Ask first, has it spread or invaded a major vessel: if yes, systemic immunotherapy, if liver function allows.
+= Confined to the liver, then look at liver function: Child A without portal hypertension gets resection. Cirrhosis with portal hypertension gets a transplant if within Milan (one up to 5 cm, or up to three of 3 cm).
+= Cannot resect or transplant: ablate small tumors (up to 3 cm); use arterial therapy (TACE or Y-90) for multifocal disease.
 1 One 4 cm tumor, Child A, normal platelets and no varices. | Good liver without portal hypertension: resect.
 2 One 4 cm tumor, Child B with varices and ascites. | Within Milan with a failing liver: transplant treats both.
 3 Five tumors in both lobes, Child A, no vessel invasion or spread. | Multifocal, liver-only disease: arterial therapy.
@@ -149,6 +206,9 @@
 - Core needle biopsy
 - Observation only
 - Diagnostic laparotomy
+= Cirrhosis or chronic hepatitis B: arterial enhancement with washout is enough to diagnose hepatocellular carcinoma. Treat without biopsy, which can seed the tract.
+= No cirrhosis: imaging alone cannot prove cancer. Biopsy an unclear solid mass if the result changes treatment.
+= Classic benign look: peripheral nodular filling is a hemangioma and a central scar suggests focal nodular hyperplasia. Leave both alone, and never biopsy a hemangioma.
 1 A cirrhotic has a 3 cm mass with arterial enhancement and washout. | Diagnostic imaging in cirrhosis: biopsy adds seeding risk.
 2 A patient with no cirrhosis or known cancer has an indeterminate solid 4 cm mass on MRI, and results will change treatment. | Imaging criteria only apply in cirrhosis.
 3 A healthy patient has a mass with peripheral nodular filling toward the center. | Classic hemangioma: leave it.
@@ -157,6 +217,9 @@
 - Surgical resection
 - Angiographic embolization
 - No change and no follow-up
+= Ask if it is bleeding: stabilize and embolize first, then resect later if a mass remains.
+= Man, or a beta-catenin mutation: resect at any size, because of cancer risk.
+= Woman, stable: stop estrogen, lose weight and repeat MRI in 6 months. Resect if it stays 5 cm or more, or grows.
 1 A stable woman on oral contraceptives has a 6 cm adenoma. | Many shrink off estrogen.
 2 A man has a 4 cm adenoma. | Men carry high cancer risk at any size.
 3 A woman with an adenoma has sudden pain, hypotension and blood around the liver on CT. | Bleeding: embolize first, resect later.
@@ -165,6 +228,9 @@
 - Metronidazole, then paromomycin
 - Albendazole before any drainage
 - Liver resection
+= Tell the three apart first: serology and history before any needle, since an unprepared hydatid puncture can cause anaphylaxis and spread.
+= Pyogenic (diabetes, biliary or bowel source): antibiotics plus a percutaneous drain, then look for the source.
+= Amebic (travel, one right lobe abscess): metronidazole, then paromomycin for the gut, no drain. Hydatid (daughter cysts): albendazole first, then PAIR or excision.
 1 A diabetic has a 6 cm rim-enhancing abscess, and blood cultures grow Klebsiella. | Pyogenic: drain and treat.
 2 A traveler has one right lobe abscess with positive Entamoeba serology. | Amebic: medicine alone.
 3 A shepherd has a cyst with daughter cysts and a calcified wall. | Hydatid: never puncture it unprepared.
@@ -173,6 +239,9 @@
 - TIPS
 - Splenectomy
 - Liver transplant today
+= Everyone: protect the airway, transfuse to a hemoglobin of about 7, and give octreotide and ceftriaxone. Band within 12 hours.
+= Banding fails or bleeding returns: a second try is reasonable, then TIPS. Use a balloon as a bridge if bleeding is massive.
+= Isolated gastric varices with a normal liver: think splenic vein clot from pancreatitis. Splenectomy cures it; TIPS does nothing.
 1 A cirrhotic vomits blood. He is resuscitated and on octreotide and ceftriaxone. | Banding within 12 hours is first.
 2 A cirrhotic rebleeds after two banding sessions. | Failed endoscopy: decompress with TIPS.
 3 Isolated gastric varices bleed in a man with pancreatitis, a normal liver and a clotted splenic vein. | Left-sided hypertension: remove the spleen.
@@ -181,6 +250,9 @@
 - CT and surgical exploration
 - Repeat the tap in 1 week
 - Peritoneovenous shunt
+= Tap every one: 250 or more neutrophils means infection. Then ask whether it is spontaneous or from a hole.
+= Spontaneous: one organism, near-normal glucose, low protein. Give cefotaxime or ceftriaxone, plus albumin to protect the kidneys.
+= Secondary: several organisms, glucose under 50, protein over 1 or a high LDH. Get a CT and operate if there is a perforation.
 1 Cirrhotic ascites: 600 neutrophils, one organism, glucose normal. | Spontaneous peritonitis: treat medically.
 2 Cirrhotic ascites: 9,000 neutrophils, three organisms, glucose 18. | Secondary peritonitis: find the hole.
 ## 2 E Before major liver resection
@@ -188,6 +260,9 @@
 - Portal vein embolization first
 - Transplant evaluation
 - Palliative care only
+= The number is the future liver remnant: 20 percent for a normal liver, 30 percent after heavy chemotherapy, 40 percent in cirrhosis.
+= Enough remnant: resect, if function is good and there is no portal hypertension.
+= Too small: embolize the portal vein on the tumor side, wait about 4 to 6 weeks and measure again. No growth means the liver cannot tolerate resection.
 1 A normal liver with a planned remnant of 35 percent. | A normal liver needs about 20 percent.
 2 A Child A cirrhotic with a planned remnant of 28 percent. | Cirrhosis needs 40 percent: grow the remnant.
 ## 2 O Colorectal cancer with liver metastases
@@ -195,6 +270,9 @@
 - Chemotherapy, then reassess
 - Liver transplant
 - Hospice
+= Resectable means: all disease can come out with clear margins, leaving enough liver with inflow, outflow and bile drainage. The number of lesions alone does not decide.
+= Resectable and fit: resect, usually with chemotherapy before or after. It can cure.
+= Not yet resectable: chemotherapy, then reassess about every 2 months and operate as soon as it converts, before liver toxicity builds.
 1 Two lesions in the right lobe with an adequate remnant and no other disease. | Resectable: it can be curative.
 2 Eight lesions in both lobes with too little liver left if removed. The patient is fit. | Convert first, then look again.
 # Pancreas
@@ -203,6 +281,9 @@
 - Cholecystectomy after collections settle, in about 6 weeks
 - ERCP within 24 hours
 - No cholecystectomy
+= Cholangitis or a persistent duct stone: this is the only reason for ERCP. Do it within 24 hours for cholangitis.
+= Mild (no organ failure or collections): cholecystectomy this admission, since many come back with another attack if sent home.
+= Severe with collections: wait about 6 weeks for them to resolve or mature, then operate. Early surgery risks infecting them.
 1 Pain is gone on day 3, with normal vital signs and no collections. | Mild: operate before discharge.
 2 Severe attack with large fluid collections on day 10. | Severe: wait for collections to resolve or mature.
 3 Fever, bilirubin 6 and a dilated duct with a stone. | Cholangitis or a stuck stone is the only reason for urgent ERCP.
@@ -211,6 +292,9 @@
 - Antibiotics and drainage
 - Immediate open necrosectomy
 - Distal pancreatectomy
+= Ask if it is infected: gas on CT, new sepsis or a positive culture. Dead tissue alone needs no antibiotics or procedure.
+= Sterile: fluids, enteral feeding and time. Intervene late only for lasting pain or obstruction.
+= Infected: antibiotics, delay to about 4 weeks if stable so it walls off, then step up: drain first, minimally invasive necrosectomy only if needed.
 1 Day 8: necrosis on CT with stable vitals and no gas. | Sterile necrosis: no antibiotics, no procedure.
 2 Day 21: new sepsis with gas in the necrosis. | Infected: step up, starting with a drain.
 ## 2 O Pancreatic pseudocyst
@@ -218,6 +302,9 @@
 - Endoscopic cystgastrostomy
 - CT angiography and embolization
 - External percutaneous drain
+= Symptoms decide, not size: no symptoms means watch, whatever the size.
+= Pain, infection, or stomach or bile duct blockage: wait 4 to 6 weeks for a mature wall, then drain inside with endoscopic cystgastrostomy.
+= Sudden pain or falling hemoglobin: suspect a pseudoaneurysm. CT angiography and embolization before anyone drains the cyst.
 1 A 7 cm pseudocyst at 8 weeks with no symptoms. | Size alone is not a reason to drain.
 2 A 9 cm pseudocyst at 8 weeks that blocks the stomach and causes vomiting. | Symptoms with a mature wall: drain inside.
 3 A pseudocyst with sudden pain and falling hemoglobin. | Think pseudoaneurysm before draining anything.
@@ -226,6 +313,9 @@
 - EUS-guided biopsy
 - ERCP with stent today
 - Percutaneous biopsy
+= Resectable, classic and fit: go to surgery without biopsy. A negative result would not change your mind.
+= Biopsy by EUS: when chemotherapy comes first (borderline, locally advanced or metastatic) or the diagnosis is in doubt, such as autoimmune pancreatitis.
+= Stent before surgery: only for cholangitis, very high bilirubin, severe itching or a delay for chemotherapy. Routine stents add infections.
 1 A fit patient has a 2 cm resectable mass with a classic look and bilirubin 6. | A negative biopsy would not change the plan.
 2 A mass touches the superior mesenteric artery by 120 degrees. | Borderline: tissue first, then neoadjuvant chemotherapy.
 3 A resectable mass with fever, bilirubin 18 and cholangitis. | Cholangitis is a reason to stent before surgery.
@@ -234,6 +324,9 @@
 - Neoadjuvant chemotherapy, then reassess
 - Systemic chemotherapy without planned resection
 - Total pancreatectomy
+= Ask first about metastases: any spread means systemic chemotherapy, no resection.
+= Then measure contact with the superior mesenteric artery and celiac: none is resectable; up to 180 degrees is borderline; over 180 is locally advanced.
+= Vein contact is more forgiving: up to 180 degrees without distortion is resectable. More, but rebuildable, is borderline. Borderline gets chemotherapy first.
 1 No arterial contact and 90 degrees of vein contact without distortion. | Resectable.
 2 Superior mesenteric artery contact of 150 degrees. | Up to 180 degrees is borderline.
 3 Three small liver metastases on CT. | Metastatic: no resection.
@@ -242,6 +335,9 @@
 - Surveillance imaging
 - Endoscopic ultrasound
 - No follow-up
+= Name the cyst: serous is benign, so leave it. Mucinous cystic neoplasm and main duct IPMN can turn malignant, so resect if fit.
+= Branch-duct IPMN, high-risk signs: main duct 10 mm or more, jaundice, or an enhancing nodule of 5 mm or more. Resect.
+= Branch-duct IPMN, worrisome signs: cyst 3 cm or more, duct 5 to 9 mm, small nodule, fast growth or pancreatitis. Get EUS. With none of these, follow with imaging.
 1 IPMN with a main duct of 12 mm. | 10 mm or more is a high-risk stigma.
 2 A 1.2 cm branch-duct IPMN with no worrisome features. | Small and quiet: follow it.
 3 A 3.4 cm branch-duct IPMN with a 6 mm main duct. | Worrisome features: look closer with EUS.
@@ -251,6 +347,9 @@
 - Pancreatic head resection (Frey, Beger or Whipple)
 - Distal pancreatectomy
 - Celiac plexus block for life
+= First: stop alcohol and smoking, and give enzymes and pain medicine. Operate when pain persists. Then the anatomy picks the operation.
+= Large duct (over 6 to 7 mm) and normal head: drain it with a lateral pancreaticojejunostomy (Puestow).
+= Big inflamed head: resect the head (Frey, Beger or Whipple). Disease only in the tail: distal pancreatectomy.
 1 Refractory pain, 9 mm duct, normal-sized head. | Big duct: drain it.
 2 Refractory pain with a 5 cm inflamed head mass. | The head is the pacemaker: resect it.
 3 Refractory pain with a stricture and disease only in the tail. | Tail-only disease comes out.
@@ -259,6 +358,9 @@
 - Formal pancreatic resection
 - Diazoxide only
 - Total pancreatectomy
+= Prove it, then find it: low glucose with high insulin and C-peptide and a negative sulfonylurea screen. Localize with CT or EUS.
+= Small, benign and over 2 to 3 mm from the main duct: enucleate. About 90 percent are benign and single.
+= Near the duct, large, or suspicious with nodes: formal resection. Diazoxide is only a bridge or for those who cannot have surgery.
 1 A 1.4 cm tumor on the surface, well away from the main duct. | Small, benign and off the duct: shell it out.
 2 A 3.5 cm tumor in the tail against the main duct with enlarged nodes. | Near the duct or suspicious: resect.
 # Spleen
@@ -267,6 +369,9 @@
 - Prednisone
 - IVIG and platelets
 - Splenectomy
+= Bleeding and the count decide: over 30,000 without bleeding, watch.
+= Under 30,000 or bleeding: steroids first, with IVIG if a fast rise is needed. Life-threatening bleeding gets platelets, IVIG and steroids together.
+= Fails or relapses: rituximab or a thrombopoietin drug. Splenectomy after about a year, with vaccines at least 2 weeks before.
 1 Platelets 45,000 with no bleeding. | Over 30,000 without bleeding: watch.
 2 Platelets 14,000 with petechiae. | Under 30,000: steroids first.
 3 Platelets 5,000 with a brain hemorrhage. | Life-threatening bleeding is the time to give both.
@@ -276,6 +381,9 @@
 - Stop heparin and give argatroban
 - Treat the infection
 - Platelet transfusion
+= Check smear and clotting first: schistocytes with normal PT is TTP; schistocytes with long PT and low fibrinogen is DIC.
+= TTP: plasma exchange now with steroids, and avoid platelets. DIC: treat the cause, and replace factors only for bleeding.
+= Heparin 5 to 10 days ago and a drop over 50 percent: suspect HIT. Stop all heparin and start argatroban before results, even with no clot.
 1 Schistocytes, confusion, creatinine 2.4, normal PT and low ADAMTS13. | TTP: normal clotting tests separate it from DIC.
 3 Schistocytes, long PT, low fibrinogen and septic shock. | DIC: fix the cause.
 2 Day 7 of enoxaparin, platelets down 60 percent and a new DVT. | HIT: change the drug even before results.
@@ -284,6 +392,9 @@
 - Follow with imaging
 - Splenectomy
 - Anticoagulation
+= Treat at any size: symptoms, rupture, pseudoaneurysm, pregnancy or childbearing potential. Rupture in pregnancy often kills both mother and fetus.
+= No such risk: treat at 3 cm or more, or if it grows. Below that, follow with imaging.
+= How: endovascular coils or a stent in most. Open surgery with splenectomy is for rupture or a hilar aneurysm.
 1 A 1.8 cm aneurysm in a woman planning pregnancy. | Pregnancy: treat at any size.
 2 A 1.6 cm calcified aneurysm in a 75-year-old man without symptoms. | Under 3 cm without risk: watch.
 # Esophagus
@@ -292,6 +403,9 @@
 - Barium swallow
 - Esophageal manometry
 - pH study
+= What gets stuck: solids only suggests a blockage; solids and liquids from the start suggests a motility problem.
+= Scope first: most patients, and always with weight loss, bleeding or age over 60, since cancer must be excluded. Exception: suspected Zenker gets barium first, to avoid perforation.
+= Scope normal: manometry. Achalasia shows no peristalsis and a lower sphincter that does not relax. Use a pH study for reflux, not dysphagia.
 1 Progressive trouble with solids and 20 pounds of weight loss. | Alarm symptoms: scope and biopsy.
 2 Regurgitated old food, bad breath and a gurgling neck. | Suspected Zenker: barium first, since a scope can perforate it.
 3 Trouble with solids and liquids, a bird beak on barium and a normal endoscopy. | Manometry confirms achalasia.
@@ -300,6 +414,9 @@
 - Antibiotics, no food by mouth and close observation
 - Esophagectomy
 - Endoscopic dilation
+= Everyone: nothing by mouth, broad antibiotics and a contrast study. Then ask if it is contained and if the patient is septic.
+= Contained, drains back into the esophagus, no sepsis: watch closely without surgery.
+= Free leak or sepsis: debride, repair in two layers with a muscle flap, and drain. If the esophagus is diseased (cancer, end-stage achalasia), resect it instead. Too unstable: drain and divert.
 1 Eight hours after vomiting: free leak into the left chest and fever. | Free leak in a healthy esophagus: repair.
 2 After dilation: a small contained leak draining back into the lumen, no fever, stable. | Contained, stable and not septic: no surgery.
 3 Perforation above an obstructing resectable distal cancer, in a stable fit patient. | Do not repair above a cancer: resect.
@@ -308,6 +425,9 @@
 - Endoscopic ablation or resection
 - Esophagectomy
 - Repeat endoscopy in 10 years
+= Dysplasia decides: none means a PPI and repeat endoscopy in 3 to 5 years (5 if under 3 cm, 3 if longer).
+= Confirmed dysplasia: a second pathologist must agree. High grade gets endoscopic treatment; low grade gets treatment or a scope every 6 to 12 months.
+= Nodule: always remove it endoscopically to stage it. T1a is cured that way; deep T1b carries node risk, so esophagectomy if fit.
 1 Intestinal metaplasia without dysplasia, 2 cm long. | No dysplasia: surveillance.
 2 High-grade dysplasia confirmed by a second pathologist. | Treat through the scope.
 3 A nodule in Barrett contains cancer invading deep submucosa (T1b), in a fit patient. | T1b has real node risk: resect.
@@ -316,6 +436,9 @@
 - Esophagectomy first
 - Neoadjuvant therapy, then esophagectomy
 - Definitive chemoradiation
+= Depth and nodes decide, by EUS and PET: T1a gets endoscopic resection; T1b and small low-risk T2 without nodes get esophagectomy first.
+= T3 or positive nodes: treatment first, then surgery. Adenocarcinoma gets perioperative chemotherapy (FLOT); squamous gets chemoradiation.
+= Cervical, or not fit for surgery: definitive chemoradiation. Metastatic: systemic therapy, with a stent for dysphagia.
 1 A 1 cm cancer limited to the mucosa (T1a). | T1a rarely has nodes.
 3 Distal adenocarcinoma, T3N1. | Locally advanced: treat before surgery.
 4 Squamous cancer of the cervical esophagus. | Surgery there means losing the larynx, so avoid it.
@@ -324,6 +447,9 @@
 - Partial fundoplication
 - Roux-en-Y gastric bypass
 - No surgery
+= Before any wrap: prove reflux (pH study or severe esophagitis) and check motility with manometry. Normal pH off medicine means no surgery.
+= Motility picks the wrap: normal gets a full Nissen; weak peristalsis gets a partial wrap, to avoid dysphagia.
+= Obesity changes the operation: BMI of 35 or more favors Roux-en-Y bypass, because a wrap fails more often. Avoid a sleeve.
 1 Proven reflux, normal motility, BMI 27. | The standard.
 2 Proven reflux with weak peristalsis. | A partial wrap causes less dysphagia.
 3 Proven reflux with a BMI of 44. | Bypass treats both.
@@ -333,6 +459,9 @@
 - Elective repair
 - Emergency decompression and surgery
 - Proton pump inhibitor and repeat CT
+= Paraesophageal, no symptoms: watch, especially if older. The yearly emergency risk is about 1 percent.
+= Symptoms (pain after meals, anemia from Cameron ulcers, breathlessness): elective repair with sac removal, crural closure and a wrap.
+= Retching without vomit, severe pain, tube will not pass: gastric volvulus. Decompress and operate now. Small sliding hernias just need reflux treatment.
 1 An 82-year-old has a paraesophageal hernia found by chance and no symptoms. | Truly symptom-free: watch.
 2 A paraesophageal hernia causes chest pain after meals and anemia. | Symptoms: repair.
 3 Severe pain, retching without vomit and a tube that will not pass. | Volvulus can kill the stomach.
@@ -341,6 +470,9 @@
 - Endoscopy within 24 hours
 - Observe until it passes
 - Laparotomy
+= Location first: things stuck in the esophagus come out; most in the stomach pass.
+= Emergency, within 2 hours: esophageal battery, sharp object in the esophagus, or complete blockage with drooling.
+= Within 24 hours: other esophageal objects and food. In the stomach, remove if sharp, over 2.5 cm wide, over 6 cm long, or more than one magnet.
 1 A button battery is lodged in a child's esophagus. | Burns start within 2 hours.
 3 A coin sits in the stomach of a well child. | Most pass once in the stomach.
 2 A piece of steak is stuck, but the patient swallows his saliva. | Partial blockage: within a day.
@@ -351,6 +483,9 @@
 - Embolization or surgery
 - PPI and discharge
 - Tagged red cell scan
+= First: resuscitate, IV PPI, endoscopy within 24 hours. Active bleeding or a visible vessel gets two treatments (epinephrine plus clip or heat). A clean base goes home on a PPI.
+= First rebleed: scope again if stable enough. It works most of the time.
+= Second failure or cannot be stabilized: embolize the gastroduodenal artery, or open the duodenum and oversew it at three points. Test and treat H. pylori.
 1 It rebleeds a day after endoscopic control. BP is 110/70. | One more scope is worth it.
 2 It rebleeds after the second endoscopic treatment. | Two failures: move on.
 3 Endoscopy shows a clean-based ulcer and stable hemoglobin. | Clean base has very low rebleeding risk.
@@ -359,6 +494,9 @@
 - Resection or excision with biopsy
 - Vagotomy and antrectomy
 - Nonoperative care
+= Location decides: duodenal ulcers are almost never cancer; gastric ulcers may be.
+= Duodenal: omental (Graham) patch and washout, then PPI and H. pylori treatment. Large holes over 2 cm need more than a patch.
+= Gastric: excise or resect if stable; if unstable, biopsy and patch. Nonoperative care only if sealed on contrast study, stable and no peritonitis.
 1 A 5 mm hole in the anterior duodenum. | Patch, washout, then treat H. pylori.
 2 A 2 cm perforated ulcer in the body of the stomach. | Gastric ulcers may be cancer: remove or biopsy.
 ## 3 D Gastric cancer by stage
@@ -366,6 +504,9 @@
 - Perioperative chemotherapy with gastrectomy
 - Palliative systemic therapy
 - Gastrectomy without nodes
+= T1a, well differentiated, 2 cm or less, no ulcer or vessel invasion: endoscopic resection, because node risk is tiny.
+= T1b without nodes: gastrectomy with at least 16 nodes. T2 or deeper, or any nodes: laparoscopy with washings, then FLOT chemotherapy before and after gastrectomy.
+= Metastases or positive washings: stage IV. Give systemic therapy, guided by HER2, PD-L1 and mismatch repair. Operate only for bleeding or blockage.
 1 A 1 cm well-differentiated cancer limited to the mucosa. | T1a with low-risk features.
 2 T3N1, negative staging laparoscopy. | T2 or deeper or node positive: chemotherapy both sides of surgery.
 3 T3N1 on CT, but washings contain cancer cells. | Positive cytology is stage IV.
@@ -374,6 +515,9 @@
 - Total gastrectomy
 - Wedge resection
 - Endoscopic removal
+= The margin decides: aim for about 5 cm. If you can get it and leave stomach, do a subtotal. Survival is the same and eating is better.
+= Proximal, diffuse or linitis plastica: total gastrectomy, because diffuse cancer spreads under normal mucosa.
+= GIST: wedge with a clear margin and no nodes, since it spreads by blood. Do not rupture it. Imatinib if high risk or not resectable.
 1 An intestinal-type cancer in the antrum. | Distal tumor with room for a 5 cm margin.
 2 Linitis plastica of the whole stomach. | Diffuse disease needs all of it.
 3 A 4 cm GIST on the greater curve. | Negative margin, no node dissection.
@@ -382,6 +526,9 @@
 - Chemotherapy with rituximab
 - Total gastrectomy
 - Radiation
+= Grade decides: low-grade MALT is treated as an infection; diffuse large B-cell is treated as a systemic lymphoma.
+= MALT with H. pylori: antibiotics and a PPI, then repeat endoscopy. If it persists, or has t(11;18), give radiation.
+= Diffuse large B-cell: R-CHOP. Surgery is only for perforation, or for bleeding or blockage that nothing else controls.
 1 Low-grade MALT lymphoma with H. pylori. | It often goes away with the infection.
 2 Diffuse large B-cell lymphoma of the stomach. | High grade: chemotherapy.
 4 Low-grade MALT lymphoma that persists a year after H. pylori is gone, still localized. | Refractory or t(11;18): radiate.
@@ -390,6 +537,9 @@
 - Upper endoscopy
 - CT with oral and IV contrast
 - Reassurance
+= Early (days), fast heart rate: leak or pulmonary embolism until proven otherwise. Stable gets a CT for both; unstable goes back to surgery.
+= Late (months to years), colicky pain: internal hernia. A mesenteric swirl, or strong suspicion with a normal CT, means laparoscopy now.
+= Late, burning pain or bleeding: marginal ulcer. Scope, then PPI, and stop smoking and NSAIDs. Vomiting for weeks: give thiamine.
 1 Day 2: heart rate 135, BP 80/50 and fever. | An unstable leak needs no scan.
 3 Day 2: heart rate 125, otherwise stable. | Stable: look for a leak and embolism.
 2 Year 1: a smoker has burning pain and melena. | Marginal ulcer: look and treat.
@@ -399,6 +549,9 @@
 - Sleeve gastrectomy
 - Adjustable gastric band
 - Medical therapy only
+= Who qualifies: BMI of 35 or more, or 30 to 34.9 with metabolic disease.
+= Bypass: best for bad reflux, Barrett esophagus or severe diabetes. Avoid with Crohn disease, a need for NSAIDs, or a need to reach the bile duct by scope.
+= Sleeve: leaves the bowel alone, so it suits Crohn disease, many adhesions or drugs that need absorption. Avoid with bad reflux.
 1 BMI 43 with Barrett esophagus and bad reflux. | A sleeve can worsen reflux.
 2 BMI 42, no reflux, Crohn disease with prior small bowel resections. | Avoid bypassing scarce bowel.
 ## 2 T Trouble after stomach surgery
@@ -406,6 +559,9 @@
 - Conversion to Roux-en-Y
 - IV thiamine
 - Total gastrectomy
+= Timing after food: flushing and cramps within 30 minutes is early dumping; shakiness at 1 to 3 hours is late dumping. Small meals, less sugar, more protein, then octreotide.
+= What relieves it: bilious vomiting without food that ends the pain is afferent loop syndrome. Constant pain with bile and food is bile reflux. Both are fixed by Roux-en-Y.
+= Weeks of vomiting with confusion, eye signs or ataxia: IV thiamine before any glucose.
 1 Flushing and cramps 20 minutes after sweets. | Dumping: diet first.
 2 After Billroth II: pain suddenly relieved by bilious vomiting without food. | Afferent loop obstruction.
 3 Weeks of vomiting, then confusion and nystagmus. | Wernicke: thiamine before glucose.
@@ -415,6 +571,9 @@
 - Operate now
 - Colonoscopy
 - Discharge with clear liquids
+= Operate now: peritonitis, strangulation, closed loop, poor enhancement, incarcerated hernia or free air.
+= No such sign, prior surgery: likely adhesions. Tube, fluids and water-soluble contrast. Contrast in the colon by 24 hours predicts success.
+= No progress by 3 to 5 days: operate. No prior surgery and no hernia: look for a cause on CT, such as a tumor, and lean toward surgery.
 1 Prior hysterectomy, a transition point on CT, soft belly and normal vitals. | Adhesions without strangulation: try without surgery.
 2 CT shows two adjacent transition points, mesenteric haze and poor enhancement. | Closed loop: do not wait.
 2 A stuck groin hernia is the transition point, with fever. | An incarcerated hernia is fixed, not watched.
@@ -424,6 +583,9 @@
 - Heparin alone
 - Restore blood pressure and give intra-arterial papaverine
 - Immediate resection without revascularization
+= CT angiography first: it shows whether the artery is blocked, the vein is blocked or nothing is blocked.
+= Arterial: heparin, restore flow (embolectomy, bypass or stent), then resect dead bowel and look again in 24 to 48 hours. Flow comes first because some bowel recovers.
+= Venous: heparin alone unless peritonitis. Nonocclusive: improve cardiac output, reduce vasopressors, papaverine into the artery. Peritonitis always means surgery.
 1 Atrial fibrillation, sudden pain and an SMA cutoff on CT, with early peritonitis. | Arterial clot: flow first, then judge the bowel.
 2 A clot in the superior mesenteric vein, soft belly and stable. | Venous clot: anticoagulate.
 3 ICU patient on high-dose vasopressors, with open but narrowed arteries. | Nonocclusive: fix the low flow.
@@ -432,6 +594,9 @@
 - Strictureplasty
 - Percutaneous drainage first
 - Resect with 10 cm margins
+= Surgery does not cure it, so save bowel: operate only for complications or failed medicine.
+= Short or first disease: resect to grossly normal bowel (about 2 cm). Wide or microscopic margins do not lower recurrence.
+= Many strictures or prior resections: strictureplasty (Heineke-Mikulicz under 10 cm, Finney 10 to 25 cm). Abscess: antibiotics and drain, resect later.
 1 One 12 cm ileal stricture, first operation, plenty of bowel. | Resect only what looks diseased.
 2 Six short jejunal strictures after two past resections. | Save length.
 3 A 6 cm abscess beside the terminal ileum, stable. | Drain, settle, then resect electively.
@@ -440,6 +605,9 @@
 - Right hemicolectomy
 - Segmental small bowel resection with mesentery
 - Octreotide only
+= Appendix, size decides: under 1 cm, appendectomy. Over 2 cm, right hemicolectomy.
+= Appendix 1 to 2 cm: hemicolectomy only with a bad sign, such as a positive margin or base, deep mesoappendix invasion, vessel invasion or high grade.
+= Jejunum or ileum: size does not reassure. Always resect with the mesentery and feel the whole bowel, since many are multiple. Octreotide is for symptoms or metastases.
 1 A 0.8 cm tumor at the tip of the appendix, clear margin. | Under 1 cm: done.
 2 A 2.5 cm tumor of the appendix. | Over 2 cm: nodes are at risk.
 3 A 1.5 cm tumor in the mid ileum with a puckered mesentery. | Even small ileal tumors spread to nodes.
@@ -448,6 +616,9 @@
 - Nutrition, skin care and waiting
 - Elective resection
 - Immediate repair
+= Follow the order: treat sepsis, then nutrition and skin, then define the anatomy, then operate. Sepsis is the main killer.
+= Weeks 1 to 12: replace fluids, control output, feed (enteral if possible). Most that close do so by 6 to 8 weeks with sepsis controlled.
+= Still open: look for FRIEND (foreign body, radiation, inflammation, epithelialized tract, neoplasm, distal obstruction). Resect after 3 to 6 months, when well nourished with a soft belly.
 1 Day 9 after surgery: new fistula, fever and an abscess on CT. | Sepsis is what kills.
 2 Week 3: low output, no sepsis, no obstruction. | Give it time to close.
 3 Month 6: still open, well nourished, soft abdomen. | Repair once inflammation has settled.
@@ -456,6 +627,9 @@
 - Simple diverticulectomy
 - Leave it alone
 - Right hemicolectomy
+= Bleeding: segmental resection, because the ulcer is in the ileum next to it, not in the diverticulum.
+= Inflamed, narrow base: diverticulectomy is enough. Broad base, palpable mass or inflamed base: segmental resection.
+= Found by chance: remove in children, and in young adults if over 2 cm long, narrow, banded or lumpy (ectopic tissue). Leave it in older adults.
 1 A child with bleeding from ulcerated ileum beside it. | The ulcer is in the ileum, so take the segment.
 3 An 80-year-old has a soft, wide one found by chance. | Low lifetime risk at this age.
 # Colon
@@ -464,6 +638,9 @@
 - Antibiotics and percutaneous drainage
 - Emergency exploration with washout
 - Observation without antibiotics
+= Diffuse peritonitis or shock: resuscitate and operate now.
+= Uncomplicated: laparoscopic appendectomy within 24 hours. Antibiotics alone are an option without an appendicolith, but about 3 in 10 need surgery within 3 months.
+= Late with a walled-off abscess: antibiotics and a drain if over 3 to 4 cm. Offer interval appendectomy, and colonoscopy at age 40 or more to exclude cancer.
 1 One day of pain with a 10 mm appendix and an appendicolith. | An appendicolith makes antibiotics alone likely to fail.
 2 Eight days of pain, stable, with a 5 cm walled-off abscess. | Contained: drain now, avoid a big resection.
 3 Four days of pain, rigid belly, BP 88/50 and free fluid. | Diffuse peritonitis: operate.
@@ -472,6 +649,9 @@
 - Percutaneous drainage and antibiotics
 - Sigmoid resection with anastomosis, with or without diversion
 - Hartmann procedure
+= Uncomplicated and healthy: home, with antibiotics optional.
+= Abscess: antibiotics alone if under 3 cm; add a drain if larger. Colonoscopy about 6 weeks later. Elective resection depends on symptoms, not the number of attacks.
+= Peritonitis: operate. Stable gets resection with anastomosis, with or without diversion. Unstable, acidotic or on vasopressors gets a Hartmann, or damage control.
 1 Mild left-sided pain, no abscess, eating, healthy. | Uncomplicated: even antibiotics are optional.
 2 A 5 cm pelvic abscess, stable. | Hinchey II: drain.
 3 Purulent peritonitis, but stable after fluids. | Stable enough to join the bowel.
@@ -481,6 +661,9 @@
 - Right colectomy
 - Emergency sigmoid resection
 - Neostigmine
+= Peritonitis or perforation: resect now, and do not untwist (it releases toxins).
+= Sigmoid volvulus (bent tube): scope to untwist, then sigmoid resection this admission, since most recur. Cecal volvulus: right colectomy, because scopes rarely work.
+= No blockage on CT (Ogilvie): correct electrolytes and stop opioids. Over 12 cm or past 48 to 72 hours, give neostigmine with a heart monitor, then scope.
 1 Sigmoid volvulus with a soft belly. | Untwist, then prevent recurrence.
 3 Sigmoid volvulus with peritonitis. | Dead bowel: resect without untwisting.
 2 Cecal volvulus, stable. | The scope does not work here.
@@ -490,6 +673,9 @@
 - FOLFOX or CAPOX
 - Pelvic radiation
 - Consider chemotherapy for high-risk features
+= Stage I and low-risk stage II: no chemotherapy.
+= Stage II, check mismatch repair first: deficient means no fluorouracil, since it does well without it. Proficient with high-risk signs (T4, perforation, obstruction, under 12 nodes, vessel invasion) means consider it.
+= Stage III (any node): FOLFOX for 3 to 6 months or CAPOX for 3. Radiation is for rectal, not colon, cancer.
 1 T2N0, 18 nodes. | Stage I: surgery is enough.
 2 T3N1, mismatch repair proficient. | Any positive node: chemotherapy.
 4 T4N0 with perforation, 9 nodes, mismatch repair proficient. | High-risk stage II.
@@ -499,6 +685,9 @@
 - Colectomy
 - Chemotherapy
 - Repeat polypectomy in 5 years
+= Ask if polypectomy was enough: it is if margin over 1 mm, well or moderately differentiated, no vessel invasion, minimal budding and shallow invasion.
+= All good: colonoscopy surveillance. The node risk is below the risk of surgery.
+= Any bad sign, removal in pieces or an unclear margin: segmental colectomy with nodes. Haggitt level 4 or deep submucosal invasion (Sm3) also counts.
 1 Well differentiated, 3 mm margin, no vessel invasion. | Low risk: polypectomy cured it.
 2 Poorly differentiated with lymphovascular invasion. | Node risk is too high.
 2 The cancer reaches the cut edge. | A positive margin needs a resection.
@@ -507,6 +696,9 @@
 - 3 years
 - 7 to 10 years
 - 10 years
+= 10 years: normal exam, average risk. 7 to 10 years: one or two small tubular adenomas under 10 mm.
+= 3 to 5 years: 3 or 4 small ones. 3 years: 5 to 10, or any that is 10 mm or more, villous or high-grade dysplasia.
+= 1 year: more than 10 (test for a syndrome). 6 months: a large polyp removed in pieces. Poor prep: repeat within a year.
 3 Two 5 mm tubular adenomas. | One or two small ones: low risk.
 2 One 14 mm tubular adenoma. | 10 mm or more is advanced.
 1 Eleven adenomas on one exam. | More than 10: come back in a year, and think of a syndrome.
@@ -516,6 +708,9 @@
 - High-dose oral vancomycin and IV metronidazole
 - Total abdominal colectomy
 - IV vancomycin
+= Not fulminant: fidaxomicin for 10 days, or oral vancomycin. Stop the other antibiotics if you can.
+= Fulminant (hypotension, ileus or megacolon): vancomycin 500 mg by mouth four times a day, IV metronidazole, and rectal vancomycin if ileus. IV vancomycin does not reach the colon.
+= Operate before perforation: vasopressors, lactate over 5, organ failure, peritonitis or no improvement. Total abdominal colectomy with ileostomy.
 1 First episode: diarrhea with stable vitals. | Fidaxomicin preferred, oral vancomycin next.
 2 Hypotension that responds to fluids, with ileus. | Fulminant: high-dose therapy and a surgical consult.
 3 On vasopressors with lactate 7 and rising kidney failure despite treatment. | Do not wait for perforation.
@@ -524,6 +719,9 @@
 - Proctocolectomy with ileal pouch
 - IV steroids
 - Segmental colectomy
+= Severe flare: exclude C. difficile and CMV, then IV steroids. No response by day 3 to 5 means infliximab, cyclosporine or surgery.
+= Emergency (perforation, megacolon, severe bleeding, failed medicine): total abdominal colectomy with ileostomy. Leave the rectum, since pelvic surgery is unsafe when sick.
+= Elective (dysplasia, cancer, chronic failure): proctocolectomy with ileal pouch. High-dose steroids or poor nutrition means do it in three stages.
 3 Severe flare, day 1: 10 bloody stools a day, soft belly, C. difficile negative. | Medicine first.
 1 Toxic megacolon worsening after 2 days of treatment. | Emergency: leave the rectum for later.
 2 Elective: high-grade dysplasia in a fit patient on no steroids. | Remove all the mucosa and restore continuity.
@@ -532,6 +730,9 @@
 - Colonoscopy after a prep
 - Upper endoscopy
 - Capsule endoscopy
+= Stability decides: unstable or brisk means CT angiography, then embolization. It needs about 0.3 to 0.5 mL per minute to show.
+= Always suspect an upper source when unstable: high BUN to creatinine, aspirin use or prior ulcer means upper endoscopy first.
+= Stable: colonoscopy after a prep. If both scopes are negative, capsule. Surgery only for ongoing bleeding, and localize first to avoid a blind resection.
 1 Massive red blood, BP 85/50 after 2 units. Upper source excluded. | Brisk bleeding: find it fast, then embolize.
 2 Bleeding slowed and vitals are normal. | Stable: colonoscopy finds and treats.
 3 Red blood, BP 80/50, BUN 60, and an aspirin user. | A brisk upper bleed can look like a lower one.
@@ -540,6 +741,9 @@
 - Colectomy
 - Heparin
 - Angiography with stent
+= Usually low flow at the watershed areas (splenic flexure, rectosigmoid): CT, then a gentle colonoscopy to grade it.
+= Mucosal and soft belly: fluids, bowel rest, antibiotics. Most heal. Heparin and stents do not help, since no large vessel is blocked.
+= Peritonitis, black mucosa, free air or worsening: resect the dead colon with an ostomy. Right-sided disease: image the superior mesenteric artery.
 1 Cramps and bloody stool, with patchy pale mucosa at the splenic flexure. Soft belly. | Most heal without surgery.
 2 Peritonitis, and black mucosa on endoscopy. | Full-thickness necrosis: resect.
 # Anorectal
@@ -548,6 +752,9 @@
 - Rubber band ligation
 - Hemorrhoidectomy
 - Excision under local anesthesia
+= Internal, by grade: all start with fiber. Grades I to III that persist get banding above the dentate line, where it does not hurt.
+= Grade IV, large external parts or failed banding: hemorrhoidectomy.
+= Thrombosed external: under 72 hours and painful, excise it (do not just lance). After 72 hours, sitz baths. Fever, pain and urinary retention after banding is pelvic sepsis.
 1 First visit: bleeding, no prolapse. | Diet first.
 2 Grade II internal hemorrhoids still bleed after 3 months of fiber. | Band above the dentate line.
 3 Grade IV, always outside, with large external parts. | Too big for banding.
@@ -557,6 +764,9 @@
 - Lateral internal sphincterotomy
 - Botulinum toxin
 - Biopsy and look for Crohn disease
+= Location first: midline (usually posterior) is typical. Lateral, painless, deep or multiple means look for Crohn disease, HIV, syphilis or cancer.
+= Typical: fiber, sitz baths and topical nifedipine or diltiazem for about 8 weeks.
+= Still there: lateral internal sphincterotomy heals best. Weak sphincter, prior injury or leakage: botulinum toxin or a flap, to protect continence.
 1 Two weeks of pain, posterior midline. | Medical first.
 2 A young man has pain after 8 weeks of topical treatment. | Best healing rate.
 3 Topical treatment failed in a woman with prior sphincter injury and leakage. | Avoid cutting a weak sphincter.
@@ -566,6 +776,9 @@
 - Loose seton
 - LIFT or advancement flap
 - Colostomy
+= Infection first: active sepsis gets drainage and a loose seton, whatever the tract.
+= Dry and low (little sphincter): fistulotomy. High healing with a small continence risk.
+= Dry and high (over about 30 percent of the external sphincter), anterior in a woman, or prior sphincter injury: LIFT or advancement flap. Crohn: seton and infliximab, never cut active disease.
 1 A low intersphincteric tract crossing very little muscle. | Low and simple: lay it open.
 2 A high transsphincteric tract with active sepsis. | Drain first.
 3 A high transsphincteric tract, now dry after 3 months with a seton. | Definitive repair that spares muscle.
@@ -575,6 +788,9 @@
 - Abdominoperineal resection
 - Continue watching
 - Wide local excision
+= Canal: chemoradiation (fluorouracil, mitomycin) cures most and keeps the sphincter. Surgery is not first.
+= After treatment, be patient: it can shrink for 6 months. Do not biopsy a lump that is still getting smaller.
+= Growing, or biopsy-proven after 6 months: abdominoperineal resection. Small well-differentiated perianal skin cancer: wide local excision with 1 cm margins.
 1 A new 3 cm cancer of the anal canal. | Fluorouracil, mitomycin and radiation.
 3 Week 10 after treatment: a smaller lump remains. | It can shrink for 6 months.
 2 Month 8: biopsy-proven regrowth, no metastases. | Salvage surgery.
@@ -584,6 +800,9 @@
 - Total mesorectal excision first
 - Neoadjuvant chemoradiation and chemotherapy
 - PD-1 immunotherapy
+= MRI stages it, then depth and nodes decide: T1 with low-risk features (under 3 cm, well differentiated, no vessel invasion) gets transanal excision.
+= T2, or high-risk T1, without nodes: total mesorectal excision first.
+= T3, T4 or nodes: check mismatch repair. Deficient gets PD-1 immunotherapy. Proficient gets chemoradiation and chemotherapy, then surgery, or watch closely if it clears completely.
 1 T1, 2 cm, well differentiated, no vessel invasion. | Low risk: local excision.
 2 T2N0 on MRI, mid rectum. | Early: straight to surgery.
 3 T3N1 on MRI, mismatch repair proficient. | Treat first to lower recurrence.
@@ -593,6 +812,9 @@
 - Perineal repair
 - Sigmoid resection with rectopexy
 - Banding
+= Fitness decides the route: fit gets abdominal, frail gets perineal.
+= Fit: abdominal rectopexy, with the lowest recurrence. Add sigmoid resection only for bad constipation with a long sigmoid.
+= Frail: perineal repair. Altemeier (resection) for a long prolapse, Delorme (mucosa only) for a short one. Safer, but it recurs more.
 1 A fit 60-year-old without constipation. | Lowest recurrence.
 2 A frail 90-year-old with heart failure. | Lower risk, higher recurrence.
 3 A fit 50-year-old with severe constipation and a long sigmoid. | Add resection for constipation.
@@ -602,6 +824,9 @@
 - Mammogram with ultrasound
 - Core needle biopsy
 - Excisional biopsy
+= Age picks imaging: under 30, ultrasound. Age 30 or more, mammogram and ultrasound.
+= BI-RADS decides what follows: 1 and 2 routine, 3 repeat in 6 months, 4 and 5 core needle biopsy (not excision).
+= Then check that exam, imaging and pathology agree: a benign core with a suspicious image is discordant, so excise. A suspicious lump with normal imaging still needs a biopsy.
 1 A 24-year-old with a new mobile lump. | Under 30: ultrasound.
 2 A 48-year-old with a new firm lump. | 30 and over: both.
 3 Imaging shows a spiculated BI-RADS 5 mass. | Tissue next, by needle.
@@ -611,6 +836,9 @@
 - Observe and discuss risk reduction
 - Mastectomy
 - Radiation
+= Ask if cancer could be hiding: atypical ductal hyperplasia is upgraded in about 10 to 20 percent, so excise.
+= Classic LCIS or atypical lobular hyperplasia that matches imaging: no excision. It marks risk in both breasts, so offer tamoxifen and closer screening.
+= Pleomorphic LCIS: excise to clear margins, like DCIS. Any result that does not match imaging: excise.
 1 Atypical ductal hyperplasia. | Some hide cancer.
 2 Classic lobular carcinoma in situ that matches imaging. | A risk marker, not a target.
 1 Pleomorphic lobular carcinoma in situ. | Acts like DCIS: clear margins.
@@ -619,6 +847,9 @@
 - Mastectomy with sentinel node biopsy
 - Mastectomy with axillary dissection
 - Chemotherapy
+= Extent decides: one area that can be removed with 2 mm margins gets lumpectomy with radiation, then endocrine therapy if ER-positive.
+= Lumpectomy: no axillary surgery, since DCIS does not spread to nodes. You can come back if invasion is found.
+= Mastectomy (several quadrants, or no radiation possible): add sentinel node biopsy, because you cannot map the breast once it is gone. Never chemotherapy.
 1 A 1.5 cm focus in one quadrant. | Conserve; nodes are not needed.
 2 DCIS in three quadrants. | Too wide to conserve, and the node chance is lost with the breast.
 ## 3 O Positive nodes in breast cancer
@@ -626,6 +857,9 @@
 - Axillary dissection
 - Nodal radiation instead of dissection
 - Sentinel node biopsy
+= No nodes felt: sentinel node biopsy. Felt or seen: needle biopsy first.
+= 1 or 2 positive, surgery first: no dissection if lumpectomy with whole-breast radiation (Z0011). With mastectomy, nodal radiation replaces it (AMAROS).
+= Dissect: 3 or more positive nodes, disease left in nodes after neoadjuvant chemotherapy, or inflammatory cancer.
 1 T1, lumpectomy with whole-breast radiation, 2 positive sentinel nodes. | Z0011.
 3 T2, mastectomy, 1 positive sentinel node, and radiation is planned. | AMAROS: radiation controls it with less lymphedema.
 2 After neoadjuvant chemotherapy, the sentinel node still holds a macrometastasis. | Residual disease: dissect.
@@ -635,6 +869,9 @@
 - Neoadjuvant systemic therapy
 - Endocrine therapy only
 - Radiation first
+= Biology and stage decide: small, ER-positive, HER2-negative and node negative goes to surgery, then a 21-gene score decides on chemotherapy.
+= Neoadjuvant: HER2-positive or triple-negative of 2 cm or more or with nodes, plus locally advanced disease. It shrinks the tumor, and what is left guides later drugs.
+= Inflammatory: always chemotherapy, then modified radical mastectomy, then radiation. No lumpectomy, sentinel node biopsy or immediate reconstruction.
 1 A 1.2 cm ER-positive, HER2-negative cancer, node negative, healthy 60-year-old. | Small and hormone driven: operate.
 2 A 3 cm HER2-positive cancer. | Response guides later drugs.
 2 Inflammatory cancer without metastases. | Never operate first.
@@ -643,6 +880,9 @@
 - Punch biopsy
 - Prolactin and TSH
 - Reassurance
+= Discharge, worrying: one duct, one side, spontaneous, bloody or clear. Mammogram and ultrasound, then duct excision.
+= Discharge, not worrying: both sides, many ducts, only when squeezed, green or brown. Reassure once imaging is normal. Milky: pregnancy test, prolactin and TSH.
+= Rash on the nipple itself: Paget until biopsy says no. Punch biopsy, then image for cancer beneath it, which most have.
 1 Spontaneous bloody fluid from one duct. | Usually papilloma, sometimes cancer.
 2 A scaly nipple rash that ignores steroid cream. | Paget until proven otherwise.
 3 Milky fluid from both breasts, not pregnant. | Think pituitary, drugs or thyroid.
@@ -652,6 +892,9 @@
 - Ultrasound-guided aspiration and antibiotics
 - Skin punch biopsy and imaging
 - Stop breastfeeding
+= Breastfeeding, no mass: mastitis. Anti-inflammatories and ice, antibiotics if it persists or there is fever, and keep breastfeeding.
+= Fluctuance or no better in 48 hours: ultrasound. Abscess gets repeated needle aspiration and antibiotics; cut only if the skin is dying or aspiration fails.
+= Not breastfeeding, or no better after 1 to 2 weeks: suspect inflammatory cancer. Mammogram, core biopsy and skin punch.
 1 Three weeks after delivery: a warm red wedge and fever, no mass. | Mastitis.
 2 Breastfeeding, with fever and a 3 cm fluid pocket on ultrasound. | An abscess needs drainage, by needle first.
 3 A 55-year-old whose redness is no better after 10 days of antibiotics. | Rule out inflammatory cancer.
@@ -660,6 +903,9 @@
 - Wide excision with 1 cm margins
 - Wide excision with axillary dissection
 - Mastectomy for all
+= Core biopsy separates most: a stable proven fibroadenoma can be left.
+= Excise: growing fast, over 3 cm, symptoms, or a core that cannot exclude phyllodes.
+= Phyllodes: borderline and malignant need wide excision with 1 cm margins; benign needs clear margins only. No axillary surgery, since it spreads by blood to the lungs.
 1 A biopsy-proven 2 cm fibroadenoma, stable. | Leave it.
 2 A malignant phyllodes tumor, 4 cm. | Clear margins matter; nodes do not.
 # Endocrine
@@ -668,6 +914,9 @@
 - Fine needle aspiration
 - Observation with ultrasound
 - Lobectomy
+= TSH first: low means an uptake scan. A hot nodule is almost never cancer, so no needle.
+= TSH normal or high: ultrasound sets the size for FNA. Suspicious looks at 1 cm, low suspicion at 1.5 cm, spongy at 2 cm, pure cyst never.
+= FNA result (Bethesda): benign, follow. Indeterminate (III, IV), repeat or molecular test, then lobectomy, since only histology shows invasion. V or VI, surgery.
 1 A 2 cm nodule with a low TSH. | It may be hot, and hot is benign.
 2 A 1.6 cm hypoechoic nodule with microcalcifications, normal TSH. | High suspicion.
 3 A 1.2 cm spongy nodule, normal TSH. | Very low suspicion under 2 cm.
@@ -677,6 +926,9 @@
 - Total thyroidectomy
 - Total thyroidectomy with central and lateral neck dissection
 - Active surveillance only
+= Size and spread decide: up to 2 cm, in one lobe, no nodes means lobectomy. From 2 to 4 cm, lobectomy or total.
+= Total thyroidectomy: over 4 cm, spread outside the thyroid, metastases, or when radioactive iodine is planned.
+= Nodes proven by biopsy: add dissection of that compartment (central is VI, lateral is II to V). No prophylactic lateral dissection.
 1 1.6 cm, one lobe, normal nodes. | Low risk and 2 cm or less.
 2 4.8 cm, normal nodes. | Over 4 cm.
 3 2 cm with a biopsy-proven level III node. | Clear the compartments.
@@ -685,6 +937,9 @@
 - Adrenalectomy first
 - Prophylactic thyroidectomy by age 5
 - Prophylactic thyroidectomy in the first year of life
+= Before any neck surgery: test RET, calcitonin, CEA and metanephrines. A pheochromocytoma comes out first, or anesthesia can cause a crisis.
+= Known cancer: total thyroidectomy with central neck dissection, plus lateral if involved. Radioactive iodine fails, since C cells do not take it up.
+= Carrier without cancer, by codon: 918 (MEN 2B) in the first year; 634 (MEN 2A) by age 5; others when calcitonin rises.
 1 A 1.5 cm sporadic medullary cancer, normal metanephrines. | Nodes are involved early.
 2 Medullary cancer with high metanephrines and an adrenal mass. | The pheochromocytoma comes out first.
 3 A child with a codon 634 mutation (MEN 2A). | High risk.
@@ -694,6 +949,9 @@
 - Radioactive iodine
 - Propylthiouracil
 - Lobectomy
+= Graves: drugs, iodine or surgery. Surgery wins with severe eye disease, a large goiter, a suspicious nodule or a wish for pregnancy soon. Iodine is for a small gland without eye disease.
+= Pregnancy: propylthiouracil in the first trimester, methimazole after. Never iodine. Surgery, if needed, in the second trimester.
+= Hot nodule: one means lobectomy, many mean total thyroidectomy. Before any surgery make them euthyroid, to avoid thyroid storm.
 1 Graves with severe eye disease and a large goiter. | Iodine can worsen the eyes.
 3 Graves in the first 8 weeks of pregnancy. | Methimazole can harm the fetus early.
 4 One toxic adenoma in a healthy 35-year-old who wants surgery. | Remove only the hot side.
@@ -703,6 +961,9 @@
 - Calcium and calcitriol
 - Voice therapy and laryngoscopy
 - Tracheostomy or reintubation
+= Airway first: stridor with a swollen neck is a hematoma. Open the wound at the bedside, then go to the operating room.
+= Stridor with a flat neck, right after extubation: both recurrent nerves are injured. Reintubate or do a tracheostomy.
+= No airway trouble: tingling is low calcium, so give calcium and calcitriol (IV if severe). Hoarseness alone is one nerve, so laryngoscopy and voice therapy.
 1 Hour 3: tense neck swelling and stridor. | Hematoma: release it first.
 2 Day 1: tingling lips and a positive Chvostek sign. | Low calcium.
 4 Right after extubation: stridor, flat neck, both cords near the midline. | Both recurrent nerves are out.
@@ -712,6 +973,9 @@
 - Observation with yearly labs
 - No surgery ever
 - Saline, calcitonin and zoledronic acid
+= Rule out the mimic first: a low urine calcium clearance ratio (under 0.01) is familial, and surgery does not help.
+= Symptoms: operate. No symptoms: operate if under 50, calcium over 1 above normal, osteoporosis or fracture, GFR under 60, kidney stones or very high urine calcium. Otherwise, yearly calcium and creatinine.
+= Crisis (over 14 or confused): saline, calcitonin and zoledronic acid first, then surgery.
 1 Age 46, calcium 10.9, no symptoms. | Under 50 is enough.
 2 Age 72, calcium 10.7, normal bones, GFR 80, no stones. | Meets no criteria.
 3 Calcium 10.8, PTH high-normal, urine calcium clearance ratio 0.005. | Familial hypocalciuric hypercalcemia.
@@ -721,6 +985,9 @@
 - Keep exploring
 - Remove 3.5 glands
 - En bloc resection with the thyroid lobe
+= Miami rule: PTH must fall over 50 percent from its highest value at 10 minutes after removal. If it does, close.
+= It does not: another gland is active. Explore all four, then look in the thymus, behind the esophagus, the carotid sheath and the thyroid.
+= Four large glands: remove 3.5, or all with a forearm transplant, plus the thymus in MEN 1. Hard, gray and stuck: cancer, so take it whole with the thyroid lobe.
 1 PTH falls from 220 to 60 at 10 minutes. | Over 50 percent: done.
 2 PTH falls from 220 to 170 at 10 minutes. | Another gland is active.
 3 All four glands are large in a MEN 1 patient. | Hyperplasia.
@@ -730,6 +997,9 @@
 - Plasma metanephrines
 - Adrenalectomy
 - Needle biopsy after excluding pheochromocytoma
+= Two questions, does it make hormones and could it be cancer: test cortisol in all, metanephrines if over 10 Hounsfield units, aldosterone if hypertensive.
+= Remove: any that makes hormones, or suspicious ones (over 4 cm and over 20 Hounsfield units, irregular or growing). Go open if cancer is likely.
+= Leave: 10 Hounsfield units or less, homogeneous and nonfunctional. Biopsy only for suspected metastasis when it changes treatment, after excluding pheochromocytoma.
 1 2 cm, 4 Hounsfield units, normal hormone tests. | A benign adenoma.
 2 3 cm, 28 Hounsfield units, not yet tested. | Never touch it before this test.
 3 6 cm, irregular, 35 Hounsfield units, nonfunctional. | Over 4 cm and suspicious.
@@ -739,6 +1009,9 @@
 - Adrenal vein sampling
 - Spironolactone
 - Beta blocker first
+= Pheochromocytoma: alpha blocker 10 to 14 days with salt and fluids, then a beta blocker only for fast heart rate. Beta first leaves alpha unopposed and causes a crisis.
+= Aldosteronism: confirm with the aldosterone to renin ratio and a suppression test. Then vein sampling, because CT often picks the wrong side (it can be skipped under 35 with a clear nodule).
+= Sampling result: one side gets adrenalectomy; both sides get spironolactone.
 1 Confirmed pheochromocytoma, surgery planned. | Alpha before beta.
 2 Confirmed aldosteronism, age 60, 1 cm left nodule. | CT often points to the wrong side.
 3 Aldosteronism from both sides on sampling. | Bilateral: medicine.
@@ -747,6 +1020,9 @@
 - Pituitary MRI
 - Petrosal sinus sampling
 - Chest CT first
+= Step 1, prove it: two abnormal tests (late-night saliva, 24-hour urine, 1 mg dexamethasone). Step 2, check ACTH.
+= ACTH low: adrenal source, so adrenal CT and adrenalectomy with steroid cover after.
+= ACTH normal or high: pituitary MRI. Suppression with high-dose dexamethasone points to the pituitary. Small, absent or conflicting: petrosal sampling. No gradient means ectopic, so CT the chest.
 1 ACTH is undetectable. | Low ACTH: adrenal source.
 2 ACTH is high and suppresses with high-dose dexamethasone. | Points to the pituitary.
 3 ACTH is high, MRI is normal and tests conflict. | Separates pituitary from ectopic.
@@ -756,6 +1032,9 @@
 - 1 cm margin, no node biopsy
 - 1 to 2 cm margin with sentinel node biopsy
 - 2 cm margin with sentinel node biopsy
+= Margin: in situ 0.5 to 1 cm. Up to 1 mm, 1 cm. From 1 to 2 mm, 1 to 2 cm. Over 2 mm, 2 cm.
+= Sentinel node: offer over 1 mm. Discuss at 0.8 to 1 mm, or if thinner with ulceration. Skip for thinner or in situ.
+= Order: full-thickness biopsy first, then excision and node biopsy together. Palpable nodes get a needle, not a sentinel biopsy.
 1 Melanoma in situ. | No invasion, no node risk.
 2 0.5 mm, not ulcerated. | Thin.
 3 1.6 mm. | Between 1 and 2 mm.
@@ -765,6 +1044,9 @@
 - Needle biopsy of the node
 - Neoadjuvant immunotherapy, then node dissection
 - Completion dissection now
+= Sentinel node positive, nothing felt: ultrasound every 4 to 6 months and discuss adjuvant therapy. Dissection adds lymphedema, not survival (MSLT-II).
+= Node you can feel: needle biopsy first, then PET or CT for distant spread and a BRAF test.
+= Proven and resectable: immunotherapy first, then dissection. Distant disease: systemic therapy, usually nivolumab-based.
 1 One positive sentinel node, nothing palpable. | MSLT-II: no routine dissection.
 2 A new palpable groin node a year after a calf melanoma. | Prove it first.
 3 A biopsy-proven palpable node with no distant disease. | Immunotherapy first improves outcomes.
@@ -773,6 +1055,9 @@
 - MRI, then core needle biopsy
 - Excisional biopsy
 - PET scan
+= Worry if: over 5 cm, deep to fascia, growing or painful. Small, soft, superficial and stable is a lipoma.
+= Worrying: MRI first, since biopsy blurs the picture, then core needle along the line of the future incision. Never shell it out.
+= Sarcoma: wide excision that saves the limb. Add radiation if large, deep or high grade. CT the chest, since it spreads by blood to the lungs.
 1 A 3 cm soft, mobile, superficial lump unchanged for 8 years. | A lipoma.
 2 A 7 cm deep thigh mass that is growing. | Deep, large or growing: sarcoma until proven otherwise.
 ## 3 O Red, painful leg
@@ -780,6 +1065,9 @@
 - Operative exploration and debridement
 - Incision and drainage
 - Duplex ultrasound
+= Exclude the killer first: pain beyond the redness, bullae, crepitus, dusky skin or shock is necrotizing infection. Operate now; no scan or score should delay it.
+= Fluctuant: pus, so incise and drain. Add antibiotics if there is spreading redness, fever or weak immunity.
+= Flat and warm: cellulitis, so oral antibiotics for strep. Swollen calf with little redness: duplex for DVT.
 1 Warm redness without fluctuance or fever in a healthy adult. | Simple cellulitis.
 2 Severe pain beyond the redness, bullae, sodium 126 and hypotension. | Necrotizing until seen otherwise.
 3 A 4 cm fluctuant red lump. | Pus needs drainage.
@@ -789,6 +1077,9 @@
 - Excision with 4 mm margins
 - Wide excision with sentinel node biopsy
 - Topical therapy only
+= Site and type decide: face, ears, hands, recurrent or aggressive types get Mohs, which checks every margin and saves skin.
+= Low-risk basal cell on the trunk or limbs: excise with 4 mm margins. Low-risk squamous: 4 to 6 mm.
+= Merkel cell: 1 to 2 cm margins with sentinel node biopsy at any size, usually then radiation. Topical therapy is only for superficial disease.
 1 Basal cell on the tip of the nose. | Save tissue and check every margin.
 2 A 1 cm nodular basal cell on the back. | Low-risk site.
 3 A 1.5 cm Merkel cell cancer on the thigh. | High node risk even when small.
@@ -797,6 +1088,9 @@
 - Hair removal and observation
 - Off-midline flap
 - Midline excision with primary closure
+= Abscess: incise off the midline and drain, since midline wounds heal badly.
+= No symptoms: hair removal and hygiene only.
+= Chronic or recurrent: excise with an off-midline flap (Karydakis, Bascom or Limberg) to flatten the cleft. Avoid midline closure.
 1 A tender fluctuant swelling with fever. | Acute abscess.
 3 The disease is back for the third time, with several pits. | Flatten the cleft.
 2 One pit found by chance, no symptoms. | Leave it.
@@ -806,6 +1100,9 @@
 - Norepinephrine
 - Needle decompression
 - Hydrocortisone
+= Feel the skin and look at the neck veins: cold with flat veins is blood loss; cold with full veins is obstruction or the heart; warm is sepsis, spine or anaphylaxis.
+= Treat the cause: hemorrhage gets blood and bleeding control. Sepsis gets 30 mL/kg, antibiotics, then norepinephrine for MAP 65, then vasopressin.
+= Obstruction gets release: decompress tension by exam alone, drain tamponade. No response to fluids or vasopressors, or prior steroids: hydrocortisone.
 1 Pelvic fracture, BP 78/50, heart rate 135, cold skin. | Hemorrhage needs blood.
 2 Pneumonia, MAP 55 after 30 mL/kg of fluid. | First vasopressor in sepsis.
 3 Ventilated patient: sudden hypotension, high airway pressure and no right breath sounds. | Do not wait for a film.
@@ -815,6 +1112,9 @@
 - Prone positioning
 - Venovenous ECMO
 - Inhaled nitric oxide
+= Step 1, everyone: 6 mL/kg of ideal weight, plateau under 30, enough PEEP. High carbon dioxide is acceptable.
+= Step 2, PaO2 to FiO2 ratio under 150: prone at least 16 hours a day, with paralysis if needed. Proning lowers mortality; nitric oxide does not.
+= Step 3, still under 80 for 6 hours or under 50 for 3 hours: venovenous ECMO, early and at a center that does it.
 1 Newly intubated ARDS on 10 mL/kg with a plateau of 36. | Protect the lung first.
 2 On 6 mL/kg and good PEEP, PaO2 to FiO2 ratio is 95. | Under 150: prone 16 hours a day.
 3 Proned and paralyzed, but the ratio is still 55 hours later. | Refractory: refer early.
@@ -823,6 +1123,9 @@
 - Systemic thrombolysis
 - Catheter or surgical embolectomy
 - Vena cava filter
+= Blood pressure decides: normal gets anticoagulation. Heparin starts before the scan if suspicion is high.
+= Hypotension: systemic thrombolysis if no bleeding risk. Recent surgery, stroke or active bleeding: catheter or surgical removal.
+= Stable but right heart strain: heparin and close watch, rescue if it falls. Cannot anticoagulate: retrievable filter.
 1 BP 125/75, normal right heart and troponin. | Low risk.
 2 BP 75/40, no surgery or bleeding risk. | High risk: dissolve it.
 3 BP 75/40 two days after liver resection. | Lysis would cause fatal bleeding.
@@ -832,6 +1135,9 @@
 - Rate control and electrolytes
 - Defibrillation
 - IV magnesium
+= Pulse first: none with ventricular tachycardia or fibrillation means unsynchronized shock and CPR.
+= Pulse but unstable (hypotension, chest pain, confusion): synchronized cardioversion, whatever the rhythm.
+= Stable: atrial fibrillation gets a beta blocker or diltiazem, potassium and magnesium, and a search for the cause (leak, embolism, fluid). Torsades gets IV magnesium.
 2 Atrial fibrillation at 140, BP 128/70. | Stable.
 1 Atrial fibrillation at 170, BP 68/40. | Unstable: shock in sync.
 3 Pulseless ventricular tachycardia. | No pulse: unsynchronized.
@@ -841,6 +1147,9 @@
 - Fluid bolus or blood
 - Bladder pressure
 - Dialysis
+= Post-renal first, the quickest check: scan the bladder and flush or change the Foley.
+= Prerenal: urine sodium under 20 and FENa under 1 percent mean dry kidneys, so give fluid or blood. Tense abdomen: measure bladder pressure.
+= Intrinsic: FENa over 2 percent and muddy casts, so stop toxins and support. Dialysis for AEIOU: acidosis, electrolytes, intoxication, overload, uremia.
 1 Output stops suddenly and the bladder is full on scan. | Rule out blockage first.
 2 Urine sodium 9, FENa 0.4 percent. | Kidneys are dry.
 3 Tense abdomen, airway pressure 45, after 15 L of fluid. | Compartment syndrome.
@@ -850,6 +1159,9 @@
 - Insulin with dextrose
 - Repeat the sample
 - Oral binder
+= ECG first: peaked T waves or a wide QRS gets IV calcium at once (many also give it over 6.5). It protects the heart but does not lower potassium.
+= Then shift it into cells: insulin with dextrose, plus albuterol. This lasts only a few hours.
+= Then remove it: diuretic, binder or dialysis. Well patient, normal ECG and hemolyzed sample: repeat it first.
 1 Potassium 7.4 with a wide QRS. | Protect the heart first.
 2 Potassium 6.6 with a normal ECG and calcium already given. | Shift it.
 3 Potassium 7.0 in a well patient with a normal ECG and a hemolyzed tube. | Probably false.
@@ -858,6 +1170,9 @@
 - Fluid restriction
 - Normal saline
 - Desmopressin
+= Symptoms first: seizure or coma gets 100 to 150 mL boluses of 3 percent saline, aiming up 4 to 6 quickly.
+= Not severe, check volume: dry (urine sodium under 20) gets normal saline. Normal volume with concentrated urine is SIADH, so restrict fluid. Overloaded gets restriction and diuretics.
+= Speed limit: no more than 8 in 24 hours, to avoid osmotic demyelination. Rising too fast: desmopressin and free water.
 1 Sodium 113 and seizing. | Severe symptoms.
 2 Sodium 126, normal volume, concentrated urine, no symptoms. | SIADH.
 3 Sodium 128, vomiting for days, dry, urine sodium 8. | Volume depleted.
@@ -866,6 +1181,9 @@
 - Awake fiberoptic intubation
 - Overinflate the tracheostomy cuff
 - Remove the tube and stop gas flow
+= Ask if you can oxygenate: cannot intubate and cannot oxygenate means cricothyroidotomy, with no more attempts. In young children, use a needle.
+= Difficult airway but still breathing: awake fiberoptic, so the drive to breathe is kept.
+= Tracheostomy bleeding after days to weeks: innominate fistula. Overinflate the cuff, or press with a finger, and go to surgery. Fire: tube out, gas off, saline.
 1 Smashed face, saturation 70 percent, two failed attempts, mask will not seal. | Cannot intubate, cannot oxygenate.
 2 Ludwig angina, sitting up, saturating 97 percent. | Keep the patient breathing.
 3 Bright red bleeding from a 2-week-old tracheostomy. | Tracheoinnominate fistula.
@@ -875,6 +1193,9 @@
 - Lipid emulsion
 - Epinephrine
 - Release the pneumoperitoneum
+= Rising CO2 and rigidity: malignant hyperthermia. Stop the gas and succinylcholine, give dantrolene 2.5 mg/kg, cool, treat potassium. Fever comes late.
+= Low pressure with hives or wheeze: anaphylaxis, so epinephrine. Seizure or arrest after a block: lipid emulsion.
+= Slow heart rate at inflation: vagal reflex. Release the gas, then atropine, then restart slowly at lower pressure.
 1 End-tidal CO2 climbs to 80 with rigid muscles. | Malignant hyperthermia.
 2 Seizure and arrest after a bupivacaine block. | Local anesthetic toxicity.
 3 Hives, wheeze and BP 60/30 after an antibiotic. | Anaphylaxis.
@@ -884,6 +1205,9 @@
 - Sedation, paralysis and gastric decompression
 - More crystalloid
 - No action
+= Measure bladder pressure: over 12 is hypertension; over 20 with new organ failure is compartment syndrome.
+= Medical steps first if not failing fast: empty the stomach and bowel, sedate and paralyze, drain ascites, remove fluid. More crystalloid makes it worse.
+= Compartment syndrome despite these: decompressive laparotomy, leave it open and close early, ideally within a week.
 2 Bladder pressure 22 with falling urine output, not yet treated. | Try simple steps first.
 1 Bladder pressure 30 with organ failure after those steps. | Open it.
 # Trauma
@@ -892,6 +1216,9 @@
 - Intubation
 - Needle or finger decompression
 - Pericardial release by surgery
+= Follow xABC: stop massive limb bleeding first (tourniquet), then airway, breathing, circulation. Fix each problem as you find it.
+= Airway: GCS of 8 or less, or cannot protect it, means intubate. If a tension pneumothorax or shock is present, treat it first, since intubation can cause arrest.
+= Obstructive shock: no breath sounds means decompress at the fourth or fifth space. Fluid around the heart on FAST means surgery, not a needle.
 1 Arterial bleeding from the thigh and gurgling breaths. | x comes before A.
 2 GCS 6, normal pressure, no major bleeding. | GCS 8 or less.
 3 BP 70/40, no left breath sounds, distended neck veins. | Tension: clinical diagnosis.
@@ -901,6 +1228,9 @@
 - CT with IV contrast
 - Angioembolization
 - Serial exams only
+= Stability decides: unstable with positive FAST, or peritonitis, means laparotomy. No CT for an unstable patient.
+= Stable: CT with contrast, whether FAST is positive or negative, to find and grade the injury. A blush gets embolized.
+= Unstable with negative FAST: look for other blood (chest, pelvis, thigh, floor) and repeat it. FAST misses the retroperitoneum and bowel.
 1 BP 80/50 after blood, positive FAST. | Unstable and positive.
 2 BP 125/80, positive FAST. | Stable: define the injury.
 3 Stable, splenic injury with a contrast blush. | Stop it without surgery.
@@ -909,6 +1239,9 @@
 - Local exploration or CT, then observe
 - Diagnostic laparoscopy
 - Discharge from triage
+= Operate now: shock, peritonitis, bowel evisceration, or most gunshots that cross the peritoneum.
+= Stable stab, by site: anterior gets local exploration, CT or serial exams. Flank or back gets CT with contrast. Fascia intact means home.
+= Left chest-abdomen (nipple to costal margin): laparoscopy, because CT misses the diaphragm and a hole becomes a hernia later.
 1 Stab with omentum hanging out, BP 85/50. | Shock, peritonitis or evisceration of bowel: operate.
 2 Anterior stab, stable, soft belly. | A third do not enter the abdomen.
 3 Left lower chest stab, stable, with possible diaphragm injury. | CT misses the diaphragm.
@@ -917,6 +1250,9 @@
 - Angioembolization
 - Splenectomy
 - Splenorrhaphy
+= Pressure beats grade: unstable despite blood, or peritonitis, means splenectomy at any grade.
+= Stable: CT grades it. No blush and low grade gets observation with serial hemoglobin. A blush, pseudoaneurysm or grade IV to V gets embolization.
+= After splenectomy: vaccines for pneumococcus, meningococcus and Haemophilus at about 14 days or before discharge.
 1 Grade II, no blush, stable. | Most heal.
 2 Grade IV with a blush, stable. | Raises salvage.
 3 Grade III, BP 78/40 after 3 units. | The pressure decides, not the grade.
@@ -925,6 +1261,9 @@
 - Pringle maneuver
 - Selective vessel ligation
 - Right hepatectomy
+= Step 1: press and pack, and let anesthesia catch up. Most bleeding stops. If it does, leave the packs and return in 24 to 48 hours.
+= Still bleeding: Pringle (clamp the portal triad). If it stops, the source is hepatic artery or portal vein, so open the crack and tie vessels.
+= Pringle fails: hepatic veins or cava behind the liver. Do not expose it; pack tightly. No large resections. Embolize afterward.
 2 Heavy bleeding from a deep laceration, still bleeding with packs in place. | Control inflow to find the source.
 1 Dark blood wells up behind the liver despite clamped inflow. | Hepatic vein or cava: tamponade it.
 3 Inflow clamped, field dry, a cut arterial branch is visible. | Tie what you can see.
@@ -933,6 +1272,9 @@
 - Laparotomy
 - Preperitoneal packing or embolization
 - External fixation next week
+= Everyone: binder at the greater trochanters and blood. Then FAST asks where the blood is.
+= FAST positive: laparotomy first, then pack the pelvis if it still bleeds.
+= FAST negative: the pelvis is the source. Preperitoneal packing or embolization, whichever is faster. Most bleeding is venous, which packing controls.
 1 Open-book pelvis, BP 80/50, just arrived. | Close the volume first.
 2 Binder on, still hypotensive, positive FAST. | The belly is bleeding.
 3 Binder on, still hypotensive, negative FAST. | The pelvis is bleeding.
@@ -941,6 +1283,9 @@
 - CT cystogram
 - CT with delayed images
 - No imaging
+= Match the test to the level: blood at the meatus, high prostate or perineal bruise means retrograde urethrogram before any Foley.
+= Gross hematuria with pelvic fracture: CT cystogram with the bladder filled by catheter. Passive filling misses ruptures.
+= Flank injury or gross hematuria: CT with delayed images for kidney and ureter. Adult blunt trauma with microscopic blood and no shock: no imaging.
 1 Pelvic fracture and blood at the meatus. | Before any Foley.
 2 Pelvic fracture, gross hematuria, Foley already in. | Look at the bladder.
 3 Flank stab with gross hematuria, stable. | Look at the kidney and ureter.
@@ -950,6 +1295,9 @@
 - Foley for 10 to 14 days
 - Suprapubic tube only
 - Observation
+= Cystogram shape decides: contrast around bowel loops is intraperitoneal; flame shape beside the bladder is extraperitoneal.
+= Intraperitoneal: always repair, in two layers of absorbable suture. Urine in the belly causes peritonitis, and the dome does not seal.
+= Extraperitoneal: Foley for 10 to 14 days, then a cystogram. Repair if there is bladder neck injury, bone in the bladder, rectal or vaginal injury, or surgery for another reason.
 1 Contrast outlines loops of bowel. | Intraperitoneal: repair.
 2 Flame-shaped contrast beside the bladder, simple fracture. | Extraperitoneal: drain.
 ## 3 E Colon injury
@@ -957,6 +1305,9 @@
 - Resection with anastomosis
 - Colostomy
 - Staple off and leave the abdomen open
+= Amount of wall decides: under 50 percent gets primary repair. Over 50 percent or lost blood supply gets resection.
+= After resection: stable gets an anastomosis. Damage control (acidosis, cold, oozing) gets stapled off and rejoined at the second look. Colostomy if still sick then.
+= Rectum: inside the peritoneum, treat like colon. Outside it, divert with a colostomy; skip washout and presacral drains.
 1 A knife hole through 20 percent of the wall. | Under 50 percent.
 2 A bullet destroyed 70 percent of the wall. Stable. | Over 50 percent.
 4 70 percent destroyed, with pH 7.05, temperature 33.5 and oozing. | Damage control: no anastomosis today.
@@ -966,6 +1317,9 @@
 - Distal pancreatectomy
 - Nasogastric tube and parenteral nutrition
 - Whipple procedure now
+= Pancreas, the duct decides: intact gets drains only. If CT is unclear, use MRCP or ERCP.
+= Duct cut: left of the superior mesenteric vessels gets distal pancreatectomy. Right of them gets wide drainage, not an emergency Whipple.
+= Duodenum: hematoma gets a nasogastric tube and IV nutrition for 2 to 3 weeks. A tear gets primary repair. Whipple only for total destruction, and staged.
 1 A contusion of the body with an intact duct. | Duct intact: drain.
 2 The duct is cut left of the mesenteric vessels. | Remove the distal piece.
 3 A child has a duodenal wall hematoma with obstruction and no leak. | It resolves in 2 to 3 weeks.
@@ -974,6 +1328,9 @@
 - CT angiography
 - Close in the emergency department
 - Barium swallow first
+= Hard signs: expanding hematoma, pulsatile bleeding, bruit, shock, airway trouble, air bubbling, or stroke. Operate now, whatever the zone.
+= Soft signs or none: CT angiography, then a scope or swallow study if the track is near the esophagus or airway.
+= Zones guide access: II (cricoid to jaw) is easy to open. I and III are hard to reach, so image first if stable and consider endovascular care.
 1 Expanding hematoma and a bruit. | Hard sign.
 2 Stable, small hematoma that is not growing. | Soft sign: image.
 ## 3 O Chest tube findings
@@ -981,6 +1338,9 @@
 - Observe the tube
 - VATS
 - Bronchoscopy
+= Blood: 1,500 mL at once, or over 200 mL per hour for 2 to 4 hours, or ongoing transfusion means thoracotomy. Less means watch.
+= Clot left behind (over 300 to 500 mL on CT): VATS within 3 to 7 days, before infection or a trapped lung. A second tube fails.
+= Large lasting air leak with lung down: bronchoscopy for a torn bronchus, usually within 2 cm of the carina.
 1 1,700 mL of blood at once. | 1,500 mL is the line.
 2 400 mL at first, then 40 mL per hour. | Most stop on their own.
 3 Day 4: clotted blood remains on CT despite a tube. | Clear it before it becomes empyema.
@@ -990,6 +1350,9 @@
 - CT angiography
 - Observation and discharge
 - Four-compartment fasciotomy
+= Hard signs (no pulse, pulsatile bleeding, expanding hematoma, thrill or bruit): operate now, imaging only in the room.
+= Soft signs: measure the index. Under 0.9 gets CT angiography; 0.9 or more with a normal exam gets observation. Always check it after knee dislocation.
+= Tense, pain with stretch: compartment syndrome, a clinical diagnosis. Four-compartment fasciotomy, also after over 4 to 6 hours of ischemia. A pulse does not rule it out.
 1 No pulse and pulsatile bleeding after a gunshot. | Hard signs.
 2 Pulse present, index 0.8 after knee dislocation. | Under 0.9.
 3 Pulse present, index 1.0 and normal exam. | Vessel injury is very unlikely.
@@ -999,6 +1362,9 @@
 - Leave it alone
 - Pack the pelvis from outside the peritoneum
 - Nephrectomy
+= Penetrating: explore nearly all. Exceptions are a stable, contained one behind the liver, or a flank one well staged by CT.
+= Blunt, by zone: central (I) always explore. Flank (II) only if expanding or pulsatile. Pelvis (III) leave, then pack or embolize.
+= Why: zone I hides the aorta, cava, duodenum and pancreas. In II and III, opening it releases the pressure that stops bleeding.
 1 Blunt trauma, central (zone 1). | Great vessels: always explore.
 2 Blunt trauma, flank (zone 2), not expanding. | Opening it costs the kidney.
 1 Gunshot, flank (zone 2), expanding. | Penetrating: explore.
@@ -1007,6 +1373,9 @@
 - Hypertonic saline
 - Raise the blood pressure
 - Observation and repeat CT
+= Protect the brain first: one systolic pressure under 90, or one low oxygen level, doubles mortality. Keep systolic at 100 to 110 or more.
+= Mass lesion: operate for epidural over 30 mL, subdural over 10 mm or shift over 5 mm, or a blown pupil. Small and awake: watch and repeat CT.
+= No lesion, ICP over 22: head up, sedate, drain CSF, hypertonic saline or mannitol. Keep perfusion pressure (MAP minus ICP) 60 to 70. No steroids.
 1 Epidural hematoma, 2.5 cm, with a dilated pupil. | Evacuate now.
 2 No surgical lesion, ICP 28, MAP 95. | Lower the ICP.
 3 GCS 6, BP 85/50 from a femur fracture. | One low pressure doubles mortality.
@@ -1016,6 +1385,9 @@
 - Blood and a search for bleeding
 - High-dose methylprednisolone
 - Phenylephrine
+= Assume bleeding first: hypotension in trauma is hemorrhage until excluded, even with a cord injury.
+= Heart rate and skin separate them: fast and cold is blood loss. Slow and warm is neurogenic (above T6, loss of sympathetic tone).
+= Neurogenic: fluids, then norepinephrine for MAP 85 to 90. Avoid phenylephrine, which slows the heart further. No high-dose steroids.
 1 C5 injury, BP 80/40, heart rate 50, warm skin, negative workup for bleeding. | Neurogenic shock.
 2 C5 injury, BP 80/40, heart rate 130, cold skin. | Tachycardia means hemorrhage.
 ## 3 F Burn victim
@@ -1023,6 +1395,9 @@
 - 100 percent oxygen
 - Escharotomy
 - Hydroxocobalamin
+= Airway first: hoarseness, stridor, mouth swelling or deep face burns mean intubate early, before swelling closes it.
+= Then smoke poisons: carbon monoxide (headache, normal oximeter) gets 100 percent oxygen. Lactate over 8 to 10 with shock is cyanide, so hydroxocobalamin.
+= Then burns: circumferential with no Doppler signal or poor ventilation gets escharotomy. Fluids by 2 to 4 mL x kg x percent burn, half in 8 hours, adjusted to urine output.
 1 Hoarse voice and swelling mouth after a house fire. | Before the airway closes.
 2 Headache, normal pulse oximeter, carboxyhemoglobin 28 percent. | Carbon monoxide.
 3 Circumferential arm burn, no Doppler signal. | Release the eschar.
@@ -1032,6 +1407,9 @@
 - Fetal monitoring for at least 4 hours
 - Resuscitative cesarean
 - Send home
+= Mother first: her resuscitation is the fetus's best treatment. After 20 weeks, tilt left or push the uterus over. Do any CT she needs.
+= Stable, past 20 to 24 weeks: monitor at least 4 hours, even after minor trauma, since abruption can be silent. Rh negative gets Rh immune globulin.
+= Cardiac arrest with the uterus at the navel or above: start cesarean at 4 minutes and deliver by 5. It relieves the cava and helps both.
 1 30 weeks, BP 85/50 lying flat. | The uterus blocks the cava.
 2 28 weeks, minor crash, feels well. | Abruption can be silent.
 3 34 weeks, no pulse after 4 minutes of CPR. | Deliver by 5 minutes to help both.
@@ -1041,6 +1419,9 @@
 - Ultrasound surveillance
 - Emergency repair
 - No follow-up
+= Pain or low pressure first: known aneurysm with either is rupture. Allow a low systolic (70 to 90) and repair now, EVAR if anatomy fits.
+= No symptoms, size decides: repair at 5.5 cm in men, 5.0 cm in women, or growth over 0.5 cm in 6 months.
+= Below that, ultrasound: 3.0 to 3.9 cm every 3 years, 4.0 to 4.9 yearly, 5.0 to 5.4 every 6 months. Stop smoking.
 1 A man, 5.6 cm, no symptoms. | 5.5 cm in men.
 2 A man, 4.6 cm, stable. | Under the line.
 1 A woman, 5.2 cm, no symptoms. | 5.0 cm in women.
@@ -1050,6 +1431,9 @@
 - Watch with imaging
 - Convert to open repair in all
 - Stop imaging
+= Ask if the sac sees full arterial pressure: types I (seal at the ends) and III (between parts or a hole) do, so fix them when found.
+= Type II (back flow from lumbar or inferior mesenteric): watch, since many seal. Embolize if the sac grows over 5 to 10 mm.
+= Types IV and V: IV (porous graft) stops alone; V is sac growth with no visible leak. Imaging is lifelong because leaks appear late.
 1 Leak at the proximal seal. | Type I.
 2 Leak from a lumbar artery, sac size stable. | Type II.
 1 Leak from a lumbar artery, sac grew 8 mm. | Growth changes the plan.
@@ -1058,6 +1442,9 @@
 - Esmolol and pain control
 - TEVAR
 - Heparin
+= Location decides: ascending aorta (type A) is an emergency open repair. It kills by tamponade, aortic valve failure or coronary blockage.
+= Descending only (type B): esmolol first for heart rate under 60, then systolic 100 to 120. Beta before vasodilator, to avoid a faster heart.
+= Type B with rupture, poor flow to an organ or limb, or lasting pain or growth: TEVAR. Never heparin or thrombolysis.
 1 Ascending aorta involved. | Type A.
 2 Starts past the left subclavian, organs perfused. | Uncomplicated type B.
 3 Type B with a cold leg and rising lactate. | Malperfusion.
@@ -1066,6 +1453,9 @@
 - Medical therapy
 - Emergency surgery on an occluded artery
 - Carotid stent for all
+= Symptoms first (TIA, stroke or eye loss on the matching side, within 6 months): 50 percent or more gets endarterectomy, best within 2 weeks. The gain is largest at 70 to 99.
+= No symptoms: consider at 70 percent or more if life expectancy is over 3 to 5 years and surgical risk is under 3 percent. Otherwise aspirin and statin.
+= Totally blocked: no surgery, since nothing can break off. Stent if the neck is hostile (radiation, prior surgery) or the heart is high risk.
 1 TIA last week, 80 percent on the matching side. | Symptomatic and severe.
 2 No symptoms, 45 percent. | Under the line.
 2 Complete occlusion, old stroke. | Nothing left to embolize.
@@ -1074,6 +1464,9 @@
 - Catheter thrombolysis
 - Amputation
 - Exercise program
+= Heparin at once, then check sensation, movement and Doppler: these decide, not the time alone.
+= Viable or mild sensory loss (I, IIa): time for imaging and catheter thrombolysis. Weakness (IIb): revascularize now. A clot from the heart gets embolectomy, then consider fasciotomy.
+= Rigid, numb, no arterial or venous signal (III): amputate. Reperfusion releases potassium and acid. Pain only with walking is claudication: exercise, statin, cilostazol.
 1 Atrial fibrillation, numb leg with weak toes, 5 hours. | IIb: no time for lysis.
 2 A bypass graft clotted 3 days ago, foot sensate and moving. | Viable limb, recent clot.
 3 Rigid, mottled, no movement, no venous signal. | Dead limb: reperfusion can kill.
@@ -1083,6 +1476,9 @@
 - Revascularization
 - Offloading and debridement
 - Biopsy
+= Location gives the cause: inner ankle is venous, toe tips are arterial, pressure points on a numb foot are neuropathic. Check the index in all.
+= Venous: compression, but only if the index is over about 0.5 to 0.8. Arterial (index under 0.4, rest pain): revascularize before any debridement or amputation.
+= Neuropathic: offload with a cast and debride; look for bone infection. Old scar, raised edge or no healing at 3 months: biopsy for cancer.
 1 Medial ankle, brown skin, index 1.0. | Venous.
 2 Toe tip, night pain, index 0.3. | Arterial.
 3 Under the first metatarsal head in a numb diabetic foot with good pulses. | Neuropathic.
@@ -1092,6 +1488,9 @@
 - Vena cava filter
 - Catheter thrombectomy
 - Fondaparinux for 45 days
+= Proximal DVT: anticoagulate. Provoked, 3 months; unprovoked or active cancer, longer.
+= Cannot anticoagulate (active or brain bleeding): retrievable filter, removed when it is safe. Limb at risk (blue, swollen, fading pulses): heparin and urgent thrombectomy.
+= Superficial saphenous clot: within 3 cm of the junction, treat as DVT. Farther but 5 cm or longer, fondaparinux for 45 days. Shorter, anti-inflammatories.
 1 Femoral DVT after knee surgery. | Provoked.
 2 Femoral DVT with a fresh brain bleed. | Cannot anticoagulate.
 3 A swollen blue leg with fading pulses. | Phlegmasia.
@@ -1101,6 +1500,9 @@
 - DRIL procedure
 - Ligate the access now
 - Wait for maturation
+= Pressure pattern: high venous pressure, long bleeding or arm swelling is outflow stenosis. Weak thrill is inflow stenosis. Both get angioplasty.
+= Cold painful hand: steal. Improves when the access is pressed. Mild, watch; severe, DRIL keeps both access and hand.
+= Severe pain and weakness in a warm hand within hours: monomelic neuropathy, so ligate now. New fistula: wait for the rule of 6s (6 weeks, 6 mm wide, under 6 mm deep, 600 mL per minute).
 1 High venous pressures and long bleeding after needles come out. | Outflow stenosis.
 2 A cold, painful hand that warms when the fistula is pressed. | Steal: save both.
 3 Minutes after a brachial graft: severe pain and weakness in a warm hand with a pulse. | Ischemic monomelic neuropathy.
@@ -1111,6 +1513,9 @@
 - Chest tube or aspiration
 - VATS blebectomy with pleurodesis
 - Needle decompression
+= Tension is a bedside diagnosis: low pressure, shifted trachea. Decompress, then place a tube, before any film.
+= First spontaneous: small and well, observe with oxygen. Large (over 2 to 3 cm) or breathless, aspirate or place a tube.
+= Surgery (VATS blebectomy and pleurodesis): second episode, other side, both sides, air leak over 4 to 5 days, or pilots and divers.
 1 First episode, small, no symptoms. | It reabsorbs.
 2 First episode, large, short of breath. | Drain it.
 3 Second episode on the same side. | Prevent a third.
@@ -1120,6 +1525,9 @@
 - Chest tube
 - tPA with DNase, or VATS
 - Decortication
+= Tap it: pH under 7.2, glucose under 60, positive Gram stain or pus means a chest tube. Otherwise antibiotics alone.
+= Loculated or not clearing: tPA with DNase through the tube, or VATS. Both break up pockets in the fibrin stage (days to 2 weeks).
+= Trapped lung with a thick peel (after about 4 to 6 weeks): decortication, because the lung cannot expand.
 1 Pneumonia, small free fluid, pH 7.4. | Simple.
 2 Pneumonia, free-flowing pus. | Empyema: drain.
 3 Pneumonia, many loculations after a tube. | Break them up.
@@ -1129,6 +1537,9 @@
 - Lobectomy
 - Chemoradiation
 - Segmentectomy or wedge
+= Stage the mediastinum first: PET or CT positive nodes need tissue by EBUS before anyone is refused surgery, since PET can be falsely positive.
+= Nodes negative and fit (predicted FEV1 and DLCO after surgery over 40 percent): lobectomy. For peripheral tumors of 2 cm or less, segmentectomy or wedge is equal.
+= N2 disease or small cell: mostly not surgery first. Resectable N2 gets chemoimmunotherapy then surgery; limited small cell gets chemoradiation.
 1 A 3 cm tumor with a PET-positive mediastinal node. | Prove it.
 2 A 3 cm tumor, mediastinum proven negative, good lungs. | Stage I.
 4 A 1.4 cm peripheral tumor, nodes negative. | 2 cm or less: sublobar is accepted.
@@ -1138,6 +1549,9 @@
 - Chemotherapy first
 - Core needle biopsy
 - Observation
+= Send markers first: AFP, hCG and LDH in the young. A high AFP is a nonseminoma, so chemotherapy without biopsy, then resect what is left.
+= Myasthenia or a well-defined mass: likely thymoma. Resect without biopsy, which could break the capsule. Optimize myasthenia first.
+= Night sweats and bulky nodes: lymphoma. Core biopsy, then chemotherapy; never resect. Beware lying flat under anesthesia, since the airway can collapse.
 1 Myasthenia, well-defined 4 cm mass, now optimized. | Thymoma: no biopsy needed.
 2 A young man with a high AFP. | Nonseminoma.
 3 Night sweats, bulky mass and nodes, normal markers. | Lymphoma needs tissue, not resection.
@@ -1147,6 +1561,9 @@
 - Emergency laparotomy
 - Correct fluids and electrolytes
 - Air enema
+= Bilious means surgical until proven otherwise: stable gets an upper GI series for malrotation. Shock or distension means laparotomy (Ladd procedure) with no study.
+= Nonbilious and projectile, 3 to 8 weeks: pyloric stenosis on ultrasound. Correct chloride and bicarbonate first (chloride over 100), then pyloromyotomy, since alkalosis stops breathing.
+= Colicky pain, 6 months to 3 years, target sign: intussusception. Air enema, unless peritonitis or perforation, which need surgery.
 1 4 days old, green vomit, stable. | Malrotation until proven otherwise.
 2 4 days old, green vomit, distended, in shock. | No time for a study.
 3 5 weeks old, nonbilious, chloride 86. | Pyloric stenosis: fix the chemistry first.
@@ -1156,6 +1573,9 @@
 - Watch
 - Orchiopexy
 - Emergency exploration
+= Inguinal hernia: never watch. Repair soon, since infants incarcerate often. If stuck, reduce it and repair in 24 to 48 hours.
+= Umbilical hernia: watch to age 4 to 5. Repair earlier only if symptomatic or very large.
+= Testis: undescended gets orchiopexy from 6 to 18 months, for fertility and cancer checks. Sudden pain with no cremasteric reflex is torsion: explore within 6 hours, fix both sides.
 1 A 2-month-old with a reducible inguinal hernia. | High incarceration risk.
 2 A 2-year-old with a 1 cm umbilical hernia. | Most close by age 4 to 5.
 3 A testis still not down at 9 months. | Between 6 and 18 months.
@@ -1165,6 +1585,9 @@
 - Suction rectal biopsy
 - Gentle ventilation before surgery
 - Water-soluble enema
+= Tube coils in the pouch: esophageal atresia. Gas in the stomach means a distal fistula. Echo first for heart defects and arch side, then repair.
+= Bowel in the chest: diaphragmatic hernia. Intubate (no mask), ventilate gently, treat lung hypertension, and repair once stable. The lungs kill, not the hernia.
+= No meconium: contrast enema. Explosive stool means Hirschsprung, so rectal biopsy for ganglion cells. Meconium ileus gets a water-soluble enema and a cystic fibrosis test.
 1 The feeding tube coils in the upper pouch, with gas in the stomach. | Look at the heart and arch first.
 2 No meconium at 48 hours and explosive stool on exam. | Hirschsprung.
 3 Bowel in the left chest and severe hypoxia. | Lungs before hernia.
@@ -1175,6 +1598,9 @@
 - Methotrexate
 - Antibiotics
 - Transvaginal ultrasound
+= hCG first, always. Positive with shock is a ruptured ectopic: operate, with no more imaging.
+= Positive and stable: transvaginal ultrasound to find the pregnancy. Ectopic gets methotrexate if unruptured, under 3.5 cm, no heartbeat, hCG under 5,000 and able to follow up. Otherwise laparoscopy.
+= Negative: cervical motion tenderness is pelvic inflammatory disease, so antibiotics. Sudden severe pain with a mass is torsion, so Doppler and laparoscopy.
 1 Positive hCG, empty uterus, BP 78/50. | Ruptured ectopic.
 2 Positive hCG, 2 cm unruptured ectopic, no heartbeat, hCG 1,800, stable. | Small and stable.
 3 Cervical motion tenderness, discharge, negative hCG. | Pelvic inflammatory disease.
@@ -1184,6 +1610,9 @@
 - Medical therapy
 - Ureteroscopy or lithotripsy
 - Nephrectomy
+= Infection first: fever or sepsis with a blocked kidney is an emergency. Stent or nephrostomy and antibiotics now; remove the stone later.
+= No infection, size decides: up to 10 mm gets fluids, NSAIDs and tamsulosin for 4 to 6 weeks. Under 5 mm usually passes.
+= Over 10 mm, not passing, or uncontrolled pain: ureteroscopy or shock wave. Over 2 cm in the kidney: percutaneous. One kidney or kidney failure: drain early.
 2 A 4 mm distal stone, pain controlled. | It will likely pass.
 1 A 6 mm stone with fever and hypotension. | Drain infected urine.
 3 A 12 mm ureteral stone, no infection, still there at 4 weeks. | Too big to pass.
@@ -1192,6 +1621,9 @@
 - Panendoscopy with tonsillectomy and PET
 - Core biopsy
 - Observe for 6 months
+= Over 2 weeks in an adult is cancer until proven otherwise: exam with a scope, contrast CT and FNA. Never start with excision, which spoils later surgery.
+= FNA squamous, no primary seen: PET, then panendoscopy with directed biopsies and tonsillectomy. Test HPV (p16), which points to the oropharynx.
+= FNA suggests lymphoma: core or excisional biopsy, since typing needs architecture. FNA unclear: repeat it, or core.
 1 A smoker with a firm 3 cm node for 4 weeks. | Needle first.
 2 FNA shows squamous cancer, and no primary is seen on exam or CT. | Find the primary.
 3 FNA suggests lymphoma. | Typing lymphoma needs more tissue.
@@ -1200,6 +1632,9 @@
 - Reimplantation into the bladder
 - Ligate and place a nephrostomy
 - Nephrectomy
+= Level decides: upper and middle thirds get a spatulated, tension-free repair over a stent.
+= Lower third (below the pelvic brim): reimplant into the bladder, because the distal blood supply is poor. Add a psoas hitch or Boari flap if short.
+= Unstable: tie it off and place a nephrostomy, then rebuild later. Found late (over about a week): nephrostomy or stent first, repair at 6 to 12 weeks.
 1 Middle third, clean cut, stable. | Good blood supply above the pelvis.
 2 3 cm above the bladder. | Poor blood supply near the bladder.
 3 Damage control laparotomy with pH 7.1. | Come back later.
@@ -1209,6 +1644,9 @@
 - Delay surgery
 - Echocardiogram
 - Coronary angiography
+= Emergency: go to surgery without testing.
+= Active problem (recent heart attack, failure, serious arrhythmia, severe valve disease): fix or evaluate first. New murmur with syncope or breathlessness gets an echo.
+= No active problem: 4 METs (two flights of stairs) means proceed. Test only if it changes care. After a drug-eluting stent, delay elective surgery 6 months, 12 if placed for a heart attack.
 1 Climbs three flights easily, elective colectomy. | Over 4 METs.
 2 Drug-eluting stent 6 weeks ago, elective hernia. | Stent thrombosis risk.
 3 Loud systolic murmur and fainting on effort. | Suspect severe aortic stenosis.
@@ -1218,6 +1656,9 @@
 - Idarucizumab
 - Protamine
 - Prothrombin complex alone, or andexanet
+= Warfarin: prothrombin complex (works in minutes) with IV vitamin K (lasts). Plasma only if complex is not available.
+= Direct inhibitors: dabigatran gets idarucizumab. Apixaban and rivaroxaban get prothrombin complex or andexanet; vitamin K does nothing.
+= Heparin: protamine 1 mg per 100 units given in the last 2 to 3 hours. It only partly reverses enoxaparin. If surgery can wait, let the drug wear off.
 1 Warfarin, INR 4.5. | Fast factors plus lasting effect.
 2 Dabigatran this morning. | Specific antibody.
 3 Heparin infusion. | 1 mg per 100 units.
@@ -1227,6 +1668,9 @@
 - Stop and bridge with heparin
 - Continue through surgery
 - Stop the morning of surgery
+= Bleeding risk of the procedure first: minimal (cataract, skin, dental) means continue warfarin.
+= Otherwise stop 5 days before, then ask about clot risk: atrial fibrillation without recent stroke needs no bridge, which only adds bleeding (BRIDGE).
+= Bridge only high risk: mechanical mitral valve, clot within 3 months, stroke within 3 months or severe thrombophilia. Last enoxaparin 24 hours before; restart 48 to 72 hours after major surgery.
 1 Atrial fibrillation, no prior stroke, colectomy. | The BRIDGE trial.
 2 Mechanical mitral valve, colectomy. | High clot risk.
 3 Any reason for warfarin, cataract surgery. | Minimal bleeding risk.
@@ -1235,6 +1679,9 @@
 - Cryoprecipitate
 - Platelets
 - Tranexamic acid
+= Read it left to right, the way a clot forms: R is time to start (factors), angle is speed (fibrinogen), amplitude is strength (platelets), LY30 is breakdown.
+= So replace what is missing: long R, plasma. Low angle, cryoprecipitate. Low amplitude, platelets. High LY30, tranexamic acid.
+= Meanwhile: warm the patient, correct acidosis and calcium. In trauma, tranexamic acid only within 3 hours. No result yet: transfuse 1 to 1 to 1.
 1 Long R time. | Clotting factors.
 2 Low alpha angle. | Fibrinogen.
 3 Low maximum amplitude. | Platelets.
@@ -1244,6 +1691,9 @@
 - Diuretic
 - Supportive ventilation
 - Acetaminophen and exclude hemolysis
+= Every reaction: stop the transfusion, keep the line open with saline and recheck the label.
+= Fever, flank pain, red urine, shock: ABO hemolysis, so fluids and a direct Coombs test. Fever alone: febrile reaction, so exclude hemolysis and give acetaminophen.
+= Hypoxia, blood pressure separates: high with high BNP is TACO, so diuretic. Low with fever is TRALI, so ventilate and no diuretic. Hives with shock: epinephrine.
 1 Flank pain, red urine and hypotension within minutes. | ABO mismatch.
 2 Hypoxia with BP 190/100 and high BNP. | Overload (TACO).
 3 Hypoxia with BP 80/50 and fever 3 hours after plasma. | Lung injury (TRALI).
@@ -1253,6 +1703,9 @@
 - CT of the abdomen and pelvis
 - Incentive spirometry and observation
 - Open the wound at the bedside
+= Timing guides you: under 48 hours is usually inflammation. Look at the wound anyway, because the exception kills.
+= Early with severe pain and gray drainage or crepitus: Clostridium or Streptococcus. Penicillin and clindamycin, and debride now.
+= Day 3 onward: urine, lines, lungs, then wound (day 5 to 7, open it). Day 5 to 10 after bowel surgery with ileus or tachycardia: leak or abscess, so CT. Also think of clots.
 1 Hour 16: 39.5 C, severe wound pain and gray drainage. | Early infection is Clostridium or Streptococcus.
 3 Day 1: 38.1 C, looks well. | Early low fever is usually inflammation.
 4 Day 6: red, draining wound, otherwise well. | Surgical site infection.
@@ -1262,6 +1715,9 @@
 - Reoperation with washout and diversion
 - Observation without antibiotics
 - Endoscopy in 2 weeks
+= Peritonitis or shock decides: diffuse peritonitis or unstable means reoperate, wash out, and divert or take down the anastomosis.
+= Stable and contained: antibiotics, plus a percutaneous drain if over 3 cm. Bowel rest or enteral feeding below the leak.
+= Suspect early: tachycardia, ileus or rising CRP from day 3 to 5 gets a CT with contrast in the lumen. A normal CT does not rule it out.
 1 A 5 cm pelvic abscess beside the anastomosis, stable. | Contained: drain.
 2 Diffuse peritonitis, BP 80/50. | Free leak: operate.
 ## 3 D Nutrition
@@ -1269,6 +1725,9 @@
 - Parenteral nutrition now
 - Wait; start parenteral nutrition after about 7 days
 - Thiamine, then slow feeding
+= If the gut works, use it: enteral feeding within 24 to 48 hours when critically ill and resuscitated. It protects the mucosa and lowers infections.
+= Gut cannot be used, nutrition decides: already malnourished, start parenteral now. Well nourished, wait about 7 days.
+= Refeeding risk (little food for over 5 to 10 days, low phosphate, potassium or magnesium): thiamine first, correct electrolytes, start at about half the calories.
 1 Intubated trauma patient with a working gut. | Use the gut.
 2 Severely malnourished patient with a high-output proximal fistula and no enteral access. | Malnourished and no gut: do not wait.
 3 Well-nourished patient, day 2 of an ileus. | Early parenteral feeding adds infections.
@@ -1278,6 +1737,9 @@
 - Micafungin
 - Linezolid
 - No antibiotics
+= Ask first, infection or colonization: bacteria in urine without symptoms needs nothing, unless pregnant or before urologic surgery.
+= Resistant bacteria: ESBL gets a carbapenem. MRSA gets vancomycin, or linezolid in the lung; daptomycin is inactivated by surfactant.
+= Candida in blood is never a contaminant: micafungin, remove lines, eye exam, treat 14 days after cultures clear.
 1 ESBL Klebsiella in the blood. | Carbapenem.
 2 Candida in the blood. | Echinocandin first.
 3 MRSA pneumonia with a vancomycin allergy. | Never daptomycin in the lung.
@@ -1287,6 +1749,9 @@
 - Treat now
 - Ask the health care proxy
 - Ethics consult and delay care
+= Capacity first (understand, appreciate, reason, choose): a capable adult can refuse anything, even lifesaving blood.
+= No capacity: follow the advance directive, then the named proxy, then next of kin by state law. They decide what the patient would want.
+= Emergency with no one and no known refusal: treat under implied consent. A child in danger: treat despite parents, and involve the court and ethics alongside.
 1 A capable adult Jehovah's Witness refuses blood. | Autonomy.
 2 An unconscious trauma patient, no family, no known wishes. | Implied consent.
 3 A demented patient without capacity needs elective surgery and named her daughter. | The named agent decides.

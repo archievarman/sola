@@ -177,6 +177,10 @@ summary::after { content: ""; flex: none; width: 8px; height: 8px; margin-right:
 .quick .choices { margin-top: 20px; }
 .points { margin: 20px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
 .points li { padding-left: 14px; border-left: 2px solid var(--green); }
+.steps { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); }
+.steps ul { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; line-height: 1.5; }
+.steps li { text-wrap: pretty; }
+.steps strong { font-weight: 600; color: var(--green); }
 .label { margin-bottom: 4px; color: var(--soft); }
 .quick .pairs { grid-template-columns: 1fr 1fr; }
 .pairs button { min-height: 68px; font-weight: 500; }

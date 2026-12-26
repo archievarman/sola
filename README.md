@@ -50,6 +50,7 @@ Management decisions in `tools/next-step/scenarios.txt`. Each set shares four op
 ## 3 O Set title
 - Option 1
 - Option 2 (four in all)
+= Deciding factor: what to do and why (three of these, the algorithm for the set)
 1 Scenario whose answer is option 1 | The detail that decides it
 2 Scenario whose answer is option 2 | The detail that decides it
 ```

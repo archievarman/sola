@@ -8,9 +8,10 @@ function parse(text) {
   const list = [];
   let topic, set;
   for (const line of text.split('\n')) {
-    if (line.startsWith('## ')) set = { title: line.slice(7).trim(), kind: kinds[line[5]], rank: Number(line[3]), topic, options: [] };
+    if (line.startsWith('## ')) set = { title: line.slice(7).trim(), kind: kinds[line[5]], rank: Number(line[3]), topic, options: [], steps: [] };
     else if (line.startsWith('# ')) topic = line.slice(2).trim();
     else if (line.startsWith('- ')) set.options.push(line.slice(2).trim());
+    else if (line.startsWith('= ')) set.steps.push(line.slice(2).trim());
     else if (/^[1-4] /.test(line)) {
       const [prompt, point] = line.slice(2).split(' | ');
       list.push({ ...set, key: hash(set.title + prompt), label: set.title, group: set.title, prompt, answer: set.options[line[0] - 1], points: [point] });
