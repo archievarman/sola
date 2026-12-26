@@ -75,7 +75,17 @@ Related numbers go in a table, shown under the answer. Tables are at the end of 
 - Cell | Cell
 ```
 
-Conditions, Next Step and Numbers share one engine, `lib/rapid.js`. It decides what comes next and draws the analytics.
+## Eponymous
+
+Read a precise definition and type the name. One line each in `tools/eponymous/list.txt`:
+
+```
+3 A | What to name, such as Triangle | Full name | accepted spellings, separated by commas | The definition | What to know | picture mark
+```
+
+Letters: A anatomy, S signs, D diseases, H hernias, O operations, C classifications, M metastases, L blood, P physiology. Only the name itself has to match, and small spelling slips pass. The picture is optional and points to a drawing and mark in `tools/eponymous/pictures.js`. History is saved by name, so definitions can be reworded freely.
+
+Conditions, Next Step, Numbers and Eponymous share one engine, `lib/rapid.js`. It decides what comes next and draws the analytics.
 
 ## Passcode
 

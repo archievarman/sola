@@ -1,0 +1,254 @@
+# Biliary and liver
+3 A | Lymph node | Calot's node | calot, lund, mascagni | The lymph node at the neck of the gallbladder, in the angle between the cystic duct and common hepatic duct, lying beside the cystic artery. | It enlarges in cholecystitis and gallbladder cancer, and marks where the cystic artery is. Also called Lund's or Mascagni's node. | biliary node
+3 A | Triangle | Calot's triangle | calot, budde | The space bounded by the cystic duct below, the common hepatic duct medially, and the cystic artery above (surgeons now use the lower edge of the liver as the top). | It holds the cystic artery and often the right hepatic artery. Clearing it gives the critical view of safety. | biliary triangle
+3 A | Pouch | Hartmann's pouch | hartmann, hartman | The outpouching of the gallbladder wall at the infundibulum, just before the neck becomes the cystic duct. | Stones lodge here. Pull it down and to the patient's right to open the space around the cystic duct. | biliary pouch
+2 A | Valves | Valves of Heister | heister | The spiral mucosal folds inside the cystic duct. | They make it hard to pass a cholangiogram catheter. | biliary valves
+2 A | Ducts | Ducts of Luschka | luschka, lushka | Tiny accessory bile ducts that run in the gallbladder bed, from the right liver, and do not drain into the gallbladder itself. | A cause of bile leak after cholecystectomy with an intact cystic stump. Treat with ERCP and a stent. | biliary luschka
+3 A | Sphincter | Sphincter of Oddi | oddi | The smooth muscle ring around the end of the common bile duct and pancreatic duct, where they enter the second part of the duodenum. | CCK relaxes it. Morphine contracts it. | biliary oddi
+3 A | Ampulla | Ampulla of Vater | vater | The dilated common channel formed where the bile duct joins the main pancreatic duct, inside the wall of the second part of the duodenum. | It opens at the major papilla. A tumor here gives painless jaundice that can come and go. | pancreas vater
+2 A | Groove | Rouviere's sulcus | rouviere, rouvier | A 2 to 3 cm groove on the underside of the right liver, to the right of the hilum, that marks the level of the right posterior portal pedicle. | In laparoscopic cholecystectomy, stay above it (toward the gallbladder) to avoid the common duct.
+3 D | Syndrome | Mirizzi syndrome | mirizzi, mirrizzi | Blockage of the common hepatic duct from outside, by a stone stuck in the gallbladder neck or cystic duct. | It can erode into a fistula. Expect a hard dissection and a high risk of duct injury. | biliary mirizzi
+3 D | Tumor | Klatskin tumor | klatskin | A cholangiocarcinoma at the junction of the right and left hepatic ducts. | The gallbladder is collapsed, and only the ducts inside the liver are dilated. | biliary klatskin
+2 C | Classification | Bismuth-Corlette classification | bismuth, bismuth corlette, corlette | The types I to IV that describe how far a hilar cholangiocarcinoma extends along the right and left hepatic ducts. | IIIa goes up the right, IIIb up the left, and IV goes up both.
+2 C | Classification | Strasberg classification | strasberg | The types A to E for bile duct injury at cholecystectomy, where A is a cystic stump or liver bed leak and E is injury to the main duct. | E1 to E5 copy the Bismuth levels of main duct stricture.
+2 C | Classification | Todani classification | todani | The types I to V for choledochal cysts, where type I is a dilated common bile duct. | I and IV: excise with hepaticojejunostomy. III: sphincterotomy. V: Caroli disease.
+2 D | Disease | Caroli disease | caroli | Congenital saccular dilation of only the bile ducts inside the liver (type V choledochal cyst). | Stones, repeated cholangitis and cancer risk. Transplant if diffuse.
+3 S | Triad | Charcot's triad | charcot | Fever, right upper quadrant pain and jaundice. | Cholangitis: antibiotics, then ERCP drainage.
+3 S | Pentad | Reynolds' pentad | reynolds, reynold | Fever, right upper quadrant pain and jaundice, plus hypotension and confusion. | Severe cholangitis: urgent drainage.
+3 S | Sign | Murphy's sign | murphy | The patient stops breathing in when you press under the right rib margin, as the inflamed gallbladder meets your fingers. | Acute cholecystitis. The ultrasound version uses the probe.
+3 S | Sign | Courvoisier's sign | courvoisier, courvosier | A palpable, nontender gallbladder in a patient with painless jaundice. | Think cancer of the pancreatic head or distal bile duct, not stones, because stones scar the gallbladder.
+2 S | Triad | Rigler's triad | rigler | Air in the biliary tree, small bowel obstruction and a gallstone outside its normal place on imaging. | Gallstone ileus: remove the stone through the ileum. Fix the fistula later in most.
+1 D | Syndrome | Bouveret syndrome | bouveret | Gastric outlet obstruction from a gallstone that passed through a fistula and stuck in the duodenum. | Try endoscopic removal first.
+1 A | Sinuses | Rokitansky-Aschoff sinuses | rokitansky aschoff, rokitansky | Outpouchings of gallbladder mucosa into or through the muscle layer. | Seen in adenomyomatosis, which is benign.
+2 A | Line | Cantlie's line | cantlie, cantley | The plane from the gallbladder fossa to the inferior vena cava that divides the true right and left halves of the liver. | The middle hepatic vein runs in it. | liver cantlie
+2 A | Capsule | Glisson's capsule | glisson | The fibrous covering of the liver that continues inward around the portal triads. | Stretching it causes the pain of a swollen liver.
+2 A | Segments | Couinaud segments | couinaud, couinard | The eight units of the liver, each with its own portal inflow, bile drainage and venous outflow. | Segment I is the caudate, which drains straight into the vena cava.
+3 A | Opening | Foramen of Winslow | winslow | The opening into the lesser sac, behind the hepatoduodenal ligament and in front of the inferior vena cava. | A finger here with a thumb in front lets you clamp the portal triad.
+3 O | Maneuver | Pringle maneuver | pringle | Clamping the hepatoduodenal ligament to stop flow in the hepatic artery and portal vein. | If bleeding goes on, the source is the hepatic veins or the vena cava behind the liver.
+3 A | Space | Morison's pouch | morison, morrison | The hepatorenal recess: the space between the right liver and right kidney. | The lowest part of the upper abdomen lying flat, and the first place to look for blood on FAST.
+2 D | Syndrome | Budd-Chiari syndrome | budd chiari | Blockage of the hepatic veins or the vena cava above them, giving pain, ascites and a large liver. | Look for a clotting disorder. Anticoagulate, then stent, TIPS or transplant.
+3 C | Score | Child-Pugh score | child pugh, child | The cirrhosis score built from bilirubin, albumin, INR, ascites and encephalopathy. | A is 5 to 6, B is 7 to 9, C is 10 to 15 points.
+2 D | Syndrome | Fitz-Hugh-Curtis syndrome | fitz hugh curtis, fitzhugh curtis | Inflammation of the liver capsule with violin-string adhesions, from pelvic inflammatory disease. | Right upper quadrant pain in a young woman with a normal gallbladder.
+1 O | Shunt | Warren shunt | warren | A distal splenorenal shunt that drains varices through the splenic vein while keeping portal flow to the liver. | Less encephalopathy than a total shunt. Avoid with bad ascites.
+# Pancreas and spleen
+3 A | Duct | Duct of Wirsung | wirsung | The main pancreatic duct, which runs the length of the gland and drains with the bile duct at the major papilla. | It comes from the ventral bud near the papilla and the dorsal bud beyond. | pancreas wirsung
+3 A | Duct | Duct of Santorini | santorini | The accessory pancreatic duct, which drains at the minor papilla, above the major one. | It is the main drainage in pancreas divisum. | pancreas santorini
+3 O | Maneuver | Kocher maneuver | kocher | Cutting the peritoneum lateral to the second part of the duodenum, to roll the duodenum and pancreatic head toward the midline. | Exposes the vena cava, the back of the pancreatic head and the distal bile duct.
+3 O | Operation | Whipple procedure | whipple | Removal of the pancreatic head, duodenum, distal bile duct and gallbladder, then joining the pancreas, bile duct and stomach to jejunum. | Common problems: slow stomach emptying and pancreatic leak.
+3 S | Triad | Whipple's triad | whipple | Symptoms of low blood sugar, a measured low glucose, and relief when sugar is given. | Insulinoma. Confirm with a 72-hour fast.
+3 D | Syndrome | Zollinger-Ellison syndrome | zollinger ellison | Severe or unusually placed peptic ulcers with diarrhea, from a tumor that makes gastrin. | Check calcium for MEN 1. Secretin raises gastrin.
+3 A | Triangle | Passaro's triangle | passaro | The area bounded by the junction of the cystic and common ducts, the junction of the second and third parts of the duodenum, and the junction of the pancreatic neck and body. | Most gastrinomas are here, usually in the duodenal wall. | pancreas passaro
+1 D | Syndrome | Verner-Morrison syndrome | verner morrison | Watery diarrhea, low potassium and low stomach acid, from a tumor that makes vasoactive intestinal peptide. | VIPoma, usually in the tail. Give fluids and octreotide first.
+2 O | Operation | Puestow procedure | puestow, peustow, partington rochelle | A long side-to-side joining of the opened pancreatic duct to a Roux limb of jejunum, with no head resection. | For chronic pancreatitis with a duct over 6 to 7 mm.
+1 O | Operation | Frey procedure | frey | Coring out the front of the pancreatic head, combined with a long pancreaticojejunostomy. | For a wide duct with an enlarged head.
+1 O | Operation | Beger procedure | beger | Resection of the pancreatic head that keeps the duodenum, with the pancreas divided at the neck. | For an inflamed head mass in chronic pancreatitis.
+3 S | Sign | Cullen's sign | cullen | Bruising around the umbilicus, from bleeding in the retroperitoneum that tracks forward. | Hemorrhagic pancreatitis, or a ruptured ectopic pregnancy.
+3 S | Sign | Grey Turner's sign | grey turner, gray turner, turner | Bruising of the flanks from retroperitoneal bleeding. | Hemorrhagic pancreatitis.
+3 C | Criteria | Ranson's criteria | ranson, ransom | Eleven findings that predict severity in pancreatitis: five on admission and six at 48 hours. | At admission: age, white count, glucose, LDH and AST. Three or more is severe.
+2 C | Score | Balthazar score | balthazar | The CT grading of pancreatitis from A to E, by inflammation and fluid collections. | With a necrosis score added, it makes the CT severity index.
+3 S | Sign | Kehr's sign | kehr | Left shoulder pain from blood irritating the diaphragm after a splenic injury. | It travels by the phrenic nerve (C3 to C5).
+2 L | Blood smear | Howell-Jolly bodies | howell jolly | Nuclear remnants left inside red cells, which a working spleen would remove. | Expected after splenectomy. If they are missing, look for an accessory spleen.
+1 D | Syndrome | Felty syndrome | felty | Rheumatoid arthritis with a large spleen and low neutrophils. | Splenectomy only for repeated infections that medicine does not control.
+# Esophagus and diaphragm
+3 A | Triangle | Killian's triangle | killian, kilian | The weak spot in the back wall of the pharynx, between the oblique thyropharyngeus above and the horizontal cricopharyngeus below. | A Zenker diverticulum pushes out here. | pharynx killian
+3 D | Diverticulum | Zenker diverticulum | zenker | A false diverticulum of the lower pharynx, mucosa and submucosa only, above a cricopharyngeus that does not relax. | Barium first. Always cut the cricopharyngeus. | pharynx zenker
+3 D | Syndrome | Boerhaave syndrome | boerhaave, boerhave, borhaave | A full-thickness tear of the esophagus after forceful vomiting, usually on the left side just above the diaphragm. | Contrast swallow, antibiotics, then repair and drain.
+2 S | Triad | Mackler's triad | mackler | Vomiting, chest pain and air under the skin of the neck. | Esophageal rupture.
+3 D | Tear | Mallory-Weiss tear | mallory weiss | A tear through only the mucosa near the gastroesophageal junction, after retching, that causes bleeding. | Usually stops alone. If not, scope.
+3 D | Condition | Barrett esophagus | barrett | Replacement of the squamous lining of the lower esophagus by columnar lining with goblet cells. | Raises the risk of adenocarcinoma.
+2 D | Ring | Schatzki ring | schatzki, schatzky | A thin mucosal ring at the squamocolumnar junction that causes trouble with solids now and then. | Linked to a sliding hiatal hernia. Dilate and give a PPI.
+2 D | Syndrome | Plummer-Vinson syndrome | plummer vinson, paterson kelly | Trouble swallowing from an upper esophageal web, with iron deficiency anemia and a sore tongue. | Raises the risk of squamous cancer.
+3 O | Operation | Heller myotomy | heller | Cutting the muscle of the lower esophagus and upper stomach down to the mucosa, for achalasia. | 6 cm up the esophagus and 2 to 3 cm onto the stomach, with a partial wrap.
+3 O | Operation | Nissen fundoplication | nissen | A full 360 degree wrap of the gastric fundus around the lower esophagus. | For reflux with normal motility.
+2 O | Operation | Toupet fundoplication | toupet, toupe | A partial wrap of the fundus behind the esophagus, about 270 degrees. | For weak motility, since it causes less trouble swallowing.
+2 O | Operation | Dor fundoplication | dor | A partial wrap of the fundus in front of the esophagus, about 180 degrees. | Often covers a myotomy.
+2 O | Operation | Collis gastroplasty | collis | Lengthening a short esophagus by making a tube from the upper stomach along the lesser curve. | Used when 2 to 3 cm of esophagus cannot be brought into the abdomen.
+3 O | Operation | Ivor Lewis esophagectomy | ivor lewis, lewis | Esophagectomy through the abdomen and right chest, with the join made inside the chest. | A leak here causes mediastinitis.
+2 O | Operation | McKeown esophagectomy | mckeown, mckewon | Three-incision esophagectomy through the right chest, abdomen and neck, with the join made in the neck. | Leaks more often, but leaks are easier to treat.
+2 C | Classification | Siewert classification | siewert | The types I to III for cancers of the gastroesophageal junction, by distance of the center from the junction. | I and II are treated as esophageal, III as gastric.
+2 A | Angle | Angle of His | his | The sharp angle between the left side of the esophagus and the gastric fundus. | It helps prevent reflux, and is where the stapler ends in a sleeve gastrectomy. | stomach his
+3 H | Hernia | Bochdalek hernia | bochdalek, bockdalek | A congenital hernia through the back and side of the diaphragm, usually on the left. | The common newborn type. Treat the lungs first, then repair. | diaphragm bochdalek
+3 H | Hernia | Morgagni hernia | morgagni | A congenital hernia through the front of the diaphragm just behind the sternum, usually on the right. | Often found later in life. Repair when found. | diaphragm morgagni
+1 D | Ulcers | Cameron lesions | cameron | Linear erosions on the stomach folds where a large hiatal hernia crosses the diaphragm. | A hidden cause of iron deficiency anemia.
+# Stomach and duodenum
+3 A | Ligament | Ligament of Treitz | treitz, trietz | The band from the right crus of the diaphragm that holds up the bowel where the duodenum becomes the jejunum. | It divides upper from lower GI bleeding. In malrotation, the junction is not left of the spine. | pancreas treitz
+3 A | Nerve | Nerve of Latarjet | latarjet, laterjet | The branch of the vagus along the lesser curve of the stomach that supplies the antrum and pylorus. | Preserve it in a highly selective vagotomy, so no pyloroplasty is needed. | stomach latarjet
+3 A | Nerve | Criminal nerve of Grassi | grassi | The first branch of the posterior (right) vagus, which passes behind the esophagus to the gastric fundus. | If it is missed at vagotomy, ulcers come back. | stomach grassi
+3 D | Ulcer | Curling ulcer | curling | An acute stress ulcer of the duodenum after a severe burn. | Low blood flow to the mucosa. Give acid suppression.
+3 D | Ulcer | Cushing ulcer | cushing | An acute ulcer of the stomach, duodenum or esophagus after a brain injury or raised intracranial pressure. | High vagal tone makes extra acid.
+3 D | Lesion | Dieulafoy lesion | dieulafoy, dieulafoi, deulafoy | An abnormally large artery in the submucosa that bleeds through a tiny defect with no ulcer around it, usually high on the lesser curve. | Endoscopic clip or band. | stomach dieulafoy
+3 O | Repair | Graham patch | graham | Closing a perforated duodenal ulcer with a piece of omentum sutured over the hole. | Then PPI and H. pylori treatment.
+3 O | Operation | Billroth I | billroth 1, billroth i, billroth one | Distal gastrectomy with the stomach joined end to end to the duodenum. | Keeps the normal path, but needs a tension-free reach.
+3 O | Operation | Billroth II | billroth 2, billroth ii, billroth two | Distal gastrectomy with the stomach joined to the side of a loop of jejunum, and the duodenal stump closed. | Watch for afferent loop syndrome, bile reflux and stump blowout.
+2 H | Hernia | Petersen's hernia | petersen, peterson | An internal hernia after gastric bypass, through the space between the Roux limb mesentery and the transverse mesocolon. | CT shows a mesenteric swirl. Explore early.
+3 C | Classification | Forrest classification | forrest, forest | The endoscopic grading of bleeding ulcers, from spurting to clean base. | Ia spurting, Ib oozing, IIa visible vessel, IIb clot, IIc flat spot, III clean. Treat Ia to IIa.
+2 C | Classification | Johnson classification | johnson | The types I to V for gastric ulcers, by place and link to acid. | Types II and III come with high acid. V is from NSAIDs.
+2 C | Classification | Lauren classification | lauren | The split of gastric cancer into intestinal and diffuse types. | Diffuse spreads under the mucosa, has signet ring cells and links to CDH1.
+3 M | Node | Virchow's node | virchow, troisier | An enlarged left supraclavicular lymph node from an abdominal cancer. | It sits where the thoracic duct enters. Usually stomach cancer, and means stage IV.
+3 M | Nodule | Sister Mary Joseph nodule | sister mary joseph, mary joseph | A hard metastatic nodule at the umbilicus. | Stomach, colon, pancreas or ovary. | belly smj
+2 M | Tumor | Krukenberg tumor | krukenberg | Metastasis to the ovary with signet ring cells, usually from the stomach. | Often on both sides.
+2 M | Shelf | Blumer's shelf | blumer, bloomer | A hard ridge felt in front on rectal exam, from tumor deposits in the lowest pelvic peritoneum. | Drop metastases, stage IV. | pelvis blumer
+2 M | Node | Irish node | irish | An enlarged left axillary node from gastric cancer. | Metastatic disease.
+2 S | Triad | Borchardt's triad | borchardt | Sudden upper abdominal pain, retching without vomit, and a nasogastric tube that will not pass. | Gastric volvulus: decompress and operate.
+1 D | Disease | Menetrier disease | menetrier | Giant gastric folds with protein loss and low acid. | Try cetuximab. Gastrectomy if severe.
+1 A | Glands | Brunner's glands | brunner, bruner | Submucosal glands of the first part of the duodenum that secrete alkaline mucus. | They protect against stomach acid.
+2 O | Repair | Heineke-Mikulicz | heineke mikulicz, heineke, mikulicz | Cutting the pylorus or a stricture lengthwise and closing it crosswise to widen it. | Used for pyloroplasty, and for Crohn strictures under 10 cm.
+1 O | Repair | Finney strictureplasty | finney | Folding a stricture into a U and joining the two limbs side to side. | For Crohn strictures of 10 to 25 cm.
+# Small bowel and colon
+3 D | Diverticulum | Meckel's diverticulum | meckel, meckels | A true diverticulum on the border of the ileum away from the mesentery, left over from the vitelline duct. | Within 2 feet of the ileocecal valve. Children bleed; adults obstruct.
+3 A | Point | Griffiths' point | griffith, griffiths | The watershed at the splenic flexure, where the superior and inferior mesenteric supplies meet. | The most common site of ischemic colitis. | colon griffith
+3 A | Point | Sudeck's point | sudeck, sudek | The watershed at the rectosigmoid, where the last sigmoid branch meets the superior rectal artery. | At risk after the inferior mesenteric artery is tied. | colon sudeck
+3 A | Artery | Marginal artery of Drummond | drummond | The artery that runs along the inner border of the whole colon, linking branches of the superior and inferior mesenteric arteries. | It keeps the left colon alive when the inferior mesenteric artery is tied. | colon drummond
+2 A | Artery | Arc of Riolan | riolan, riolin | The short, twisting artery near the root of the mesentery that links the middle colic and left colic arteries directly. | If it is large, suspect a blocked mesenteric artery. Do not divide it. | colon riolan
+3 A | Line | White line of Toldt | toldt, todt | The line lateral to the ascending and descending colon where the peritoneum of the colon meets that of the side wall. | Cut along it to mobilize the colon without bleeding. | colon toldt
+2 A | Fascia | Gerota's fascia | gerota | The fibrous layer around the kidney, adrenal and the fat next to them. | Removed whole in a radical nephrectomy. In colectomy, stay in front of it.
+3 A | Point | McBurney's point | mcburney, mcburneys, macburney | The spot one third of the way from the right anterior superior iliac spine to the umbilicus. | Greatest tenderness in appendicitis. | belly mcburney
+3 S | Sign | Rovsing's sign | rovsing, rosving | Pressing the left lower quadrant causes pain in the right lower quadrant. | Appendicitis.
+2 S | Sign | Blumberg's sign | blumberg | Pain that is worse when you let go of the abdomen than when you press. | Rebound tenderness, meaning peritonitis.
+1 S | Sign | Dunphy's sign | dunphy | Pain in the right lower quadrant made worse by coughing. | Peritoneal irritation in appendicitis.
+2 S | Sign | Rigler's sign | rigler | Both sides of the bowel wall are visible on a plain film taken lying flat. | Free air in the abdomen.
+3 D | Syndrome | Ogilvie syndrome | ogilvie, olgivie | A very dilated colon with no mechanical blockage, in a sick or recently operated patient. | Correct electrolytes and stop opioids. Neostigmine at 12 cm or after 48 to 72 hours.
+3 C | Classification | Hinchey classification | hinchey | The stages of perforated diverticulitis: I pericolic abscess, II pelvic abscess, III pus, IV stool. | II gets a drain. III and IV get surgery.
+3 O | Operation | Hartmann's procedure | hartmann, hartman | Resection of the sigmoid with an end colostomy and a closed rectal stump. | For the unstable patient with perforated diverticulitis.
+3 D | Syndrome | Lynch syndrome | lynch | Inherited loss of DNA mismatch repair, with early right colon cancer and endometrial cancer. | MLH1, MSH2, MSH6, PMS2. Colonoscopy from 20 to 25.
+3 D | Syndrome | Peutz-Jeghers syndrome | peutz jeghers, peutz jegher | Hamartomas of the bowel with dark spots on the lips and mouth. | STK11 gene. Intussusception, and cancer of bowel, breast and pancreas.
+3 D | Syndrome | Gardner syndrome | gardner, gardener | Familial polyposis with osteomas, epidermoid cysts and desmoid tumors. | APC gene. Desmoids are a leading cause of death after colectomy.
+2 D | Syndrome | Turcot syndrome | turcot | Colon polyposis or cancer with a brain tumor. | APC gives medulloblastoma. Mismatch repair gives glioblastoma.
+3 D | Disease | Crohn disease | crohn, chrons, chron | Inflammation through the full bowel wall anywhere from mouth to anus, with skip areas and granulomas. | Strictures and fistulas. Surgery does not cure it.
+2 A | Patches | Peyer's patches | peyer, payer | Collections of lymphoid tissue in the wall of the ileum. | They can swell and start an intussusception in a child.
+1 A | Nerve network | Meissner's plexus | meissner, meisner | The nerve network in the submucosa of the bowel, which controls secretion. | Missing in Hirschsprung disease, so biopsy must include submucosa.
+1 A | Nerve network | Auerbach's plexus | auerbach | The nerve network between the circular and longitudinal muscle of the bowel, which controls movement. | Lost in achalasia.
+1 C | Classification | Haggitt classification | haggitt, hagitt | The levels 0 to 4 of invasion for cancer in a polyp with a stalk. | Level 4 reaches the submucosa of the bowel wall and usually needs colectomy.
+1 C | Criteria | Truelove and Witts criteria | truelove witts, truelove | The grading of ulcerative colitis severity by stools per day, blood, fever, pulse, hemoglobin and ESR. | Severe: 6 or more bloody stools plus one systemic sign.
+2 D | Syndrome | Wilkie syndrome | wilkie | Compression of the third part of the duodenum between the aorta and superior mesenteric artery. | Also called SMA syndrome. After fast weight loss. Feed first; duodenojejunostomy if that fails.
+2 D | Syndrome | Dunbar syndrome | dunbar | Compression of the celiac artery by the median arcuate ligament, with pain after meals and weight loss. | Worse on breathing out. Release the ligament.
+# Anorectal and pelvis
+3 A | Fascia | Denonvilliers' fascia | denonvilliers, denonviller, denonvillier | The layer between the front of the rectum and the prostate and seminal vesicles (or the vagina). | The front plane in total mesorectal excision. Nerves for erection run at its sides. | pelvis denon
+3 A | Fascia | Waldeyer's fascia | waldeyer | The rectosacral fascia, which runs from the sacrum at about S4 to the back of the lower rectum. | Cut it sharply. Blunt dissection tears presacral veins. | pelvis waldeyer
+2 A | Valves | Valves of Houston | houston | The three crescent-shaped folds inside the rectum. | The middle one, on the right, is near the peritoneal reflection. | anus houston
+2 A | Columns | Columns of Morgagni | morgagni | The vertical mucosal folds just above the dentate line, with the anal crypts between their lower ends. | Infected crypt glands start abscesses and fistulas. | anus morgagni
+2 A | Canal | Alcock's canal | alcock | The tunnel in the fascia of obturator internus, on the side wall of the ischioanal fossa, that carries the pudendal nerve and internal pudendal vessels. | A pudendal nerve block is given near where the nerve enters it. | anus alcock
+3 A | Rule | Goodsall's rule | goodsall, goodsal | Anal fistulas opening in front run straight to the canal, while those opening behind curve to the posterior midline. | Exception: front openings over 3 cm out may curve to the back. | goodsall rule
+2 C | Classification | Parks classification | parks, park | The four types of anal fistula: intersphincteric, transsphincteric, suprasphincteric and extrasphincteric. | Intersphincteric is the most common.
+3 O | Protocol | Nigro protocol | nigro | Fluorouracil, mitomycin and radiation for squamous cancer of the anal canal. | Avoids a permanent colostomy in most.
+3 O | Operation | Miles operation | miles | Removal of the rectum and anus through the abdomen and perineum, with a permanent colostomy. | For cancer involving the sphincter, or anal cancer that chemoradiation did not cure.
+2 O | Operation | Altemeier procedure | altemeier, altemeyer | Removal of a full-thickness rectal prolapse through the perineum, with a join at the anus. | For frail patients. It recurs more than rectopexy.
+2 O | Operation | Delorme procedure | delorme | Stripping only the mucosa from a rectal prolapse through the perineum, then folding the muscle. | For a short prolapse in a frail patient.
+1 O | Operation | Ferguson hemorrhoidectomy | ferguson | Hemorrhoidectomy with the wounds closed. | The open version is Milligan-Morgan.
+3 D | Infection | Fournier gangrene | fournier, fornier | Necrotizing infection of the perineum and genitals. | Broad antibiotics and wide debridement now. The testes are usually spared.
+2 D | Disease | Bowen disease | bowen | Squamous cell carcinoma in situ of the skin, seen as a slow, scaly red plaque. | On perianal skin it is a high-grade lesion linked to HPV.
+1 D | Tumor | Buschke-Lowenstein tumor | buschke lowenstein, buschke | A giant anogenital wart that invades locally but rarely spreads. | HPV 6 and 11. Wide excision.
+2 A | Space | Space of Retzius | retzius | The space between the pubic bone and the front of the bladder. | Entered in laparoscopic TEP hernia repair and prostate surgery. | pelvis retzius
+1 A | Space | Space of Bogros | bogros | The preperitoneal space behind the inguinal ligament, lateral to the space in front of the bladder. | Holds the external iliac vessels. Opened for mesh in TEP and TAPP.
+1 A | Veins | Batson's plexus | batson | The valveless veins around the spine that link pelvic and chest veins to the vertebrae. | How breast, prostate and rectal cancers reach the spine.
+# Hernia and abdominal wall
+3 A | Triangle | Hesselbach's triangle | hesselbach, hasselbach | The area bounded by the lateral edge of the rectus medially, the inferior epigastric vessels laterally, and the inguinal ligament below. | Direct hernias come through it. Indirect ones start lateral to the vessels. | groin hesselbach
+3 A | Ligament | Poupart's ligament | poupart | The inguinal ligament: the rolled lower edge of the external oblique aponeurosis, from the anterior superior iliac spine to the pubic tubercle. | Groin hernias above it are inguinal, and below it are femoral. | groin poupart
+3 A | Ligament | Cooper's ligament | cooper, coopers | The pectineal ligament: the strong band on the back and top of the superior pubic ramus. | Holds the stitches in a McVay repair and the mesh in laparoscopic repair. | groin cooper
+2 A | Ligament | Gimbernat's ligament | gimbernat, gimbernaut | The lacunar ligament: the crescent that fills the corner between the inguinal ligament and pubic ramus, forming the medial edge of the femoral ring. | Can be cut to free a stuck femoral hernia. Watch for an aberrant obturator artery. | groin gimbernat
+3 A | Node | Cloquet's node | cloquet, rosenmuller | The highest deep inguinal lymph node, in the femoral canal just medial to the femoral vein. | It marks the step from groin to pelvic nodes in melanoma. | groin cloquet
+3 H | Hernia | Spigelian hernia | spigelian, spigel, spieghel | A hernia through the aponeurosis at the lateral edge of the rectus, usually at or below the arcuate line. | Hidden under the external oblique, with a narrow neck. Always repair. | belly spigel
+3 H | Hernia | Richter's hernia | richter, richters | A hernia that traps only one side of the bowel wall. | The bowel can die with no obstruction.
+3 H | Hernia | Littre's hernia | littre, littres | A hernia that contains a Meckel's diverticulum. | Resect the diverticulum and repair.
+3 H | Hernia | Amyand's hernia | amyand | An inguinal hernia that contains the appendix. | Remove the appendix only if inflamed, and then avoid mesh.
+2 H | Hernia | De Garengeot hernia | garengeot, degarengeot | A femoral hernia that contains the appendix. | Appendectomy and tissue repair.
+1 H | Hernia | Maydl's hernia | maydl | A hernia with two loops of bowel in the sac, where the loop between them inside the abdomen loses its blood supply. | Always check the bowel inside the abdomen too.
+2 H | Hernia | Petit's hernia | petit | A lumbar hernia through the lower triangle, bounded by latissimus dorsi, external oblique and the iliac crest. | The lower lumbar triangle. | back petit
+2 H | Hernia | Grynfeltt's hernia | grynfeltt, grynfelt, grynfeld | A lumbar hernia through the upper triangle, bounded by the 12th rib, the back muscles and internal oblique. | The upper triangle, the more common site. | back grynfeltt
+3 S | Sign | Howship-Romberg sign | howship romberg, romberg howship | Pain down the inner thigh with hip extension or inward rotation, from pressure on the obturator nerve. | Obturator hernia, typically in a thin older woman with obstruction.
+2 A | Line | Arcuate line of Douglas | douglas | The level below the umbilicus where the posterior rectus sheath ends, and all layers pass in front of the rectus. | Below it, only transversalis fascia and peritoneum lie behind the muscle. | belly douglas
+1 A | Fascia | Scarpa's fascia | scarpa | The deep membranous layer of the superficial fascia of the lower abdominal wall. | It continues as Colles' fascia in the perineum. Camper's is the fatty layer above it.
+2 A | Opening | Fruchaud's myopectineal orifice | fruchaud | The single weak area of the groin, bounded by rectus, iliopsoas, the arching muscles above and Cooper's ligament below, where all groin hernias arise. | Laparoscopic mesh must cover all of it.
+3 O | Repair | Lichtenstein repair | lichtenstein, lichenstein | Open, tension-free inguinal hernia repair with flat mesh on the floor of the canal, in front of the transversalis fascia. | Sewn to the inguinal ligament. Chronic pain is the main late problem.
+2 O | Repair | Bassini repair | bassini, basini | Tissue repair that sews the conjoint tendon to the inguinal ligament. | Under tension, so it recurs more.
+3 O | Repair | McVay repair | mcvay, mcveigh | Tissue repair that sews the conjoint tendon to the pectineal ligament, with a relaxing incision. | The classic repair that also closes a femoral hernia.
+2 O | Repair | Shouldice repair | shouldice | Tissue repair that closes the inguinal floor in four overlapping layers of running suture. | The lowest recurrence of the repairs without mesh.
+1 C | Classification | Nyhus classification | nyhus | The types I to IV for groin hernias, by the internal ring and posterior wall. | IIIa direct, IIIb large indirect, IIIc femoral, IV recurrent.
+2 O | Repair | Rives-Stoppa repair | rives stoppa, rives, stoppa | Ventral hernia repair with mesh behind the rectus muscle and in front of the posterior sheath. | Low recurrence, with mesh away from the bowel.
+# Breast and skin
+3 A | Ligaments | Cooper's ligaments | cooper, coopers | The fibrous bands that run through the breast from the deep fascia to the skin. | Cancer pulling on them dimples the skin. | breast cooper
+3 A | Nodes | Rotter's nodes | rotter, roter | The lymph nodes between the pectoralis major and pectoralis minor. | Interpectoral nodes. Remove them only if involved. | breast rotter
+3 A | Nerve | Long thoracic nerve of Bell | bell | The nerve from C5 to C7 that runs down the chest wall on serratus anterior. | Injury in axillary dissection gives a winged scapula.
+1 A | Glands | Montgomery glands | montgomery | The raised sebaceous glands on the areola that lubricate the nipple. | Normal. They enlarge in pregnancy. | breast montgomery
+3 D | Disease | Paget disease of the breast | paget, pagets | A scaly, eczema-like rash of the nipple caused by cancer cells in the skin. | Punch biopsy. Most have DCIS or invasive cancer beneath.
+3 D | Disease | Mondor disease | mondor | A tender cord on the breast or chest wall from a clot in a superficial vein. | Harmless. Treat with NSAIDs, and image to exclude cancer.
+2 D | Syndrome | Poland syndrome | poland | Absence of part of the pectoralis major from birth, with a small breast and hand defects on the same side. | Webbed or short fingers.
+2 D | Syndrome | Stewart-Treves syndrome | stewart treves | Angiosarcoma in an arm with long-standing lymphedema after breast cancer surgery. | Purple nodules about 10 years later.
+2 D | Syndrome | Li-Fraumeni syndrome | li fraumeni | Inherited TP53 mutation with sarcoma, breast, brain, leukemia and adrenal cancers. | Avoid radiation if possible.
+2 D | Syndrome | Cowden syndrome | cowden | Inherited PTEN mutation with hamartomas, and cancers of breast, thyroid and endometrium. | Large head and skin papules on the face.
+2 O | Operation | Halsted mastectomy | halsted, halstead | Radical mastectomy: removal of the breast, both pectoral muscles and all three levels of axillary nodes. | Now rare. The modified version keeps the pectoralis major.
+3 C | Depth | Breslow depth | breslow | Melanoma thickness in millimeters, from the granular layer to the deepest tumor cell. | The best guide to outcome in the primary, and it sets the margin.
+2 C | Level | Clark level | clark | Melanoma invasion described by skin layer, from I to V. | Mostly replaced by thickness in millimeters.
+3 D | Ulcer | Marjolin ulcer | marjolin, marjolins | A squamous cell cancer arising in an old burn scar or chronic wound. | Biopsy the edge. It is aggressive and spreads to nodes.
+3 O | Surgery | Mohs surgery | mohs, moh, moe | Removing skin cancer in stages while checking the whole margin under the microscope each time. | For the face and other places where skin must be saved.
+2 D | Cancer | Merkel cell carcinoma | merkel | An aggressive neuroendocrine skin cancer in older adults: a fast-growing, painless red or purple nodule. | Polyomavirus. Wide excision, sentinel node biopsy and radiation.
+2 D | Syndrome | Gorlin syndrome | gorlin | Many basal cell cancers at a young age, with jaw cysts and pits on the palms. | PTCH1 gene. Avoid radiation.
+1 A | Lines | Langer's lines | langer | The natural tension lines of the skin. | Cuts along them scar less.
+# Endocrine and neck
+3 A | Ligament | Ligament of Berry | berry, gruber | The dense band that fixes the back of the thyroid to the cricoid and upper trachea. | The recurrent nerve is most often injured here. | thyroid berry
+3 A | Tubercle | Tubercle of Zuckerkandl | zuckerkandl, zuckerkandel | The bump on the back and side of the thyroid lobe that points to the recurrent laryngeal nerve. | The nerve usually runs just deep and medial to it. | thyroid zuck
+2 A | Nerve | Nerve of Amelita Galli-Curci | galli curci, galli, amelita | The external branch of the superior laryngeal nerve, which runs near the upper thyroid vessels to the cricothyroid muscle. | Injury loses high pitch and a strong voice. Tie the vessels close to the gland. | thyroid galli
+2 A | Organ | Organ of Zuckerkandl | zuckerkandl, zuckerkandel | The chromaffin tissue beside the aorta near the origin of the inferior mesenteric artery. | The most common site of a pheochromocytoma outside the adrenal in the abdomen. | vessels zuckorgan
+3 D | Disease | Graves disease | graves, grave, basedow | Hyperthyroidism from antibodies that stimulate the TSH receptor, with bulging eyes and a diffuse goiter. | Block the thyroid before surgery. Iodine can worsen the eyes.
+3 D | Thyroiditis | Hashimoto thyroiditis | hashimoto | Autoimmune hypothyroidism with anti-TPO antibodies, lymphocytes and germinal centers in the gland. | Raises the risk of thyroid lymphoma.
+2 D | Thyroiditis | De Quervain thyroiditis | quervain, dequervain | A painful, tender thyroid after a viral illness, with granulomas and a high ESR. | NSAIDs, then steroids. No surgery.
+2 D | Thyroiditis | Riedel thyroiditis | riedel, reidel | A rock-hard, painless thyroid replaced by scar that spreads into nearby tissue. | IgG4-related. Steroids or tamoxifen; divide the isthmus if the airway is tight.
+2 D | Cells | Hurthle cells | hurthle, hurthel, askanazy | Large pink thyroid cells packed with mitochondria (oncocytic cells). | A carcinoma of these takes up iodine poorly and spreads to nodes more than follicular cancer.
+2 P | Effect | Wolff-Chaikoff effect | wolff chaikoff, wolf chaikoff | A large iodine load temporarily shuts down thyroid hormone production. | Why iodine drops are given before thyroid surgery.
+2 P | Effect | Jod-Basedow effect | jod basedow | Hyperthyroidism brought on by an iodine load, such as contrast, in a patient with a nodular goiter. | The opposite of iodine shutting down the gland.
+2 D | Disease | Plummer disease | plummer | Hyperthyroidism from a toxic multinodular goiter. | No eye disease. Surgery or iodine.
+3 S | Sign | Chvostek's sign | chvostek, chvosteks, chovstek, chvostec | Tapping the facial nerve in front of the ear makes the face twitch. | Low calcium.
+3 S | Sign | Trousseau's sign | trousseau, trouseau | A blood pressure cuff left inflated on the arm causes spasm of the hand. | Low calcium. The same name is used for clots that move from vein to vein in cancer.
+1 S | Sign | Pemberton's sign | pemberton | Raising both arms causes facial flushing, swelling or trouble breathing. | A goiter extending behind the sternum.
+3 D | Syndrome | Conn syndrome | conn, conns | High blood pressure and low potassium from an adrenal adenoma that makes aldosterone. | High aldosterone to renin ratio, then vein sampling.
+3 D | Disease | Cushing disease | cushing, cushings | High cortisol caused specifically by a pituitary tumor that makes ACTH. | High ACTH that falls with high-dose dexamethasone. Transsphenoidal surgery.
+3 D | Disease | Addison disease | addison, addisons | Primary adrenal failure with low pressure, low sodium, high potassium and dark skin. | Hydrocortisone and fludrocortisone.
+2 D | Syndrome | Nelson syndrome | nelson | An enlarging pituitary tumor with dark skin after both adrenals are removed. | Loss of cortisol feedback.
+2 D | Syndrome | Waterhouse-Friderichsen syndrome | waterhouse friderichsen, waterhouse | Bleeding into both adrenals with shock, from overwhelming infection, classically meningococcus. | Hydrocortisone and antibiotics.
+2 D | Syndrome | Wermer syndrome | wermer | Inherited tumors of the parathyroids, pancreas and pituitary. | MEN 1. Hyperparathyroidism usually comes first.
+2 D | Syndrome | Sipple syndrome | sipple | Inherited medullary thyroid cancer, pheochromocytoma and parathyroid hyperplasia. | MEN 2A, from RET. Remove the pheochromocytoma first.
+2 D | Syndrome | Horner syndrome | horner, horners | A small pupil, drooping lid and no sweating on one side of the face. | Loss of sympathetic supply, as from an apical lung cancer or neck injury.
+1 D | Syndrome | Frey syndrome | frey | Sweating and flushing of the cheek while eating, after parotid surgery. | Nerves to saliva glands regrow into sweat glands. Botulinum toxin helps.
+1 D | Tumor | Warthin tumor | warthin | A benign parotid tumor in older smokers, sometimes on both sides. | The second most common benign parotid tumor.
+# Trauma, critical care and blood
+3 S | Triad | Beck's triad | beck, becks | Low blood pressure, distended neck veins and muffled heart sounds. | Cardiac tamponade: operate.
+3 S | Triad | Cushing's triad | cushing, cushings | High blood pressure, slow heart rate and irregular breathing. | Rising intracranial pressure with herniation near.
+2 S | Sign | Kussmaul's sign | kussmaul | Neck veins that rise when the patient breathes in. | Constrictive pericarditis or right heart failure.
+2 S | Sign | Battle's sign | battle | Bruising over the mastoid, behind the ear. | Basilar skull fracture. No nasal tubes.
+2 S | Sign | Hamman's sign | hamman, hammon | A crunching sound in time with the heartbeat. | Air in the mediastinum, as after esophageal perforation.
+3 O | Maneuver | Mattox maneuver | mattox | Rolling the left colon, spleen, pancreatic tail and left kidney to the midline to expose the aorta. | Left medial visceral rotation, for zone I bleeding above the mesocolon.
+3 O | Maneuver | Cattell-Braasch maneuver | cattell braasch, cattell, catell | Rolling the right colon and root of the small bowel mesentery up and to the left to expose the vena cava. | Right medial visceral rotation, done with mobilization of the duodenum.
+3 P | Triad | Virchow's triad | virchow | Slow blood flow, vessel wall injury and a tendency to clot. | The causes of venous thrombosis.
+2 C | Classification | Le Fort fractures | le fort, lefort | The three patterns of midface fracture: I palate, II pyramid through the nose, III whole face off the skull. | II and III: no nasal tubes.
+1 P | Principle | Monro-Kellie doctrine | monro kellie, monroe kellie | The skull is a fixed box, so more brain, blood or fluid means less of the others or higher pressure. | Why small extra volume can raise pressure fast once reserve is gone.
+2 D | Syndrome | Brown-Sequard syndrome | brown sequard | Loss of strength and position sense on the injured side, with loss of pain and temperature on the other. | Half of the spinal cord is cut. The best recovery of the incomplete injuries.
+2 D | Contracture | Volkmann contracture | volkmann, volkman | Permanent flexion of the hand and wrist after forearm compartment syndrome. | Classic after a supracondylar fracture in a child.
+2 O | Tube | Sengstaken-Blakemore tube | sengstaken blakemore, blakemore | A tube with gastric and esophageal balloons that presses on bleeding varices. | A short bridge to TIPS. Intubate first.
+2 O | Technique | Seldinger technique | seldinger | Placing a catheter over a wire that was passed through a needle in the vessel. | Never let go of the wire.
+3 L | Disease | Von Willebrand disease | willebrand | The most common inherited bleeding disorder, with long bleeding time and a normal platelet count. | Desmopressin for type 1. Concentrate for type 3.
+1 L | Disease | Bernard-Soulier syndrome | bernard soulier | Large platelets that cannot stick to vessel walls, from missing GP Ib. | Give platelets.
+1 L | Disease | Glanzmann thrombasthenia | glanzmann | Platelets that cannot clump together, from missing GP IIb/IIIa. | Give platelets.
+# Vascular
+3 D | Syndrome | Leriche syndrome | leriche | Buttock claudication, impotence and absent femoral pulses. | Blockage at the end of the aorta. Aortobifemoral bypass. | vessels leriche
+3 D | Syndrome | May-Thurner syndrome | may thurner | Left leg clot or swelling because the right common iliac artery presses the left common iliac vein against the spine. | Remove the clot and stent the vein. | vessels may
+3 D | Syndrome | Paget-Schroetter syndrome | paget schroetter, paget schrotter | Clot of the subclavian or axillary vein after heavy arm use. | Venous thoracic outlet syndrome. Lysis, then first rib resection.
+3 D | Disease | Buerger disease | buerger, burger, berger | Inflammation and clot of small and medium arteries of the hands and feet in young smokers. | Corkscrew collaterals. Stop all tobacco.
+2 D | Arteritis | Takayasu arteritis | takayasu, takayashu | Inflammation of the aorta and its large branches in young women, with weak arm pulses. | Steroids first. Operate only when quiet.
+2 D | Phenomenon | Raynaud phenomenon | raynaud, reynaud | Fingers that turn white, blue, then red with cold or stress. | Keep warm. Calcium channel blocker.
+2 A | Artery | Artery of Adamkiewicz | adamkiewicz, adamkiewitz | The largest feeder to the front of the lower spinal cord, usually from the left between T8 and L2. | Loss during aortic repair causes paraplegia.
+2 A | Canal | Hunter's canal | hunter, hunters | The adductor canal in the middle of the thigh, holding the superficial femoral artery, femoral vein and saphenous nerve. | The most common site of femoral artery blockage.
+2 C | Classification | Crawford classification | crawford | The types I to IV for thoracoabdominal aortic aneurysms, by extent. | Type II, the most extensive, has the highest paraplegia risk.
+2 C | Classification | DeBakey classification | debakey | The types I to III for aortic dissection: I both ascending and descending, II ascending only, III descending only. | The Stanford system calls I and II type A.
+3 C | Classification | Rutherford classification | rutherford | The stages of acute limb ischemia: I viable, IIa and IIb threatened, III irreversible. | IIb has weakness and needs flow back at once.
+2 O | Catheter | Fogarty catheter | fogarty, fogerty | A balloon catheter passed beyond a clot, inflated and pulled back to remove it. | Overinflation damages the lining.
+2 O | Test | Allen test | allen | Pressing both wrist arteries, then releasing one, to see if the hand fills. | Checks the ulnar supply before using the radial artery.
+# Chest and pediatric
+3 C | Criteria | Light's criteria | light, lights | Pleural to serum protein over 0.5, LDH ratio over 0.6, or pleural LDH over two thirds of the upper normal. | Any one means exudate.
+2 D | Tumor | Pancoast tumor | pancoast | A lung cancer at the apex that invades the lower brachial plexus and sympathetic chain. | Arm pain and a small pupil. Chemoradiation, then resection.
+2 D | Syndrome | Lambert-Eaton syndrome | lambert eaton, eaton lambert | Weakness of the thighs and hips that improves with use, seen with small cell lung cancer. | Antibodies to calcium channels.
+2 O | Repair | Nuss procedure | nuss | Placing a curved metal bar behind the sternum to correct a sunken chest. | The open version, which removes cartilage, is the Ravitch.
+3 O | Operation | Ladd procedure | ladd, ladds | Untwisting the bowel, dividing bands over the duodenum, widening the mesentery and removing the appendix. | For malrotation. Untwist counterclockwise.
+3 D | Disease | Hirschsprung disease | hirschsprung, hirschprung, hirshprung | Absent ganglion cells in the distal bowel of a newborn who does not pass meconium. | Suction rectal biopsy, then a pull-through.
+3 O | Operation | Kasai procedure | kasai | Joining a Roux limb of jejunum to the scarred plate at the liver hilum, for biliary atresia. | Best before 60 days of age.
+3 D | Tumor | Wilms tumor | wilms, wilm | The most common kidney cancer of childhood: a smooth flank mass in a well child of about 3. | Usually does not cross the midline. Do not rupture it.
+2 D | Syndrome | Beckwith-Wiedemann syndrome | beckwith wiedemann, beckwith | A large newborn with a big tongue, omphalocele and low glucose. | Screen for Wilms tumor and hepatoblastoma.

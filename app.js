@@ -5,8 +5,9 @@ import score from './tools/score.js';
 import conditions from './tools/conditions.js';
 import nextStep from './tools/next-step.js';
 import numbers from './tools/numbers.js';
+import eponymous from './tools/eponymous.js';
 
-const tools = [absite, score, conditions, nextStep, numbers];
+const tools = [absite, score, conditions, nextStep, numbers, eponymous];
 
 const nav = document.getElementById('nav');
 const main = document.getElementById('main');

@@ -189,6 +189,19 @@ summary::after { content: ""; flex: none; width: 8px; height: 8px; margin-right:
 .compare thead th { border-top: 0; padding-block: 4px; font-size: 14px; color: var(--soft); }
 .compare .now { background: var(--mint); }
 .compare .now :is(th, td) { font-weight: 600; color: var(--green); }
+.picture { margin: 16px 0 0; }
+.picture svg { display: block; width: 100%; max-width: 480px; height: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--white); }
+.picture text { fill: var(--ink); stroke: var(--white); stroke-width: 3px; paint-order: stroke; font-size: 12.5px; font-weight: 500; }
+.type { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; margin-top: 20px; }
+.type input { min-height: 52px; padding: 0 16px; border: 1px solid var(--soft); border-radius: 8px; background: var(--white); color: var(--ink); font: inherit; font-size: 17px; }
+.type .quiet { grid-column: 1 / -1; }
+.verdict + [role=status] { scroll-margin-bottom: 96px; }
+.verdict { display: grid; gap: 8px; margin-top: 20px; }
+.verdict p { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; padding: 10px 16px; border: 1px solid var(--green); border-radius: 8px; background: var(--mint); color: var(--green); overflow-wrap: anywhere; }
+.verdict .wrong { border-color: var(--red); background: var(--blush); color: var(--red); }
+.verdict strong { font-size: 18px; font-weight: 600; }
+.verdict em { flex: none; font-style: normal; font-size: 14px; }
+.verdict .quiet { justify-self: start; }
 .label { margin-bottom: 4px; color: var(--soft); }
 .quick .pairs { grid-template-columns: 1fr 1fr; }
 .pairs button { min-height: 68px; font-weight: 500; }
