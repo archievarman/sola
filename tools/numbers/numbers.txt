@@ -85,6 +85,7 @@
 2 T | Length of endocrine therapy for breast cancer | 6 months; 1 year; 2 years; *5 to 10 years | Tamoxifen before menopause, aromatase inhibitor after. | Drug treatment by breast cancer type 1
 2 N | Yearly risk of breast cancer with lobular carcinoma in situ | 0.1 percent; *about 1 percent; 5 percent; 10 percent | Either breast. | Risk from a benign breast biopsy 4
 3 C | Tumor size where HER2-positive or triple-negative cancer gets chemotherapy first | *2 cm; 3 cm; 4 cm; 5 cm | Or any positive node. | Drug treatment by breast cancer type 5
+3 C | Oncotype DX recurrence score that indicates benefit from adding chemotherapy (TAILORx) | 11 or more; 16 or more; *26 or more; 51 or more | For ER-positive, HER2-negative, node-negative cancer. At 50 or younger, 16 to 25 may also benefit. | Oncotype DX recurrence score 4
 # Endocrine
 3 C | Papillary cancer size up to which lobectomy is preferred | 1 cm; *2 cm; 3 cm; 5 cm | 2 to 4 cm: either. Over 4 cm: total. | Thyroid cancer operations 1
 3 C | High-suspicion thyroid nodule size for FNA | 0.3 cm; *1 to 1.5 cm; 2.5 cm; 4 cm | Spongiform: about 2 cm. | Thyroid nodule FNA size 1
@@ -309,6 +310,15 @@
 - Usual ductal hyperplasia | 1.5 to 2 times | Nothing
 - Atypical hyperplasia (ductal or lobular) | About 4 times | Excise ductal; offer tamoxifen
 - Classic LCIS | 7 to 10 times, about 1 percent a year | Watch; offer tamoxifen
+## Oncotype DX recurrence score
+> Score and patient | Treatment
+- 0 to 25, over age 50 | Endocrine therapy alone
+- 0 to 15, age 50 or younger | Endocrine therapy alone
+- 16 to 25, age 50 or younger | Endocrine; discuss chemotherapy
+- 26 or more, any age | Chemotherapy, then endocrine
+- 1 to 3 nodes, after menopause, 0 to 25 | Endocrine therapy alone (RxPONDER)
+- 1 to 3 nodes, before menopause, 0 to 25 | Chemotherapy helps (RxPONDER)
+- HER2-positive or triple negative | Do not use the score
 ## Drug treatment by breast cancer type
 > Type | Treatment | Length
 - ER-positive, before menopause | Tamoxifen | 5 to 10 years
