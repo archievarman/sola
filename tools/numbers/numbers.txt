@@ -228,10 +228,21 @@
 3 T | HIV prophylaxis after a needlestick must start within | *72 hours; 5 days; 7 days; 14 days | Best within 2 hours. Three drugs for 28 days. | After a needlestick 3
 2 N | Risk of HIV from a needlestick with infected blood | 0.03 percent; *0.3 percent; 3 percent; 30 percent | Hepatitis C 1 to 2 percent, hepatitis B up to 30. | After a needlestick 3
 2 T | Tetanus booster for a dirty wound if the last was over | 1 year; *5 years; 15 years; 20 years | 10 years for a clean wound. | Tetanus 2
-3 T | Stop warfarin before elective surgery | 1 day; 2 days; 3 days; *5 days | Bridge only high-risk patients. | Drugs to stop before surgery 1
-3 T | Stop apixaban before high-bleeding-risk surgery | 12 hours; *2 days; 5 days; 7 days | With normal kidneys. 1 day for low risk. | Drugs to stop before surgery 2
-2 T | Stop clopidogrel before surgery | 1 day; 2 days; *5 to 7 days; 14 days | Keep aspirin in most patients with stents. | Drugs to stop before surgery 4
-2 T | Stop SGLT2 inhibitors before surgery | the morning of; 1 day; *3 to 4 days; 14 days | Prevents ketoacidosis with normal glucose. | Drugs to stop before surgery 9
+3 T | Stop warfarin before elective surgery | 1 day; 2 days; 3 days; *5 days | Bridge only high-risk patients. | Blood thinners before surgery 1
+3 T | Stop apixaban before high-bleeding-risk surgery | 12 hours; *2 days; 5 days; 7 days | With normal kidneys. 1 day for low risk. | Blood thinners before surgery 2
+3 T | Stop clopidogrel before surgery | 1 day; 2 days; *5 to 7 days; 14 days | Keep aspirin in most patients with stents. | Blood thinners before surgery 8
+3 T | Stop SGLT2 inhibitors before surgery | the morning of; 1 day; *3 to 4 days; 14 days | Prevents ketoacidosis with normal glucose. | Everyday drugs before surgery 7
+3 T | Stop dabigatran before major surgery when creatinine clearance is under 50 | 12 hours; 1 day; 2 days; *4 days | The kidneys clear it. 2 days if they work normally. | Blood thinners before surgery 4
+3 T | Stop treatment-dose enoxaparin before surgery | 4 hours; 12 hours; *24 hours; 5 days | 12 hours for the preventive dose. | Blood thinners before surgery 5
+3 T | Stop a heparin infusion before surgery | 30 minutes; *4 to 6 hours; 24 hours; 2 days | Protamine if it cannot wait. | Blood thinners before surgery 7
+2 T | Stop prasugrel before surgery | 1 day; 3 days; *7 days; 14 days | The longest of the three P2Y12 drugs. | Blood thinners before surgery 9
+2 T | Stop ticagrelor before surgery | 12 hours; 1 day; *3 to 5 days; 10 days | Shortest of the three, since its binding is reversible. | Blood thinners before surgery 10
+3 T | Long-term beta blocker before surgery | *continue, even that morning; stop 1 day before; stop 3 days before; stop 7 days before | Stopping suddenly can cause a heart attack. | Everyday drugs before surgery 1
+3 T | Earliest a new beta blocker should be started before surgery if truly needed | the morning of; 1 day; 2 days; *more than 7 days | Never start it the day of surgery: more strokes and deaths (POISE). | Everyday drugs before surgery 2
+2 T | Statin before surgery | *continue; stop 1 day before; stop 3 days before; stop 7 days before | Stopping raises cardiac risk. | Everyday drugs before surgery 3
+2 T | Clonidine before surgery | *continue; stop 1 day before; stop 3 days before; stop 7 days before | Stopping causes rebound high blood pressure. | Everyday drugs before surgery 4
+2 T | ACE inhibitor or ARB, if held before surgery | 1 hour; *24 hours; 5 days; 14 days | Avoids low pressure under anesthesia. Restart once stable. | Everyday drugs before surgery 6
+2 T | Stop metformin before surgery | *the day of surgery; 3 days; 5 days; 7 days | Restart when eating with normal kidneys. | Everyday drugs before surgery 8
 3 T | Delay elective surgery after a heart attack | 2 weeks; *60 days; 6 months; 2 years | At least. | Waiting for the heart 1
 2 T | Ideal delay of elective surgery after a drug-eluting stent | *6 to 12 months; 2 years; 3 years; 5 years | 30 days for bare metal; 3 months if time-sensitive. | Waiting for the heart 4
 3 C | Exercise capacity that needs no cardiac testing | *4 METs; 7 METs; 10 METs; 12 METs | Climbing two flights of stairs. | Waiting for the heart 8
@@ -1047,19 +1058,29 @@
 > Vaccines so far | Clean, minor wound | Dirty wound
 - Under 3 or unknown | Vaccine | Vaccine and immune globulin
 - 3 or more | Vaccine if over 10 years | Vaccine if over 5 years
-## Drugs to stop before surgery
-> Drug | Stop before
+## Blood thinners before surgery
+> Drug | Hold
 - Warfarin | 5 days
 - Apixaban, rivaroxaban | 2 days (1 if low bleeding risk)
-- Dabigatran | 2 days; 4 if weak kidneys
-- Clopidogrel | 5 to 7 days
-- Ticagrelor | 3 to 5 days
-- Prasugrel | 7 days
+- Dabigatran | 2 days (1 if low bleeding risk)
+- Dabigatran, creatinine clearance under 50 | 4 days (2 if low bleeding risk)
 - Enoxaparin, treatment dose | 24 hours
+- Enoxaparin, preventive dose | 12 hours
 - Heparin infusion | 4 to 6 hours
-- SGLT2 inhibitor | 3 days (ertugliflozin 4)
-- Aspirin | Continue in most with stents
-- Beta blocker, statin | Continue
+- Clopidogrel | 5 to 7 days
+- Prasugrel | 7 days
+- Ticagrelor | 3 to 5 days
+- Aspirin | Continue in most with stents; 7 days if stopping
+## Everyday drugs before surgery
+> Drug | Do
+- Beta blocker, already taking | Continue
+- Beta blocker, new | Start over 7 days before, never that day
+- Statin | Continue
+- Clonidine | Continue
+- Long-term steroid | Continue; stress dose if adrenals are suppressed
+- ACE inhibitor or ARB | Often held 24 hours
+- SGLT2 inhibitor | Hold 3 days (ertugliflozin 4)
+- Metformin | Hold the day of surgery
 ## Waiting for the heart
 > Event | Delay elective surgery
 - Heart attack | At least 60 days
