@@ -397,6 +397,12 @@
 = Surgery raises energy use a little. Overfeeding turns the extra into fat and CO2, which harms the liver and the lungs.
 3 D | Daily protein in critical illness | *1.2 to 2 g/kg; 3 g/kg; 4 g/kg; 5 g/kg | Up to 2 to 2.5 in burns. | Daily nutrition needs 3
 = Stress hormones break down muscle to make glucose and repair proteins. Protein given now spares muscle.
+3 D | Daily protein recommended for a healthy adult | 0.4 g/kg; *0.8 g/kg; 1.5 g/kg; 2.5 g/kg | About 56 g a day at 70 kg. | Protein and nitrogen needs, 70 kg adult 1
+= The body recycles most of its amino acids each day but loses some for good, mainly as urea. This intake covers that loss in nearly all healthy adults.
+3 D | Daily protein after surgery without sepsis | 0.4 to 0.6 g/kg; *1.0 to 1.5 g/kg; 2.5 to 3 g/kg; 3.5 to 4 g/kg | About 70 to 105 g a day at 70 kg. The goal is to avoid a negative nitrogen balance. | Protein and nitrogen needs, 70 kg adult 2
+= Healing needs new protein, and stress hormones break down muscle to supply it. If intake is lower than the loss, nitrogen balance turns negative, which means the patient is losing muscle.
+3 D | Daily nitrogen in 70 g of protein | 4 g; 7 g; *11 g; 18 g | 70 / 6.25 = about 11. Protein goal first (70 kg x 1 g/kg), then divide by 6.25. | Protein and nitrogen needs, 70 kg adult 2
+= Only protein carries nitrogen, and it makes up about 16 percent of its weight. So dividing by 6.25 turns protein into nitrogen, and multiplying turns nitrogen back into protein.
 3 N | Calories in 1 g of dextrose | *3.4; 4; 7; 9 | Protein 4, carbohydrate 4, alcohol 7, fat 9. | Calories and breathing by fuel 3
 = IV dextrose carries a water molecule with each sugar, and that weight has no calories.
 3 N | Calories in 1 g of protein | 3.4; *4; 7; 9 | Same as carbohydrate in food. | Calories and breathing by fuel 2
@@ -409,7 +415,7 @@
 = Its oxygen content sits between sugar and fat, so its energy does too.
 2 N | Respiratory quotient that means overfeeding | over 0.7; over 0.8; over 0.85; *over 1.0 | Extra CO2 slows weaning. | Calories and breathing by fuel 7
 = Turning extra sugar into fat gives off much more CO2 than the oxygen it uses. The lungs must then clear it.
-2 N | Grams of protein that hold 1 g of nitrogen | 4; *6.25; 9; 12.5 | Balance: protein / 6.25 minus (urine urea nitrogen + 4). | Feeding numbers 6
+3 N | Grams of protein that hold 1 g of nitrogen | 4; *6.25; 9; 12.5 | Balance: protein / 6.25 minus (urine urea nitrogen + 4). | Protein and nitrogen needs, 70 kg adult
 = Protein is about 16 percent nitrogen, and 100 / 16 = 6.25. Nitrogen in the urine therefore shows how much protein is being broken down.
 3 T | When to start parenteral nutrition in a well-nourished patient | day 1; day 2; day 4; *about day 7 | Sooner if malnourished. | Feeding numbers 2
 = Healthy stores last about a week. Before that, the risk of line infection and high glucose is greater than the gain.
@@ -1278,11 +1284,17 @@
 - Treat high potassium | ECG changes or over 6.5
 ## Daily nutrition needs
 > Patient | Calories, kcal/kg | Protein, g/kg
-- Healthy | 20 to 25 | 0.8 to 1
-- Surgical | 25 to 30 | 1.2 to 1.5
+- Healthy | 20 to 25 | 0.8
+- After surgery, no sepsis | 25 to 30 | 1.0 to 1.5
 - Critically ill | 25 to 30 | 1.2 to 2
 - Large burn | 30 to 35 or more | 2 to 2.5
 - Refeeding risk, start | 10 to 20 | 1.2 to 1.5
+## Protein and nitrogen needs, 70 kg adult
+> Patient | Protein, g/kg | Protein a day | Nitrogen a day
+- Healthy | 0.8 | 56 g | 9 g
+- After surgery, no sepsis | 1.0 to 1.5 | 70 to 105 g | 11 to 17 g
+- Critically ill | 1.2 to 2 | 84 to 140 g | 13 to 22 g
+- Large burn | 2 to 2.5 | 140 to 175 g | 22 to 28 g
 ## Calories and breathing by fuel
 > Fuel | Calories per gram | Respiratory quotient
 - Fat | 9 | 0.7
