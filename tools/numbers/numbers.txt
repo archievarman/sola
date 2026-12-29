@@ -264,6 +264,8 @@
 = At this level, the tongue falls back and the gag and cough are lost, so the airway blocks or fills.
 3 T | Tranexamic acid must start within | 1 hour; *3 hours; 8 hours; 24 hours | Later dosing may cause harm. | Trauma clocks 1
 = It stops clots from breaking down, which is the early problem in trauma. Later the body swings toward clotting, so the drug can harm.
+3 T | Temperature below which hypothermia begins in trauma | 32 C; 34 C; *36 C; 37 C | For cold exposure without injury, the cutoff is 35 C. | Hypothermia grades 1
+= Clotting enzymes and platelets work poorly when cold, so bleeding gets worse. Bleeding then causes acidosis, which slows clotting further: the lethal triad. Injured patients do worse at milder temperatures, so the alarm is set higher and you warm them early.
 3 C | Ankle-brachial index that calls for CT angiography after injury | *under 0.9; under 1.0; under 1.1; under 1.2 | Hard signs skip the scan. | Ankle-brachial index 6
 = Leg pressure should match the arm. A drop means something upstream is limiting flow, even if a pulse can still be felt.
 3 C | Intracranial pressure to treat | *over 22; over 30; over 35; over 40 | Monitor in severe injury with an abnormal CT. | Severe brain injury 2
@@ -1118,6 +1120,11 @@
 - Epidural to evacuate | Over 30 mL
 - Subdural to evacuate | Over 10 mm, or shift over 5 mm
 - PaCO2 | 35 to 45
+## Hypothermia grades
+> Grade | Trauma | Cold exposure
+- Mild | 34 to 36 C | 32 to 35 C
+- Moderate | 32 to 34 C | 28 to 32 C
+- Severe | Under 32 C; very high mortality | Under 28 C; heart may fibrillate
 ## Trauma clocks
 > Action | Time
 - Tranexamic acid | Within 3 hours
