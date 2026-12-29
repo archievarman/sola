@@ -116,6 +116,10 @@
 3 A | Artery | Marginal artery of Drummond | drummond | The artery that runs along the inner border of the whole colon, linking branches of the superior and inferior mesenteric arteries. | It keeps the left colon alive when the inferior mesenteric artery is tied. | colon drummond
 2 A | Artery | Arc of Riolan | riolan, riolin | The short, twisting artery near the root of the mesentery that links the middle colic and left colic arteries directly. | If it is large, suspect a blocked mesenteric artery. Do not divide it. | colon riolan
 3 A | Line | White line of Toldt | toldt, todt | The line lateral to the ascending and descending colon where the peritoneum of the colon meets that of the side wall. | Cut along it to mobilize the colon without bleeding. | colon toldt
+= Before birth, the colon hung on a free mesentery that later fused to the back wall. The line marks the edge of that fusion. No major vessels cross it, because the blood supply comes from the midline, so opening it barely bleeds.
+> Side | Use it for | Protect behind it
+- Right | Right colectomy, Cattell-Braasch maneuver | Duodenum, right ureter, gonadal vessels
+- Left | Left or sigmoid colectomy, Mattox maneuver | Left ureter, gonadal vessels; spleen at the top
 2 A | Fascia | Gerota's fascia | gerota | The fibrous layer around the kidney, adrenal and the fat next to them. | Removed whole in a radical nephrectomy. In colectomy, stay in front of it.
 3 A | Point | McBurney's point | mcburney, mcburneys, macburney | The spot one third of the way from the right anterior superior iliac spine to the umbilicus. | Greatest tenderness in appendicitis. | belly mcburney
 3 S | Sign | Rovsing's sign | rovsing, rosving | Pressing the left lower quadrant causes pain in the right lower quadrant. | Appendicitis.
