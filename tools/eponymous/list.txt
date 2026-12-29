@@ -60,6 +60,7 @@
 2 D | Syndrome | Plummer-Vinson syndrome | plummer vinson, paterson kelly | Trouble swallowing from an upper esophageal web, with iron deficiency anemia and a sore tongue. | Raises the risk of squamous cancer.
 3 O | Operation | Heller myotomy | heller | Cutting the muscle of the lower esophagus and upper stomach down to the mucosa, for achalasia. | 6 cm up the esophagus and 2 to 3 cm onto the stomach, with a partial wrap.
 3 O | Operation | Nissen fundoplication | nissen | A full 360 degree wrap of the gastric fundus around the lower esophagus. | For reflux with normal motility.
+3 C | Score | DeMeester score | demeester, demester | The combined score from 24-hour esophageal pH testing, built from six measures of acid exposure: total, upright and lying-down time with pH under 4, number of reflux episodes, number over 5 minutes, and the longest one. | Over 14.7 proves abnormal acid reflux. Test off acid medicine, and before any antireflux surgery.
 2 O | Operation | Toupet fundoplication | toupet, toupe | A partial wrap of the fundus behind the esophagus, about 270 degrees. | For weak motility, since it causes less trouble swallowing.
 2 O | Operation | Dor fundoplication | dor | A partial wrap of the fundus in front of the esophagus, about 180 degrees. | Often covers a myotomy.
 2 O | Operation | Collis gastroplasty | collis | Lengthening a short esophagus by making a tube from the upper stomach along the lesser curve. | Used when 2 to 3 cm of esophagus cannot be brought into the abdomen.
@@ -147,6 +148,7 @@
 3 A | Ligament | Cooper's ligament | cooper, coopers | The pectineal ligament: the strong band on the back and top of the superior pubic ramus. | Holds the stitches in a McVay repair and the mesh in laparoscopic repair. | groin cooper
 2 A | Ligament | Gimbernat's ligament | gimbernat, gimbernaut | The lacunar ligament: the crescent that fills the corner between the inguinal ligament and pubic ramus, forming the medial edge of the femoral ring. | Can be cut to free a stuck femoral hernia. Watch for an aberrant obturator artery. | groin gimbernat
 3 A | Node | Cloquet's node | cloquet, rosenmuller | The highest deep inguinal lymph node, in the femoral canal just medial to the femoral vein. | It marks the step from groin to pelvic nodes in melanoma. | groin cloquet
+3 A | Artery | Sampson's artery | sampson, samson | The small artery that runs with the round ligament of the uterus, linking the uterine and ovarian arteries. | It can bleed when the round ligament is divided, as in a hysterectomy or laparoscopic groin hernia repair in a woman. | uterus sampson
 3 H | Hernia | Spigelian hernia | spigelian, spigel, spieghel | A hernia through the aponeurosis at the lateral edge of the rectus, usually at or below the arcuate line. | Hidden under the external oblique, with a narrow neck. Always repair. | belly spigel
 3 H | Hernia | Richter's hernia | richter, richters | A hernia that traps only one side of the bowel wall. | The bowel can die with no obstruction.
 3 H | Hernia | Littre's hernia | littre, littres | A hernia that contains a Meckel's diverticulum. | Resect the diverticulum and repair.

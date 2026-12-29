@@ -134,6 +134,19 @@ const pictures = {
       cloquet: [dot(220, 200, 8), 268, 262, 228, 210],
     },
   },
+  uterus: {
+    alt: 'Uterus, tubes and ovaries from the front, with the round ligaments running out to the groin',
+    base: p('M136 70C100 44 62 44 40 74', 'none', C.edge, 11) + p('M136 70C100 44 62 44 40 74', 'none', C.organ, 8) + p('M224 70C260 44 298 44 320 74', 'none', C.edge, 11) + p('M224 70C260 44 298 44 320 74', 'none', C.organ, 8)
+      + lines(['M40 74L30 78', 'M40 74L34 86', 'M40 74L44 88', 'M320 74L330 78', 'M320 74L326 86', 'M320 74L316 88'], C.edge, 3)
+      + p('M130 92L88 98M230 92L272 98', 'none', C.dark, 5)
+      + `<ellipse cx="74" cy="98" rx="20" ry="12" fill="${C.bone}" stroke="${C.edge}" stroke-width="1.5"/><ellipse cx="286" cy="98" rx="20" ry="12" fill="${C.bone}" stroke="${C.edge}" stroke-width="1.5"/>`
+      + p('M140 86C112 112 74 144 26 164', 'none', C.edge, 13) + p('M140 86C112 112 74 144 26 164', 'none', C.fat, 10) + p('M220 86C248 112 286 144 334 164', 'none', C.edge, 13) + p('M220 86C248 112 286 144 334 164', 'none', C.fat, 10)
+      + `<ellipse cx="24" cy="165" rx="10" ry="13" fill="${C.skin}" stroke="${C.edge}" stroke-width="1.5"/><ellipse cx="336" cy="165" rx="10" ry="13" fill="${C.skin}" stroke="${C.edge}" stroke-width="1.5"/>`
+      + p('M296 236C264 228 232 220 214 204C204 190 214 176 208 162C204 148 216 136 212 122C210 108 216 100 222 92', 'none', C.red, 5) + p('M64 236C96 228 128 220 146 204C156 190 146 176 152 162C156 148 144 136 148 122C150 108 144 100 138 92', 'none', C.red, 5)
+      + p('M132 66C146 42 214 42 228 66C234 96 212 140 206 176C204 192 206 210 206 222H154C154 210 156 192 154 176C148 140 126 96 132 66Z', C.dark) + p('M150 222H210V264H150Z', C.organ)
+      + t(180, 100, 'Uterus') + t(180, 248, 'Vagina') + t(286, 34, 'Tube') + t(74, 82, 'Ovary') + t(300, 196, 'Deep/inguinal ring') + t(60, 256, 'Uterine artery'),
+    marks: { sampson: [hit('M222 88C250 114 288 145 332 163', 3.5) + hit('M138 88C110 114 72 145 28 163', 3.5), 238, 164, 262, 130] },
+  },
   belly: {
     alt: 'Front of the abdomen',
     base: p('M60 4C52 60 58 100 50 140C44 180 36 220 32 268H328C324 220 316 180 310 140C302 100 308 60 300 4Z', C.skin)
