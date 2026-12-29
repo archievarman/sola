@@ -19,7 +19,14 @@
 - III | Choledochocele: the end of the duct, in the duodenal wall | Sphincterotomy
 - IV | Several cysts: IVa in and outside the liver, IVb outside only | Excise the outside part, then hepaticojejunostomy
 - V | Caroli disease: only inside the liver | Resect if in one part; transplant if diffuse
-2 D | Disease | Caroli disease | caroli | Congenital saccular dilation of only the bile ducts inside the liver (type V choledochal cyst). | Stones, repeated cholangitis and cancer risk. Transplant if diffuse.
+3 D | Disease | Caroli disease | caroli | Congenital saccular dilation of only the bile ducts inside the liver (type V choledochal cyst). | Causes stones, repeated cholangitis and a raised risk of bile duct cancer. Resect if it is in one part of the liver; transplant if diffuse.
+= The ducts formed abnormally before birth and stayed wide. Bile sits still in the pouches, so stones form and bacteria grow. Years of inflammation can then lead to cancer.
+> Feature | Caroli disease | Caroli syndrome
+- Ducts | Large ones, dilated in pouches | Dilated, plus scarred small ducts
+- Liver scarring from birth | No | Yes (congenital hepatic fibrosis)
+- Portal hypertension | No, unless late cirrhosis | Yes: varices, large spleen
+- Main problem | Cholangitis and stones | Bleeding varices and cholangitis
+- Kidney link | Less common | Recessive polycystic kidney disease
 3 S | Triad | Charcot's triad | charcot | Fever, right upper quadrant pain and jaundice. | Cholangitis: antibiotics, then ERCP drainage.
 3 S | Pentad | Reynolds' pentad | reynolds, reynold | Fever, right upper quadrant pain and jaundice, plus hypotension and confusion. | Severe cholangitis: urgent drainage.
 3 S | Sign | Murphy's sign | murphy | The patient stops breathing in when you press under the right rib margin, as the inflamed gallbladder meets your fingers. | Acute cholecystitis. The ultrasound version uses the probe.
