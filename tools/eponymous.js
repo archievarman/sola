@@ -7,11 +7,16 @@ const kinds = { A: 'Anatomy', S: 'Signs and triads', D: 'Diseases and syndromes'
 // "Calot’s Node" becomes ["calot", "node"].
 const words = (text) => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/['’‘`]s\b/g, '').replace(/['’‘`.]/g, '').split(/[^a-z0-9]+/).filter(Boolean);
 
+const cells = (line) => line.slice(2).split(' | ').map((x) => x.trim());
+
 function parse(text) {
   const list = [];
   let topic;
   for (const line of text.split('\n')) {
     if (line.startsWith('# ')) topic = line.slice(2).trim();
+    else if (line.startsWith('= ')) list.at(-1).why = line.slice(2).trim();
+    else if (line.startsWith('> ')) list.at(-1).table = { title: list.at(-1).title, head: cells(line), rows: [] };
+    else if (line.startsWith('- ')) list.at(-1).table.rows.push(cells(line));
     else if (/^[123] /.test(line)) {
       const [tag, label, name, accept, prompt, point, drawing] = line.split(' | ');
       list.push({

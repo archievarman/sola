@@ -91,6 +91,8 @@ Read a precise definition and type the name. One line each in `tools/eponymous/l
 
 Letters: A anatomy, S signs, D diseases, H hernias, O operations, C classifications, M metastases, L blood, P physiology. Only the name itself has to match, and small spelling slips pass. The picture is optional and points to a drawing and mark in `tools/eponymous/pictures.js`. History is saved by name, so definitions can be reworded freely.
 
+A name can also have a reason (`= Why it is so`) and a table (`> Heading | Heading`, then `- Cell | Cell`) on the lines below it.
+
 Conditions, Next Step, Numbers and Eponymous share one engine, `lib/rapid.js`. It decides what comes next and draws the analytics.
 
 ## Passcode

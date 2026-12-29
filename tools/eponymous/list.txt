@@ -11,7 +11,14 @@
 3 D | Tumor | Klatskin tumor | klatskin | A cholangiocarcinoma at the junction of the right and left hepatic ducts. | The gallbladder is collapsed, and only the ducts inside the liver are dilated. | biliary klatskin
 2 C | Classification | Bismuth-Corlette classification | bismuth, bismuth corlette, corlette | The types I to IV that describe how far a hilar cholangiocarcinoma extends along the right and left hepatic ducts. | IIIa goes up the right, IIIb up the left, and IV goes up both.
 2 C | Classification | Strasberg classification | strasberg | The types A to E for bile duct injury at cholecystectomy, where A is a cystic stump or liver bed leak and E is injury to the main duct. | E1 to E5 copy the Bismuth levels of main duct stricture.
-2 C | Classification | Todani classification | todani | The types I to V for choledochal cysts, where type I is a dilated common bile duct. | I and IV: excise with hepaticojejunostomy. III: sphincterotomy. V: Caroli disease.
+3 C | Classification | Todani classification | todani | The types I to V for choledochal cysts, where type I is a dilated common bile duct. | Type I is the most common. Treatment follows the type.
+= Pancreatic juice often flows back into the bile duct and inflames its lining for years, which can lead to cancer. That is why types I and IV are cut out, not just bypassed. Type III has little cancer risk, so opening it is enough.
+> Type | What it is | Treatment
+- I | Dilated common bile duct | Excise, then hepaticojejunostomy
+- II | Pouch off the side of the common bile duct | Excise the pouch
+- III | Choledochocele: the end of the duct, in the duodenal wall | Sphincterotomy
+- IV | Several cysts: IVa in and outside the liver, IVb outside only | Excise the outside part, then hepaticojejunostomy
+- V | Caroli disease: only inside the liver | Resect if in one part; transplant if diffuse
 2 D | Disease | Caroli disease | caroli | Congenital saccular dilation of only the bile ducts inside the liver (type V choledochal cyst). | Stones, repeated cholangitis and cancer risk. Transplant if diffuse.
 3 S | Triad | Charcot's triad | charcot | Fever, right upper quadrant pain and jaundice. | Cholangitis: antibiotics, then ERCP drainage.
 3 S | Pentad | Reynolds' pentad | reynolds, reynold | Fever, right upper quadrant pain and jaundice, plus hypotension and confusion. | Severe cholangitis: urgent drainage.
