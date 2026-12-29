@@ -67,6 +67,12 @@ Cutoffs, doses, margins and times in `tools/numbers/numbers.txt`, one per line, 
 
 Letters: C cutoff, T timing, D dose, E margin or nodes, N normal value or math, A age or angle. Vary the place of the star.
 
+If there is physiology or logic behind a number, put it on the next line, and it shows as “Why” under the answer. Skip it when the number is only a convention:
+
+```
+= The reason, in one to three short sentences
+```
+
 Related numbers go in a table, shown under the answer. Tables are at the end of the file, and any question can point to one by adding ` | Table title 2`, where 2 is the row to mark (leave it out to mark none):
 
 ```

@@ -12,6 +12,7 @@ function parse(text) {
   for (const line of text.split('\n')) {
     if (line.startsWith('## ')) tables.set(line.slice(3).trim(), table = { title: line.slice(3).trim(), head: [], rows: [] });
     else if (line.startsWith('> ')) table.head = cells(line);
+    else if (line.startsWith('= ')) list.at(-1).why = line.slice(2).replace(/(\d) percent/g, '$1%').trim();
     else if (line.startsWith('- ')) table.rows.push(cells(line));
     else if (line.startsWith('# ')) topic = line.slice(2).trim();
     else if (/^[123] /.test(line)) {
@@ -31,7 +32,7 @@ function parse(text) {
   return list;
 }
 
-const facts = (items) => `<dl class="facts">${items.map((c) => `<div><dt>${c.prompt}</dt><dd>${c.answer}</dd></div>`).join('')}</dl>`;
+const facts = (items, why) => `<dl class="facts">${items.map((c) => `<div><dt>${c.prompt}</dt><dd>${c.answer}</dd>${why && c.why ? `<dd class="reason">${c.why}</dd>` : ''}</div>`).join('')}</dl>`;
 
 export default rapid({
   id: 'numbers',
@@ -42,7 +43,7 @@ export default rapid({
   ordered: true,
   kinds: 'By type of number',
   parse,
-  relearn: facts,
+  relearn: (items) => facts(items, true),
   // The whole list, for a last read before the exam.
   extra: (bank) => ({
     end: `<section><h2>Every number</h2>${[...new Set(bank.map((c) => c.topic))].map((topic) => `
