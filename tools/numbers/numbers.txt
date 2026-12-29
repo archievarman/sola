@@ -177,8 +177,10 @@
 = Younger patients have decades ahead for bone loss and stones, and more of them get worse.
 3 C | Calcium above normal that calls for parathyroidectomy | 0.1 mg/dL; 0.25 mg/dL; 0.5 mg/dL; *1 mg/dL | Even without symptoms. | When to operate for hyperparathyroidism 2
 = Higher calcium means more kidney and bone damage over time, and more risk of a sudden crisis.
-2 C | Urine calcium to creatinine clearance ratio in familial hypocalciuric hypercalcemia | *under 0.01; 0.05; 0.1; over 0.2 | Do not operate. | Calcium and PTH clues 1
+3 C | Urine calcium to creatinine clearance ratio in familial hypocalciuric hypercalcemia | *under 0.01; 0.05; 0.1; over 0.2 | Do not operate. | FHH or primary hyperparathyroidism 1
 = The calcium sensor is set wrong, so the kidney holds on to calcium. Removing glands does not fix the sensor.
+3 C | Calcium to creatinine clearance ratio more typical of primary hyperparathyroidism than FHH | over 0.001; over 0.005; *over 0.02; over 0.2 | Often more helpful than a 24-hour urine calcium alone. Ratio = (urine calcium x serum creatinine) / (serum calcium x urine creatinine). | FHH or primary hyperparathyroidism 1
+= PTH tells the kidney to save calcium, but blood calcium is so high that the filtered load spills over, so more is excreted. In FHH the kidney senses calcium as normal and keeps it. The ratio beats urine calcium alone because it corrects for kidney function and an incomplete collection.
 3 C | Hounsfield units that mark a benign adrenal adenoma | *10 or less; 25; 40; 60 | Over 10: check metanephrines. | Adrenal mass 1
 = Adenomas are full of fat, which looks dark on CT. Cancers and pheochromocytomas have little fat.
 3 C | Adrenal mass size that generally comes out | 1 cm; 2 cm; 3 cm; *over 4 cm | And any functional tumor. | Adrenal mass 3
@@ -963,6 +965,14 @@
 - Bone density T score | -2.5 or lower, or a spine fracture
 - Urine calcium | Over 250 (women) or 300 (men) mg a day
 - Kidney stones | Any
+## FHH or primary hyperparathyroidism
+> Finding | FHH | Primary hyperparathyroidism
+- Clearance ratio | Under 0.01 | Over 0.02
+- Between 0.01 and 0.02 | Overlap: test the CASR gene | Overlap: test the CASR gene
+- 24-hour urine calcium | Low, often under 100 mg | Normal or high
+- PTH | Normal or slightly high | High, or normal when it should be low
+- Family | High calcium in relatives, young | Usually none
+- Treatment | None; surgery does not help | Parathyroidectomy if criteria are met
 ## Calcium and PTH clues
 > Finding | Suggests
 - Clearance ratio under 0.01 | Familial: do not operate
