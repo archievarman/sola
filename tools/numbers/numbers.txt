@@ -53,8 +53,14 @@
 = Early organ failure from the first burst of inflammation often reverses with fluids. If it lasts past 48 hours, the damage is ongoing and mortality jumps.
 3 T | Age of a collection before it is called a pseudocyst or walled-off necrosis | 3 days; 1 week; 2 weeks; *4 weeks | Wait for a mature wall before draining. | Pancreatic collections by age
 = The body needs about 4 weeks to build a fibrous wall. Before that, there is nothing strong enough to sew or stent to.
-3 C | Main duct size in IPMN that calls for resection | 4 mm; 6 mm; 8 mm; *10 mm | 5 to 9 mm is worrisome: get EUS. | Pancreatic cysts 1
+3 C | Main duct size in IPMN that calls for resection | 4 mm; 6 mm; 8 mm; *10 mm | 5 to 9 mm is worrisome: get EUS. | Branch-duct IPMN: worrisome or high risk 2
 = The tumor makes thick mucin that plugs and stretches the duct. Main duct disease has a high chance of hiding cancer, so width stands in for risk.
+3 C | Branch-duct IPMN size that is a worrisome feature | over 1 cm; over 2 cm; *over 3 cm; over 5 cm | Get EUS. Size alone is not a reason to resect. | Branch-duct IPMN: worrisome or high risk 1
+= A bigger cyst has more mucin-making lining and has had longer to collect mutations. Many large ones still never turn into cancer, so you look closer first.
+3 C | Main duct width that becomes worrisome in a branch-duct IPMN | over 2 mm; *over 5 mm; over 10 mm; over 15 mm | A normal duct is about 3 mm. 10 mm or more is high risk. | Branch-duct IPMN: worrisome or high risk 2
+= A pure branch-duct cyst should leave the main duct narrow. If it widens, either mucin is plugging it or the tumor has grown into it, and main duct disease carries much more cancer risk.
+3 C | Worrisome, but not high risk, in a branch-duct IPMN | jaundice; main duct of 10 mm; enhancing nodule of 5 mm; *abrupt duct change | With atrophy of the gland beyond it. The other worrisome signs: over 3 cm, enhancing wall, duct over 5 mm, nonenhancing nodule. | Branch-duct IPMN: worrisome or high risk 5
+= A sudden narrowing suggests something is blocking the duct, and the gland beyond it withers because it cannot drain. Enhancement means blood supply: a nodule that enhances is living tumor, while one that does not may be only a mucin ball.
 2 C | Cyst fluid CEA that suggests a mucinous cyst | over 5; over 50; *over 192; over 1,000 | Low amylase with it means mucinous cystic neoplasm. | Cyst fluid 3
 = Mucin-making cells secrete CEA into the cyst, and serous cells do not. Amylase is high only if the cyst connects to the pancreatic duct.
 3 C | Artery contact that makes pancreatic cancer locally advanced | over 45 degrees; over 90 degrees; *over 180 degrees; 360 degrees only | Up to 180 of the SMA is borderline. | Vessel contact in pancreatic cancer 1
@@ -704,11 +710,15 @@
 - Severe | Organ failure over 48 hours
 - Triglycerides as the cause | Over 1,000 mg/dL
 - Enteral feeding | Within 24 to 72 hours
-## Pancreatic cysts
-> Finding | Watch | EUS | Resect
-- IPMN main duct | Under 5 mm | 5 to 9 mm | 10 mm or more
-- Branch-duct IPMN size | Under 3 cm | 3 cm or more | With high-risk signs
-- Enhancing nodule | None | Under 5 mm | 5 mm or more
+## Branch-duct IPMN: worrisome or high risk
+> Feature | Worrisome: get EUS | High risk: resect if fit
+- Cyst size | 3 cm or more | Not by size alone
+- Main duct | 5 to 9 mm | 10 mm or more
+- Nodule in the wall | Not enhancing, or enhancing under 5 mm | Enhancing, 5 mm or more
+- Cyst wall | Thick and enhancing | -
+- Duct shape | Abrupt change with atrophy beyond it | -
+- Symptoms | Pancreatitis | Jaundice from a cyst in the head
+- Over time | Fast growth, rising CA 19-9, new diabetes | Cancer cells on cytology
 ## Cyst fluid
 > Cyst | CEA | Amylase
 - Pseudocyst | Low | High
