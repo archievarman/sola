@@ -389,6 +389,14 @@
 = Brain cells dumped solutes to stop swelling. If sodium rises fast, water rushes out before they can refill, and myelin is injured.
 3 C | Quick sodium rise that stops seizures | 1 to 2; *4 to 6; 10 to 12; 15 to 20 | 3 percent saline, 100 to 150 mL boluses. | Changing the sodium 1
 = Seizures come from brain swelling. This small rise pulls out enough water to stop herniation.
+3 C | Largest usual fall in chronic high sodium over 24 hours | 2 to 4; *10 to 12; 20 to 24; 30 to 35 | Give water by mouth or tube if possible, or IV dextrose 5 percent. | Changing the sodium 3
+= Brain cells made extra solutes to hold on to their water. If sodium falls fast, water rushes into them and the brain swells.
+3 N | Total body water as a share of weight in men | 40 percent; 50 percent; *60 percent; 75 percent | 50 percent in women. Used in the free water deficit. | Free water deficit, step by step 1
+= Muscle is about three quarters water, while fat holds very little. Men carry more muscle on average, so more of their weight is water. It falls with age as muscle is lost.
+3 N | Free water deficit in a 70 kg man with a sodium of 160 | 2 L; 4 L; *6 L; 10 L | Body water x (sodium - 140) / 140 = 42 x 20 / 140. | Free water deficit, step by step 4
+= Losing water does not change the amount of salt, only how concentrated it is. So the percent that sodium is above 140 tells you how much water is missing: 160 is one seventh too high, and one seventh of 42 L is 6 L.
+3 N | Free water deficit in a 60 kg woman with a sodium of 154 | 1.5 L; *3 L; 4.5 L; 6 L | Body water x (sodium - 140) / 140 = 30 x 14 / 140. Use 50 percent for women. | Free water deficit, step by step 4
+= Sodium is 10 percent above 140, so the missing water is 10 percent of her 30 L. This covers only past losses, so add ongoing ones from urine, stool, fever and drains.
 2 D | Fastest usual IV potassium through a central line | *20 mEq per hour; 40 mEq per hour; 60 mEq per hour; 80 mEq per hour | On a monitor. Peripheral: 10. | Potassium 2
 = Potassium sets the resting charge of heart cells. A fast load can stop the heart before it spreads through the body.
 2 N | Calcium correction for each 1 g albumin under 4 | 0.2; 0.5; *0.8; 1.5 | Ionized calcium is better. | Lab corrections 1
@@ -1270,13 +1278,22 @@
 - Chronic high sodium, 24 hours | Down 10 to 12 at most
 - Too fast a rise causes | Osmotic demyelination
 - Too fast a fall causes | Brain swelling
+## Free water deficit, step by step
+> Step | Man, 70 kg, sodium 160 | Woman, 60 kg, sodium 154
+- 1. Body water | 0.6 x 70 = 42 L | 0.5 x 60 = 30 L
+- 2. Sodium above 140 | 20 | 14
+- 3. Divide by 140 | 0.14 (one seventh) | 0.1 (one tenth)
+- 4. Multiply by body water | 6 L | 3 L
+- Shortest time, at 10 a day | 2 days | About 1.5 days
+- If older, use | 0.5 x weight | 0.45 x weight
 ## Lab corrections
 > Item | Rule
 - Calcium | Add 0.8 per 1 g albumin under 4
 - Sodium | Add 1.6 per 100 glucose over 100
 - Anion gap, normal | About 12
 - Anion gap | Add 2.5 per 1 g albumin under 4
-- Free water deficit | 0.6 x weight x (sodium / 140 - 1)
+- Free water deficit | Body water x (sodium - 140) / 140
+- Total body water | 60 percent of weight in men, 50 percent in women
 ## Expected compensation
 > Problem | Expect
 - Metabolic acidosis | PaCO2 = 1.5 x bicarbonate + 8, plus or minus 2
