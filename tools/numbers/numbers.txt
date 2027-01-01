@@ -1,6 +1,10 @@
 # Abdomen, hernia and biliary
 3 C | Common bile duct diameter that is too wide at age 50, gallbladder in place | 4 mm; *over 6 mm; over 10 mm; over 15 mm | Add about 1 mm per decade after 60; up to 10 mm after cholecystectomy. | Bile duct and gallbladder sizes 1
 = A blocked duct stretches because bile backs up behind the blockage. It also widens after cholecystectomy, when the gallbladder no longer stores the overflow.
+3 C | Common duct width below which you should not open it to explore the ducts | 3 mm; *7 mm; 12 mm; 15 mm | The main contraindication to the trans-common duct approach. Go through the cystic duct, or use ERCP. | Common duct exploration: which route 1
+= Stitches take up part of the wall, and the scar then tightens. A wide duct can spare that, but a narrow one is left with a stricture, which causes jaundice and cholangitis later.
+2 C | Duct to open to reach a stone in the common hepatic duct | *common duct; cystic duct; gallbladder; duodenum | As long as the common duct is at least 7 mm wide. | Common duct exploration: which route 2
+= The cystic duct usually joins at an angle that points down toward the duodenum. A scope passed through it goes down easily but can rarely turn up toward the liver. Opening the common duct lets it go both ways.
 3 C | Gallbladder wall thickness that suggests cholecystitis | 2 mm; *over 3 to 4 mm; over 6 mm; over 8 mm | Also look for stones, fluid and a sonographic Murphy sign. | Bile duct and gallbladder sizes 4
 = A stuck stone traps bile, pressure rises, and the wall swells with fluid. Heart failure, cirrhosis and low albumin also thicken it, so thickness alone is not proof.
 3 C | Gallbladder polyp size that needs cholecystectomy | 3 mm; 5 mm; 7 mm; *10 mm | Smaller if symptomatic or with primary sclerosing cholangitis. | Bile duct and gallbladder sizes 5
@@ -756,6 +760,14 @@
 - Glucagonoma | Glucagon over 500 | Tail
 - VIPoma | VIP over 200 | Tail
 - Somatostatinoma | Somatostatin over 160 | Head
+## Common duct exploration: which route
+> Finding | Through the cystic duct | Through the common duct
+- Common duct under 7 mm | Use this | Avoid: stricture
+- Stone in the common hepatic duct | Hard to reach | Use this
+- Stone size | Up to about 6 mm | Any, including large
+- Number of stones | Few | Many
+- Cystic duct narrow, fragile or twisted | Avoid | Use this
+- Closing | Clip or tie the cystic duct | Fine absorbable stitches
 ## Bile duct and gallbladder sizes
 > Item | Abnormal
 - Common duct, up to age 60 | Over 6 mm
