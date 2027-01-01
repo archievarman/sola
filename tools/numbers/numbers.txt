@@ -225,10 +225,14 @@
 2 C | Bacteria per gram of tissue that define wound infection | over 100; over 1,000; *over 100,000; over 10 million | Healing stalls above this. | Wound healing 6
 = At this load, bacteria use up oxygen and release enzymes faster than the tissue can heal.
 # Critical care
-3 D | Tidal volume in ARDS | *6 mL/kg; 8 mL/kg; 10 mL/kg; 12 mL/kg | Predicted body weight, from height. | Ventilator targets 1
-= ARDS leaves only a small part of the lung open ("baby lung"). Normal breaths overstretch it. Use height, because lungs do not grow with weight.
-3 C | Plateau pressure limit | 20; *30; 40; 50 | In cm of water. | Ventilator targets 3
-= Plateau is the pressure in the alveoli. Above 30, they overstretch and tear, which adds more lung injury.
+3 D | Tidal volume in ARDS | *6 mL/kg; 8 mL/kg; 10 mL/kg; 12 mL/kg | Predicted body weight, from height. | Setting the breath size in ARDS 2
+= ARDS lungs are stiff, and only part of the lung stays open ("baby lung"). A large breath all goes into those few open alveoli, overstretches them and adds more injury.
+3 N | Tidal volume in ARDS for a man 5 ft 10 in tall who weighs 120 kg | 300 mL; *440 mL; 720 mL; 880 mL | Predicted weight is 73 kg: 50 + 2.3 for each inch over 5 ft. Then 73 x 6. Women start from 45.5. | Setting the breath size in ARDS 2
+= Lung size follows height, not weight. Gaining fat does not grow the lungs, so using his real weight would give 720 mL, a breath far too big for them.
+3 C | Lowest tidal volume to step down to if plateau pressure stays over 30 in ARDS | 2 mL/kg; *4 mL/kg; 5.5 mL/kg; 8 mL/kg | Go down 1 mL/kg at a time. Raise the rate to help clear CO2. | Setting the breath size in ARDS 3
+= Smaller breaths clear less CO2, so pH falls. A pH down to about 7.2 is safer than tearing the lung, so the high CO2 is accepted. Avoid this with high pressure in the brain, since CO2 widens its vessels.
+3 C | Plateau pressure limit | 20; *30; 40; 50 | In cm of water. Measure it with a pause at the end of the breath in. | Ventilator targets 3
+= With no air moving during the pause, this is the pressure inside the alveoli. Stiff lungs reach a high pressure with a small breath, and above 30 the open alveoli overstretch and tear. A high peak with a normal plateau points to the airway instead, such as a kinked tube or wheezing.
 3 C | PaO2 to FiO2 ratio at or below which ARDS is severe | 50; *100; 200; 300 | Mild 201 to 300, moderate 101 to 200. | ARDS 3
 = It compares blood oxygen with what you give. Normal is over 400, so 100 means blood is passing fluid-filled lung without picking up oxygen.
 3 C | PaO2 to FiO2 ratio under which to prone | *150; 200; 250; 300 | At least 16 hours a day. | ARDS 4
@@ -1044,6 +1048,13 @@
 - Severe | 100 or less
 - Prone, 16 hours a day | Under 150
 - ECMO | Under 80 for 6 hours, or under 50 for 3
+## Setting the breath size in ARDS
+> Step | Man, 5 ft 10 in | Woman, 5 ft 4 in
+- Predicted weight | 50 + (2.3 x 10) = 73 kg | 45.5 + (2.3 x 4) = 55 kg
+- Start at 6 mL/kg | 440 mL | 330 mL
+- Plateau over 30: go down to 4 mL/kg | 290 mL | 220 mL
+- Plateau goal | 30 or less | 30 or less
+- pH accepted | About 7.2 | About 7.2
 ## Ventilator targets
 > Setting | Target
 - Tidal volume, ARDS | 6 mL/kg predicted weight
