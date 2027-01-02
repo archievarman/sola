@@ -105,6 +105,8 @@
 2 T | Length of H. pylori bismuth quadruple therapy | 3 days; 5 days; 7 days; *14 days | Then confirm cure with a breath or stool test. | How long to give antibiotics 7
 = The bacteria hide in mucus and resist single drugs. Several drugs with acid control, given long enough, prevent resistant survivors.
 # Small bowel and colon
+3 C | Largest benign duodenal tumor usually suited to endoscopic polypectomy | under 5 mm; under 1 cm; *under 2 to 3 cm; under 5 to 6 cm | Larger ones, or any with cancer, usually need surgery. | Duodenal tumors 1
+= Small adenomas sit in the mucosa and rarely hide cancer, so lifting them off is enough and avoids a big operation. The duodenal wall is thin, and bile and pancreatic juice wash over the raw area, so bleeding and perforation climb with size.
 3 T | Contrast in the colon by this time predicts no surgery for adhesive obstruction | 4 hours; 8 hours; *24 hours; 72 hours | Over 95 percent accurate. | How long to wait before operating on the bowel 1
 = Contrast can reach the colon only if some of the lumen is open. It also draws water in, which lowers swelling in the wall.
 3 T | Limit for nonoperative care of an adhesive obstruction with no progress | 1 day; *3 to 5 days; 10 days; 14 days | Operate at once for closed loop, ischemia or peritonitis. | How long to wait before operating on the bowel 2
@@ -627,6 +629,16 @@
 - Upper rectum | 12 | 5 cm of mesorectum
 - Low rectum | 12 | 2 cm, 1 cm accepted
 - Anal margin skin | None | 1 cm
+## Duodenal tumors
+> Tumor | Treatment
+- Adenoma under 2 to 3 cm | Endoscopic removal
+- Larger adenoma, away from the ampulla | Open the duodenum and excise, or segmental resection
+- Adenoma of the ampulla, not growing up the ducts | Endoscopic ampullectomy if small
+- Cancer, second part | Whipple
+- Cancer, third or fourth part | Segmental resection with nodes
+- Neuroendocrine, under 1 cm, not at the ampulla | Endoscopic removal
+- Neuroendocrine, over 2 cm | Resection with nodes
+- GIST | Wedge or segment; no nodes
 ## When local excision is enough
 > Cancer | Size | Other conditions
 - Rectum, T1 | Under 3 cm | Well differentiated, under 30 percent of the wall, 3 mm margin
