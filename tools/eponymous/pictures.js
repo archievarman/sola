@@ -67,6 +67,18 @@ const pictures = {
       dieulafoy: [dot(168, 104, 6) + lines(['M168 104L176 114', 'M168 104L160 114'], C.hit, 2.5), 232, 108, 180, 105],
     },
   },
+  bypass: {
+    alt: 'Gastric bypass: a small pouch joined to the Roux limb, which meets the biliopancreatic limb lower down',
+    base: p('M196 50C214 24 262 26 278 64C294 112 262 160 204 164C168 166 142 152 116 148L112 126C140 128 166 124 180 104C190 88 186 66 196 50Z', C.organ)
+      + tube('M116 137C76 126 40 142 42 178C44 214 96 214 190 218', 22, '#f0cf8f') + tube('M152 52C196 92 226 130 216 166C210 192 190 200 194 222', 22, C.bile, C.bileEdge)
+      + tube('M192 218C196 236 204 250 214 274', 22, '#c9bfa0') + p('M181 212L206 212L204 224L184 226Z', '#c9bfa0', 'none', 0)
+      + tube('M150 -4V40', 20) + p('M134 34C134 30 166 30 170 38C174 52 172 66 160 72C144 76 134 66 134 34Z', C.organ)
+      + t(246, 84, 'Bypassed/stomach') + t(122, 44, 'Pouch/under 30 mL', 'end') + t(176, 12, 'Esophagus', 'start') + t(22, 128, 'Duodenum', 'start'),
+    marks: {
+      limbs: [lines(['M178 82L192 90L190 74', 'M210 142L219 155L226 141', 'M202 184L197 199L212 195'], '#2f4f27', 3) + lines(['M36 172L42 186L49 172', 'M112 206L126 214L112 222'], '#8a5f10', 3)
+        + t(236, 186, 'Roux limb (food)/100 to 150 cm', 'start') + t(12, 240, 'Biliopancreatic limb/(bile, enzymes)/about 50 cm', 'start') + t(226, 250, 'Common channel/(both)', 'start')],
+    },
+  },
   heller: {
     alt: 'Esophagus and stomach from the front, with the muscle cut from the lower esophagus onto the upper stomach',
     base: p('M160 4H212V150C216 108 240 74 274 74C316 76 336 122 326 176C318 220 290 252 262 268H130C146 246 158 214 160 178Z', C.organ)

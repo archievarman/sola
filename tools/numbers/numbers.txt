@@ -102,8 +102,14 @@
 = At this weight, the yearly harm from obesity outweighs the small risk of surgery.
 3 C | Heart rate after bariatric surgery that means leak until excluded | over 80; over 90; over 100; *over 120 | Often the first and only sign. | Bariatric surgery by BMI 4
 = A leak causes inflammation, but a large body hides peritonitis on exam. The heart rate shows it first.
-2 E | Roux limb length to prevent bile reflux after gastrectomy | 10 cm; 20 cm; 30 cm; *at least 40 to 60 cm | Shorter limbs let bile reach the stomach. | Lengths in stomach and esophagus surgery 5
+2 E | Roux limb length to prevent bile reflux after gastrectomy | 10 cm; 20 cm; 30 cm; *at least 40 to 60 cm | Shorter limbs let bile reach the stomach. | Roux-en-Y limb lengths 2
 = Peristalsis runs away from the stomach. Enough length means bile would have to travel too far backward to reach it.
+3 N | Usual Roux limb length in gastric bypass | 20 to 30 cm; 40 to 60 cm; *100 to 150 cm; 250 to 300 cm | It varies by surgeon and patient. This is the limb that carries food. | Roux-en-Y limb lengths 1
+= Food in this limb has not met bile or pancreatic enzymes, so little fat and protein is absorbed until the two limbs join. Longer means less absorption. Most weight loss still comes from the small pouch and hormone changes, so going much longer mainly adds malnutrition.
+! bypass limbs
+2 N | Usual biliopancreatic limb length in gastric bypass | 10 cm; *about 50 cm; 150 cm; 300 cm | Counted from the ligament of Treitz to where the limbs join. | Roux-en-Y limb lengths 4
+= This limb carries bile, pancreatic juice and acid from the bypassed stomach, but no food. Food now skips the duodenum and upper jejunum, where iron, calcium and many vitamins are absorbed, so patients need supplements for life.
+! bypass limbs
 3 T | Endoscopy after resuscitation for upper GI bleeding | within 6 hours; *within 24 hours; within 72 hours; within 1 week | Within 12 hours for varices. | GI bleeding and perforation clocks 1
 = Scoping before resuscitation risks aspiration and arrest. Waiting past a day misses the time when ulcers most often rebleed.
 2 T | Length of H. pylori bismuth quadruple therapy | 3 days; 5 days; 7 days; *14 days | Then confirm cure with a breath or stool test. | How long to give antibiotics 7
@@ -973,6 +979,14 @@
 - Wrap | Partial: Dor (front, 180 degrees) or Toupet (back, 270)
 - Full Nissen wrap | Avoid: no peristalsis to push food through it
 - Hole in the mucosa | Close it, then cover with a Dor wrap
+## Roux-en-Y limb lengths
+> Limb | Carries | Usual length
+- Roux limb, gastric bypass | Food | 100 to 150 cm
+- Roux limb, after gastrectomy | Food | 40 to 60 cm
+- Roux limb, hepaticojejunostomy | Bile | 40 to 60 cm
+- Biliopancreatic limb, gastric bypass | Bile and enzymes | About 50 cm
+- Common channel, gastric bypass | Both mixed | The rest of the small bowel
+- Common channel, duodenal switch | Both mixed | About 100 cm
 ## Lengths in stomach and esophagus surgery
 > Item | Length
 - Heller, on the esophagus | 5 to 6 cm
@@ -980,7 +994,7 @@
 - Esophagus in the abdomen | 2 to 3 cm
 - Nissen wrap | 2 cm, over a 50 to 60 French bougie
 - Roux limb after gastrectomy | 40 to 60 cm
-- Roux limb in gastric bypass | 75 to 150 cm
+- Roux limb in gastric bypass | 100 to 150 cm
 - Gastric bypass pouch | Under 30 mL
 - Sleeve bougie | 32 to 40 French
 ## Bariatric surgery by BMI
