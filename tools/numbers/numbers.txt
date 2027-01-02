@@ -80,8 +80,12 @@
 # Esophagus and stomach
 3 C | DeMeester score that proves abnormal acid reflux | over 5; *over 14.7; over 25; over 50 | Test off medication. | Reflux and motility tests 1
 = Everyone refluxes a little after meals. The score was set at the upper limit of healthy volunteers, so above it is more acid than normal.
-3 E | Heller myotomy length up the esophagus | 2 cm; 4 cm; *6 cm; 12 cm | And 2 to 3 cm onto the stomach, with a partial wrap. | Lengths in stomach and esophagus surgery 1
-= The whole tight zone must be cut, including the sling fibers on the stomach, or trouble swallowing returns. Cutting it also removes the reflux barrier, so add a partial wrap.
+3 E | Heller myotomy length up the esophagus | 1 to 2 cm; 3 to 4 cm; *5 to 6 cm; 10 to 12 cm | And 2 to 2.5 cm onto the stomach, with a partial wrap. | Heller myotomy 1
+= In achalasia the nerves that relax the lower sphincter are gone, so it stays shut. The cut must run above the whole tight zone, which is only a few centimeters long. Leaving muscle behind leaves the blockage.
+! heller cut
+3 E | Heller myotomy length onto the stomach | 0.5 cm; 1 cm; *2 to 2.5 cm; 5 to 6 cm | Too short here is the classic cause of trouble swallowing that never went away. | Heller myotomy 2
+= The sphincter does not end at the junction. Sling fibers from the stomach wrap around it and keep it closed, so they must be cut too. This also removes the barrier to reflux, which is why a partial wrap is added.
+! heller cut
 3 T | Goal time to repair a free esophageal perforation | 6 hours; *24 hours; 48 hours; 72 hours | Mortality climbs after that. | GI bleeding and perforation clocks 5
 = Saliva, acid and bacteria pour into the mediastinum. The tissue soon becomes too swollen and infected to hold stitches.
 2 T | Surveillance interval for Barrett without dysplasia | 6 months; 1 year; *3 to 5 years; 10 years | Dysplasia is treated endoscopically. | Barrett follow-up 1
@@ -961,10 +965,18 @@
 - Lower sphincter length | Under 2 cm
 - Lower sphincter pressure | Under 6 mmHg
 - Achalasia relaxation pressure (IRP) | Over 15 mmHg
+## Heller myotomy
+> Part | Number or rule
+- Cut on the esophagus | 5 to 6 cm
+- Cut on the stomach | 2 to 2.5 cm
+- Depth | Both muscle layers, down to bulging mucosa
+- Wrap | Partial: Dor (front, 180 degrees) or Toupet (back, 270)
+- Full Nissen wrap | Avoid: no peristalsis to push food through it
+- Hole in the mucosa | Close it, then cover with a Dor wrap
 ## Lengths in stomach and esophagus surgery
 > Item | Length
-- Heller, on the esophagus | 6 cm
-- Heller, on the stomach | 2 to 3 cm
+- Heller, on the esophagus | 5 to 6 cm
+- Heller, on the stomach | 2 to 2.5 cm
 - Esophagus in the abdomen | 2 to 3 cm
 - Nissen wrap | 2 cm, over a 50 to 60 French bougie
 - Roux limb after gastrectomy | 40 to 60 cm

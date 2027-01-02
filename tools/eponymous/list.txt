@@ -72,7 +72,7 @@
 3 D | Condition | Barrett esophagus | barrett | Replacement of the squamous lining of the lower esophagus by columnar lining with goblet cells. | Raises the risk of adenocarcinoma.
 2 D | Ring | Schatzki ring | schatzki, schatzky | A thin mucosal ring at the squamocolumnar junction that causes trouble with solids now and then. | Linked to a sliding hiatal hernia. Dilate and give a PPI.
 2 D | Syndrome | Plummer-Vinson syndrome | plummer vinson, paterson kelly | Trouble swallowing from an upper esophageal web, with iron deficiency anemia and a sore tongue. | Raises the risk of squamous cancer.
-3 O | Operation | Heller myotomy | heller | Cutting the muscle of the lower esophagus and upper stomach down to the mucosa, for achalasia. | 6 cm up the esophagus and 2 to 3 cm onto the stomach, with a partial wrap.
+3 O | Operation | Heller myotomy | heller | Cutting the muscle of the lower esophagus and upper stomach down to the mucosa, for achalasia. | 5 to 6 cm up the esophagus and 2 to 2.5 cm onto the stomach, with a partial wrap. | heller cut
 3 O | Operation | Nissen fundoplication | nissen | A full 360 degree wrap of the gastric fundus around the lower esophagus. | For reflux with normal motility.
 3 C | Score | DeMeester score | demeester, demester | The combined score from 24-hour esophageal pH testing, built from six measures of acid exposure: total, upright and lying-down time with pH under 4, number of reflux episodes, number over 5 minutes, and the longest one. | Over 14.7 proves abnormal acid reflux. Test off acid medicine, and before any antireflux surgery.
 2 O | Operation | Toupet fundoplication | toupet, toupe | A partial wrap of the fundus behind the esophagus, about 270 degrees. | For weak motility, since it causes less trouble swallowing.

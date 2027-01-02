@@ -73,6 +73,8 @@ If there is physiology or logic behind a number, put it on the next line, and it
 = The reason, in one to three short sentences
 ```
 
+A drawing from `tools/eponymous/pictures.js` can go under the answer too: `! picture mark` on its own line.
+
 Related numbers go in a table, shown under the answer. Tables are at the end of the file, and any question can point to one by adding ` | Table title 2`, where 2 is the row to mark (leave it out to mark none):
 
 ```

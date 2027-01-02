@@ -67,6 +67,18 @@ const pictures = {
       dieulafoy: [dot(168, 104, 6) + lines(['M168 104L176 114', 'M168 104L160 114'], C.hit, 2.5), 232, 108, 180, 105],
     },
   },
+  heller: {
+    alt: 'Esophagus and stomach from the front, with the muscle cut from the lower esophagus onto the upper stomach',
+    base: p('M160 4H212V150C216 108 240 74 274 74C316 76 336 122 326 176C318 220 290 252 262 268H130C146 246 158 214 160 178Z', C.organ)
+      + lines(['M168 6V120', 'M204 6V138'], '#c9a08a', 1.5) + p('M8 118C60 96 116 100 156 112M216 116C236 44 310 46 352 96', 'none', C.dark, 6)
+      + t(228, 24, 'Esophagus', 'start') + t(276, 226, 'Stomach') + t(40, 96, 'Diaphragm'),
+    marks: {
+      cut: [p('M186 30C198 58 200 110 200 150C200 172 196 188 188 196C178 188 173 172 173 150C173 110 176 58 186 30Z', '#f6d3c8', C.hit, 3) + lines(['M186 52V178', 'M180 80V170', 'M193 80V170'], '#dd9c8b', 1.2)
+        + lines(['M108 30H180', 'M108 150H168', 'M108 196H182'], C.edge, 1.2) + lines(['M122 36V144', 'M122 156V190'], '#1d2521', 2.5)
+        + lines(['M116 42L122 33L128 42', 'M116 138L122 147L128 138', 'M116 162L122 153L128 162', 'M116 184L122 193L128 184'], '#1d2521', 2.5)
+        + t(110, 76, '5 to 6 cm', 'end') + t(110, 178, '2 to 2.5 cm', 'end') + t(218, 176, 'Mucosa/showing', 'start')],
+    },
+  },
   pharynx: {
     alt: 'Back wall of the throat seen from behind, with muscle fibers',
     base: p('M118 8H242L226 160V262H134V160Z', C.muscle)
@@ -266,10 +278,13 @@ export function picture(name) {
   const [key, mark] = name.split(' ');
   const { alt, base, marks } = pictures[key];
   const [shape, x1, y1, x2, y2] = marks[mark];
+  const frame = (label, inside) => `<figure class="picture"><svg viewBox="0 0 360 272" role="img" aria-label="${label}">${inside}</svg></figure>`;
+  // A mark with no arrow, such as a measured cut.
+  if (x1 === undefined) return frame(`${alt}.`, base + shape);
   const angle = Math.atan2(y2 - y1, x2 - x1);
   const at = (back, side) => `${(x2 - back * Math.cos(angle) - side * Math.sin(angle)).toFixed(1)} ${(y2 - back * Math.sin(angle) + side * Math.cos(angle)).toFixed(1)}`;
   const shaft = `M${x1} ${y1}L${at(9, 0)}`;
   const head = `M${at(0, 0)}L${at(14, 7)}L${at(14, -7)}Z`;
-  return `<figure class="picture"><svg viewBox="0 0 360 272" role="img" aria-label="${alt}. An arrow points to the structure.">${base}${shape}
-    ${p(shaft, 'none', '#fff', 8)}${p(head, '#fff', '#fff', 5)}${p(shaft, 'none', '#1d2521', 3.5)}${p(head, '#1d2521', '#1d2521', 1)}</svg></figure>`;
+  return frame(`${alt}. An arrow points to the structure.`, `${base}${shape}
+    ${p(shaft, 'none', '#fff', 8)}${p(head, '#fff', '#fff', 5)}${p(shaft, 'none', '#1d2521', 3.5)}${p(head, '#1d2521', '#1d2521', 1)}`);
 }

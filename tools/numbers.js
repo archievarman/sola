@@ -1,5 +1,6 @@
 // Numbers: the cutoffs, doses, margins and times worth knowing cold. They are in numbers/numbers.txt.
 import { hash, rapid } from '../lib/rapid.js';
+import { picture } from './eponymous/pictures.js';
 
 const kinds = { C: 'Cutoffs', T: 'Timing', D: 'Doses and rates', E: 'Margins and nodes', N: 'Normal values and math', A: 'Ages and angles' };
 
@@ -13,6 +14,7 @@ function parse(text) {
     if (line.startsWith('## ')) tables.set(line.slice(3).trim(), table = { title: line.slice(3).trim(), head: [], rows: [] });
     else if (line.startsWith('> ')) table.head = cells(line);
     else if (line.startsWith('= ')) list.at(-1).why = line.slice(2).replace(/(\d) percent/g, '$1%').trim();
+    else if (line.startsWith('! ')) list.at(-1).drawing = picture(line.slice(2).trim());
     else if (line.startsWith('- ')) table.rows.push(cells(line));
     else if (line.startsWith('# ')) topic = line.slice(2).trim();
     else if (/^[123] /.test(line)) {
